@@ -595,7 +595,7 @@ pub fn packGearAttrModule(arena: Allocator, player: *const PlayerStore, hero_gui
     };
     if (proto.is_jp) for (player.gear.starBonuses(hero_guid)) |bonus| {
         const row = bonus.row orelse continue;
-        if (row.skill == 0 or row.attrs.len != 0) continue;
+        if (row.skill == 0) continue;
         skills.appendAssumeCapacity(.{ .skill_id = row.skill, .skill_lv = bonus.level, .skill_slot = 0, .type = 0 });
     };
     sub.appendAssumeCapacity(.{ .sub_module_id = 0, .attrs = .{ .attrs = values }, .skills = if (@import("proto").is_jp) .{ .skills = skills } else skills });
