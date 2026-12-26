@@ -12,7 +12,7 @@ An Azur Promilia private server for the 1.1 beta client, with an English patch.
 ## Install
 
 ```powershell
-git clone https://github.com/kaysanna/azurepro.git
+git clone https://github.com/kaysanna/azurepro
 cd azurepro
 ```
 
@@ -40,6 +40,10 @@ git pull
 .\build.cmd
 .\play.cmd
 ```
+
+## Abyss
+
+Press **F10** in game to open the Abyss.
 
 ## Chat commands
 
