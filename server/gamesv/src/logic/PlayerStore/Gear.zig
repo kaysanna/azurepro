@@ -202,6 +202,29 @@ pub fn setPieces(self: *const Gear, hero_guid: u64, set_id: u32) u32 {
     return count;
 }
 
+pub const StarBonus = struct { level: u32 = 0, row: ?catalog.EntryLevel = null };
+
+pub fn starBonuses(self: *const Gear, hero_guid: u64) [catalog.entries.len]StarBonus {
+    var result: [catalog.entries.len]StarBonus = @splat(.{});
+    if (!is_jp) return result;
+    for (self.item_map.values()) |item| {
+        if (item.hero_id != hero_guid) continue;
+        const config = catalog.getById(item.config_id) orelse continue;
+        for (catalog.star_entries) |star| {
+            if (star.group != config.skill_group or !catalog.starEntryActive(star, item.grade)) continue;
+            for (catalog.entries, &result) |entry, *bonus| if (entry.id == star.entry) {
+                bonus.level += star.level;
+            };
+        }
+    }
+    for (catalog.entries, &result) |entry, *bonus| {
+        if (bonus.level == 0) continue;
+        bonus.level = @min(bonus.level, @as(u32, @intCast(entry.levels.len)));
+        bonus.row = entry.levels[bonus.level - 1];
+    }
+    return result;
+}
+
 pub fn appendAttributes(self: *const Gear, hero_guid: u64, out: *logic.big_world.Attributes) void {
     const quality_scale = 10_000;
     var jp_scaled_totals: logic.big_world.Attributes = .init(.{});
@@ -217,16 +240,16 @@ pub fn appendAttributes(self: *const Gear, hero_guid: u64, out: *logic.big_world
                 const value = @as(i64, main.value) * (quality_scale + @as(i64, bonus));
                 addAttribute(&jp_scaled_totals, main.attribute, value);
             }
-            for (catalog.star_entries) |entry| {
-                if (entry.group != config.skill_group or !catalog.starEntryActive(entry, item.grade)) continue;
-                for (entry.attrs) |attr| addAttribute(&jp_scaled_totals, attr.key, @as(i64, attr.value) * quality_scale);
-            }
         } else {
             for (catalog.main_values) |main| if (main.group == item.main_group and main.level == item.level) addAttribute(out, main.attribute, main.value);
             for (item.sub_keys, item.sub_values) |key, value| if (key != 0) addAttribute(out, key, value);
         }
     }
     if (is_jp) {
+        for (self.starBonuses(hero_guid)) |bonus| {
+            const row = bonus.row orelse continue;
+            for (row.attrs) |attr| addAttribute(&jp_scaled_totals, attr.key, @as(i64, attr.value) * quality_scale);
+        }
         var totals = jp_scaled_totals.iterator();
         while (totals.next()) |entry| {
             const amount = if (logic.big_world.isWireScaled(entry.key)) entry.value.* else @divTrunc(entry.value.*, quality_scale);

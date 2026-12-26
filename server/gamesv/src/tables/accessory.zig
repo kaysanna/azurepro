@@ -41,6 +41,8 @@ pub fn validMain(config: Config, group: u32, level: u32) bool {
 
 pub const StarEntry = if (is_jp) data.StarEntry else struct {};
 pub const star_entries = if (is_jp) data.star_entries else &.{};
+pub const EntryLevel = if (is_jp) data.EntryLevel else struct { skill: u32, attrs: []const struct { key: u32, value: i32 } };
+pub const entries = if (is_jp) data.entries else &[_]struct { id: u32, levels: []const EntryLevel }{};
 
 pub fn maxGrade(rarity: u32) u32 {
     if (!is_jp) return 0;

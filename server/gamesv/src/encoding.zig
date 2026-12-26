@@ -589,24 +589,14 @@ pub fn packGearAttrModule(arena: Allocator, player: *const PlayerStore, hero_gui
     var values: std.ArrayList(pb.FightAttrOne) = try .initCapacity(arena, logic.big_world.Attributes.len);
     packFightAttrs(&attrs, &values);
     var sub: std.ArrayList(pb.HeroAttrSubModuleInfo) = try .initCapacity(arena, 1);
-    var skills: std.ArrayList(pb.UnitSkillInfo) = try .initCapacity(arena, tables.accessory.set_bonuses.len + if (proto.is_jp) tables.accessory.star_entries.len else 0);
+    var skills: std.ArrayList(pb.UnitSkillInfo) = try .initCapacity(arena, tables.accessory.set_bonuses.len + if (proto.is_jp) tables.accessory.entries.len else 0);
     for (tables.accessory.set_bonuses) |bonus| if (player.gear.setPieces(hero_guid, bonus.set_id) >= bonus.pieces) {
         skills.appendAssumeCapacity(.{ .skill_id = bonus.skill, .skill_lv = 1, .skill_slot = 0, .type = 0 });
     };
-    const set_skill_count = skills.items.len;
-    if (proto.is_jp) for (player.gear.item_map.values()) |item| {
-        if (item.hero_id != hero_guid) continue;
-        const config = tables.accessory.getById(item.config_id) orelse continue;
-        for (tables.accessory.star_entries) |entry| {
-            if (entry.group != config.skill_group or entry.skill == 0 or !tables.accessory.starEntryActive(entry, item.grade)) continue;
-            for (skills.items[set_skill_count..]) |*skill| {
-                if (skill.skill_id != entry.skill) continue;
-                skill.skill_lv = skill.skill_lv.? + entry.level;
-                break;
-            } else {
-                skills.appendAssumeCapacity(.{ .skill_id = entry.skill, .skill_lv = entry.level, .skill_slot = 0, .type = 0 });
-            }
-        }
+    if (proto.is_jp) for (player.gear.starBonuses(hero_guid)) |bonus| {
+        const row = bonus.row orelse continue;
+        if (row.skill == 0 or row.attrs.len != 0) continue;
+        skills.appendAssumeCapacity(.{ .skill_id = row.skill, .skill_lv = bonus.level, .skill_slot = 0, .type = 0 });
     };
     sub.appendAssumeCapacity(.{ .sub_module_id = 0, .attrs = .{ .attrs = values }, .skills = if (@import("proto").is_jp) .{ .skills = skills } else skills });
     return .{ .module_type = @intFromEnum(pb.HeroAttrModuleType.HAMT_ORNAMENT), .sub_modules = sub };
