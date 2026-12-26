@@ -443,11 +443,15 @@ pub fn getSoulEssenceBaseAttrValue(attr: EBattlePropertyType, id: u32, level: u3
     return total;
 }
 
-fn scaledAttrIncrement(key: EBattlePropertyType, value: anytype) i64 {
-    const is_special_att = switch (key) {
+pub fn isWireScaled(key: EBattlePropertyType) bool {
+    return switch (key) {
         .atk, .def, .mdef, .maxhp, .weakness_point_max, .mastery => true,
-        else => false,
+        else => if (comptime proto.is_jp) key == .break_value else false,
     };
+}
+
+fn scaledAttrIncrement(key: EBattlePropertyType, value: anytype) i64 {
+    const is_special_att = isWireScaled(key);
 
     return switch (@typeInfo(@TypeOf(value))) {
         .int, .comptime_int => if (is_special_att)

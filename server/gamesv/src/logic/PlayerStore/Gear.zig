@@ -229,7 +229,8 @@ pub fn appendAttributes(self: *const Gear, hero_guid: u64, out: *logic.big_world
     if (is_jp) {
         var totals = jp_scaled_totals.iterator();
         while (totals.next()) |entry| {
-            out.put(entry.key, (out.get(entry.key) orelse 0) + @divTrunc(entry.value.*, quality_scale));
+            const amount = if (logic.big_world.isWireScaled(entry.key)) entry.value.* else @divTrunc(entry.value.*, quality_scale);
+            out.put(entry.key, (out.get(entry.key) orelse 0) + amount);
         }
         for (catalog.set_bonuses) |bonus| {
             if (bonus.attrs.len == 0 or self.setPieces(hero_guid, bonus.set_id) < bonus.pieces) continue;
