@@ -30,10 +30,6 @@ pub fn saveParts(io: Io, player_store: *const PlayerStore, parts: []const Part) 
     try stageCommit(&batch, io);
 }
 
-pub fn saveAll(io: Io, player_store: *const PlayerStore) SaveError!void {
-    try saveParts(io, player_store, std.enums.values(Part));
-}
-
 pub fn isInitialized(io: Io, id: PlayerStore.ID) Io.Cancelable!bool {
     var path_buffer: [max_path_bytes]u8 = undefined;
     const path = playerPath(&path_buffer, id, "basicinfo");
@@ -175,6 +171,35 @@ pub fn saveWorldDifficultyTable(io: Io, player: *const PlayerStore) SaveError!vo
 }
 
 pub const LoadError = store.LoadAttrsetError || SaveError;
+
+pub fn createStarter(gpa: Allocator, io: Io, out: *PlayerStore) LoadError!void {
+    const prefix = "player/by-id/1/";
+    {
+        var starter = @import("Container.zig").decode(gpa, @embedFile("starter_save")) catch |err| return switch (err) {
+            error.OutOfMemory => error.OutOfMemory,
+            else => error.InvalidFormat,
+        };
+        defer starter.deinit();
+        var batch: store.backend.Batch = .init();
+        defer batch.deinit();
+        var records = starter.records.iterator();
+        while (records.next()) |record| {
+            if (!std.mem.startsWith(u8, record.key_ptr.*, prefix)) continue;
+            var buffer: [max_path_bytes]u8 = undefined;
+            batch.put(playerPath(&buffer, out.id, record.key_ptr.*[prefix.len..]), record.value_ptr.*) catch |err| return saveError(err);
+        }
+        try stageCommit(&batch, io);
+    }
+    try loadAll(gpa, io, out);
+    if (out.id.toInt() == 1) return;
+    for (out.gear.item_map.values()) |*item| {
+        if (item.hero_id == 0) continue;
+        var uuid: logic.Uuid = .fromInt(item.hero_id);
+        uuid.player_id = out.id.toInt();
+        item.hero_id = uuid.toInt();
+    }
+    try saveParts(io, out, &.{.gear});
+}
 
 pub fn loadAll(
     gpa: Allocator,

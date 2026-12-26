@@ -121,6 +121,7 @@ const GenerateProtocol = struct {
 
 fn addGameAssets(b: *Build, module: *Build.Module) void {
     module.addAnonymousImport("config", .{ .root_source_file = b.path("gamesv/config-jp.zon") });
+    module.addAnonymousImport("starter_save", .{ .root_source_file = b.path("assets/jp/starter.bin") });
     module.addAnonymousImport("msg_gen_code", .{ .root_source_file = b.path("assets/jp/protocol/msg_gen_code.zon") });
     for ([_][]const u8{
         "tables/enemy",

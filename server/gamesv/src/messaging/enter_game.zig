@@ -39,14 +39,12 @@ pub fn enterGame(txn: Transaction(.CSProtoEnterGame)) !void {
     player.id = session.player_id;
 
     if (new_account) {
-        try logic.gameplay.onFirstEntrance(player, txn.any.gpa);
-
         const old_cancel_protection = io.swapCancelProtection(.blocked);
         defer _ = io.swapCancelProtection(old_cancel_protection);
-        store.player.saveAll(io, player) catch |err| {
+        store.player.createStarter(txn.any.gpa, io, player) catch |err| {
             const msg = try std.fmt.allocPrint(
                 txn.any.arena,
-                "failed to save player store upon first entrance: {t}",
+                "failed to create the starter account: {t}",
                 .{err},
             );
             log.warn("{s}", .{msg});
