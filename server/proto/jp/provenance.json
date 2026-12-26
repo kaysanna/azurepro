@@ -1,0 +1,35 @@
+{
+  "client_version": "1.0.100.26",
+  "asset_revision": "3075915.3075915.3075915.3075915.3075915",
+  "metadata_sha256": "423a8bbd21eabf0e4ca8ee1951728e1a034f382a87fc6fb39c62f44dc81b2f26",
+  "binary_sha256": "8d300e0258f1140a1197f939463ba47db4e4a1d2ce7290179814aa2e4d8dbef8",
+  "metadata_registration_address": "0x18f894e20",
+  "types_count": 162912,
+  "types_array_address": "0x18f925df0",
+  "message_count": 2160,
+  "enum_count": 304,
+  "property_field_count": 7050,
+  "unknown_attribute_or_type_errors": 0,
+  "outputs": {
+    "JP.proto": "12c08a5d56074fd73b77138abefc049a22f6cb38f7d6e76093b8465ef57817bf",
+    "constants.zig": "b34b442c0c42554953f9ba832b0241dc25b5ee730919c756058ecfab2b5f1a05"
+  },
+  "validation": [
+    "Portable generator regenerated both outputs byte-identically.",
+    "Existing Zig proto/gen parsed JP.proto.",
+    "Generated Zig AST check passed.",
+    "Comptime semantic reflection resolved every generated struct field and enum declaration."
+  ],
+  "limitations": [
+    "Static reconstruction, not runtime interoperability proof.",
+    "Nested metadata types are flattened with disambiguated names.",
+    "Legacy enum names are reused only when normalized semantics and exact numeric values match; other enum names are prefixed to avoid flat package collisions.",
+    "Zig keyword property names use pb_ prefix; field numbers and wire types stay unchanged.",
+    "Only exact artifact hash pair is accepted by generator.",
+    "Game message framing and optional runtime crypto are outside this extraction."
+  ],
+  "legacy_enum_labels_reused": 734,
+  "error_code_count": 1637,
+  "error_code_underlying_type": "u32",
+  "error_code_source": "Protocal.ErrCode.ErrCodeType, metadata type29964"
+}

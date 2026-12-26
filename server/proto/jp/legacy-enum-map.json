@@ -1,0 +1,4406 @@
+[
+  {
+    "enum": "SaveType",
+    "metadata": "SaveNone",
+    "legacy": "SAVE_NONE",
+    "value": 0
+  },
+  {
+    "enum": "SaveType",
+    "metadata": "SaveSplit",
+    "legacy": "SAVE_SPLIT",
+    "value": 1
+  },
+  {
+    "enum": "SaveType",
+    "metadata": "SaveBytes",
+    "legacy": "SAVE_BYTES",
+    "value": 2
+  },
+  {
+    "enum": "DBObjectType",
+    "metadata": "DbObjectPlayer",
+    "legacy": "DB_OBJECT_PLAYER",
+    "value": 0
+  },
+  {
+    "enum": "DBObjectType",
+    "metadata": "DbObjectScene",
+    "legacy": "DB_OBJECT_SCENE",
+    "value": 1
+  },
+  {
+    "enum": "DBObjectType",
+    "metadata": "DbGlobalMail",
+    "legacy": "DB_GLOBAL_MAIL",
+    "value": 2
+  },
+  {
+    "enum": "DBObjectType",
+    "metadata": "DbDirtyWords",
+    "legacy": "DB_DIRTY_WORDS",
+    "value": 3
+  },
+  {
+    "enum": "DBObjectType",
+    "metadata": "DbSystemInfo",
+    "legacy": "DB_SYSTEM_INFO",
+    "value": 4
+  },
+  {
+    "enum": "ActivityType",
+    "metadata": "AtSign",
+    "legacy": "AT_SIGN",
+    "value": 1
+  },
+  {
+    "enum": "ActivityType",
+    "metadata": "AtDailySign",
+    "legacy": "AT_DAILY_SIGN",
+    "value": 3
+  },
+  {
+    "enum": "ActivityType",
+    "metadata": "AtKiboDuel",
+    "legacy": "AT_KIBO_DUEL",
+    "value": 20
+  },
+  {
+    "enum": "ActivityType",
+    "metadata": "AtSubmitItemTask",
+    "legacy": "AT_SUBMIT_ITEM_TASK",
+    "value": 30
+  },
+  {
+    "enum": "ActivityType",
+    "metadata": "AtDoubleDrop",
+    "legacy": "AT_DOUBLE_DROP",
+    "value": 40
+  },
+  {
+    "enum": "ActivityType",
+    "metadata": "ATOnlyShow",
+    "legacy": "AT_Only_Show",
+    "value": 998
+  },
+  {
+    "enum": "ActivityType",
+    "metadata": "AtDailyTask",
+    "legacy": "AT_DAILY_TASK",
+    "value": 999
+  },
+  {
+    "enum": "ActivityTimeType",
+    "metadata": "AttNoraml",
+    "legacy": "ATT_NORAML",
+    "value": 0
+  },
+  {
+    "enum": "ActivityTimeType",
+    "metadata": "AttCycle",
+    "legacy": "ATT_CYCLE",
+    "value": 1
+  },
+  {
+    "enum": "ActivityTaskState",
+    "metadata": "KdtNone",
+    "legacy": "KDT_NONE",
+    "value": 0
+  },
+  {
+    "enum": "ActivityTaskState",
+    "metadata": "KdtGuide",
+    "legacy": "KDT_GUIDE",
+    "value": 1
+  },
+  {
+    "enum": "ActivityTaskState",
+    "metadata": "KdtEnd",
+    "legacy": "KDT_END",
+    "value": 2
+  },
+  {
+    "enum": "ActivityRewardState",
+    "metadata": "ArsNone",
+    "legacy": "ARS_NONE",
+    "value": 0
+  },
+  {
+    "enum": "ActivityRewardState",
+    "metadata": "ArsFinish",
+    "legacy": "ARS_FINISH",
+    "value": 1
+  },
+  {
+    "enum": "ActivityRewardState",
+    "metadata": "ArsRewarded",
+    "legacy": "ARS_REWARDED",
+    "value": 2
+  },
+  {
+    "enum": "BattleType",
+    "metadata": "BtSingle",
+    "legacy": "BT_SINGLE",
+    "value": 0
+  },
+  {
+    "enum": "BattleType",
+    "metadata": "BtTeam",
+    "legacy": "BT_TEAM",
+    "value": 1
+  },
+  {
+    "enum": "BattleEntryType",
+    "metadata": "BetCompaign",
+    "legacy": "BET_COMPAIGN",
+    "value": 1
+  },
+  {
+    "enum": "BattleEntryType",
+    "metadata": "BetRougue",
+    "legacy": "BET_ROUGUE",
+    "value": 2
+  },
+  {
+    "enum": "BattleEntryType",
+    "metadata": "BetTower",
+    "legacy": "BET_TOWER",
+    "value": 3
+  },
+  {
+    "enum": "BattleEntryType",
+    "metadata": "BetInterimer",
+    "legacy": "BET_INTERIMER",
+    "value": 4
+  },
+  {
+    "enum": "BattleEntryType",
+    "metadata": "BetBattleCompaign",
+    "legacy": "BET_BATTLE_COMPAIGN",
+    "value": 5
+  },
+  {
+    "enum": "BattleEnemyLevelPolicyType",
+    "metadata": "BelptWorldDifficult",
+    "legacy": "BELPT_WORLD_DIFFICULT",
+    "value": 1
+  },
+  {
+    "enum": "BattleEnemyLevelPolicyType",
+    "metadata": "BelptFix",
+    "legacy": "BELPT_FIX",
+    "value": 2
+  },
+  {
+    "enum": "BattleEnemyLevelPolicyType",
+    "metadata": "BelptDungeon",
+    "legacy": "BELPT_DUNGEON",
+    "value": 3
+  },
+  {
+    "enum": "BattleEnemyLevelPolicyType",
+    "metadata": "BelptTask",
+    "legacy": "BELPT_TASK",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapActionType",
+    "metadata": "WmatJump",
+    "legacy": "WMAT_JUMP",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapActionType",
+    "metadata": "WmatDash",
+    "legacy": "WMAT_DASH",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapActionType",
+    "metadata": "WmatSkill",
+    "legacy": "WMAT_SKILL",
+    "value": 3
+  },
+  {
+    "enum": "FightObjType",
+    "metadata": "FONone",
+    "legacy": "FO_None",
+    "value": 0
+  },
+  {
+    "enum": "FightObjType",
+    "metadata": "FOHero",
+    "legacy": "FO_Hero",
+    "value": 1
+  },
+  {
+    "enum": "FightObjType",
+    "metadata": "FOPet",
+    "legacy": "FO_Pet",
+    "value": 2
+  },
+  {
+    "enum": "FightObjSourceType",
+    "metadata": "FostWorld",
+    "legacy": "FOST_WORLD",
+    "value": 0
+  },
+  {
+    "enum": "FightObjSourceType",
+    "metadata": "FostTask",
+    "legacy": "FOST_TASK",
+    "value": 1
+  },
+  {
+    "enum": "SkillResultType",
+    "metadata": "SrtDamage",
+    "legacy": "SRT_DAMAGE",
+    "value": 1
+  },
+  {
+    "enum": "SkillResultType",
+    "metadata": "SrtHeal",
+    "legacy": "SRT_HEAL",
+    "value": 2
+  },
+  {
+    "enum": "SkillResultType",
+    "metadata": "SrtBuff",
+    "legacy": "SRT_BUFF",
+    "value": 3
+  },
+  {
+    "enum": "FightObjState",
+    "metadata": "FOSNormal",
+    "legacy": "FOS_Normal",
+    "value": 1
+  },
+  {
+    "enum": "FightObjState",
+    "metadata": "FOSFight",
+    "legacy": "FOS_Fight",
+    "value": 2
+  },
+  {
+    "enum": "FightObjState",
+    "metadata": "FOSReset",
+    "legacy": "FOS_Reset",
+    "value": 3
+  },
+  {
+    "enum": "HeroAttrModuleType",
+    "metadata": "HamtHeroBasic",
+    "legacy": "HAMT_HERO_BASIC",
+    "value": 0
+  },
+  {
+    "enum": "HeroAttrModuleType",
+    "metadata": "HamtSoulessence",
+    "legacy": "HAMT_SOULESSENCE",
+    "value": 1
+  },
+  {
+    "enum": "HeroAttrModuleType",
+    "metadata": "HamtOrnament",
+    "legacy": "HAMT_ORNAMENT",
+    "value": 2
+  },
+  {
+    "enum": "HeroAttrModuleType",
+    "metadata": "HamtWorldBuff",
+    "legacy": "HAMT_WORLD_BUFF",
+    "value": 3
+  },
+  {
+    "enum": "HeroAttrModuleType",
+    "metadata": "HamtPetInherent",
+    "legacy": "HAMT_PET_INHERENT",
+    "value": 4
+  },
+  {
+    "enum": "HeroAttrModuleType",
+    "metadata": "HamtPetGen",
+    "legacy": "HAMT_PET_GEN",
+    "value": 5
+  },
+  {
+    "enum": "HeroAttrModuleType",
+    "metadata": "HamtPetSpeed",
+    "legacy": "HAMT_PET_SPEED",
+    "value": 6
+  },
+  {
+    "enum": "HeroAttrModuleType",
+    "metadata": "HamtElement",
+    "legacy": "HAMT_ELEMENT",
+    "value": 7
+  },
+  {
+    "enum": "HeroAttrModuleType",
+    "metadata": "HamtGlobalBonus",
+    "legacy": "HAMT_GLOBAL_BONUS",
+    "value": 8
+  },
+  {
+    "enum": "ModuleGamingType",
+    "metadata": "MgtWorldBattle",
+    "legacy": "MGT_WORLD_BATTLE",
+    "value": 0
+  },
+  {
+    "enum": "ModuleGamingType",
+    "metadata": "MgtKiboDuel",
+    "legacy": "MGT_KIBO_DUEL",
+    "value": 1
+  },
+  {
+    "enum": "BuffOperator",
+    "metadata": "BuffOpeAdd",
+    "legacy": "BuffOpe_Add",
+    "value": 1
+  },
+  {
+    "enum": "BuffOperator",
+    "metadata": "BuffOpeDel",
+    "legacy": "BuffOpe_Del",
+    "value": 2
+  },
+  {
+    "enum": "BuffOperator",
+    "metadata": "BuffOpeChg",
+    "legacy": "BuffOpe_Chg",
+    "value": 3
+  },
+  {
+    "enum": "BuffOperator",
+    "metadata": "BuffOpeRND",
+    "legacy": "BuffOpe_RND",
+    "value": 4
+  },
+  {
+    "enum": "BuffOperator",
+    "metadata": "BuffOpeLOG",
+    "legacy": "BuffOpe_LOG",
+    "value": 5
+  },
+  {
+    "enum": "BuffOperator",
+    "metadata": "BuffOpeCleanData",
+    "legacy": "BuffOpe_CleanData",
+    "value": 6
+  },
+  {
+    "enum": "BuffOperator",
+    "metadata": "BuffOpeCombine",
+    "legacy": "BuffOpe_Combine",
+    "value": 7
+  },
+  {
+    "enum": "SkillVerifyType",
+    "metadata": "SkillVerifyTypeNone",
+    "legacy": "SkillVerifyType_None",
+    "value": 0
+  },
+  {
+    "enum": "SkillVerifyType",
+    "metadata": "SkillVerifyTypeSkill",
+    "legacy": "SkillVerifyType_Skill",
+    "value": 1
+  },
+  {
+    "enum": "SkillVerifyType",
+    "metadata": "SkillVerifyTypeElem",
+    "legacy": "SkillVerifyType_Elem",
+    "value": 2
+  },
+  {
+    "enum": "SkillVerifyType",
+    "metadata": "SkillVerifyTypeBullet",
+    "legacy": "SkillVerifyType_Bullet",
+    "value": 3
+  },
+  {
+    "enum": "SkillVerifyType",
+    "metadata": "SkillVerifyTypeSummon",
+    "legacy": "SkillVerifyType_Summon",
+    "value": 4
+  },
+  {
+    "enum": "SkillVerifyType",
+    "metadata": "SkillVerifyTypeBehavior",
+    "legacy": "SkillVerifyType_Behavior",
+    "value": 5
+  },
+  {
+    "enum": "SkillVerifyType",
+    "metadata": "SkillVerifyTypeSystem",
+    "legacy": "SkillVerifyType_System",
+    "value": 6
+  },
+  {
+    "enum": "SkillVerifyType",
+    "metadata": "SkillVerifyTypeGM",
+    "legacy": "SkillVerifyType_GM",
+    "value": 7
+  },
+  {
+    "enum": "FightFinishStatus",
+    "metadata": "FFSSuccess",
+    "legacy": "FFS_Success",
+    "value": 0
+  },
+  {
+    "enum": "FightFinishStatus",
+    "metadata": "FFSFail",
+    "legacy": "FFS_Fail",
+    "value": 1
+  },
+  {
+    "enum": "FightFinishStatus",
+    "metadata": "FFSEscape",
+    "legacy": "FFS_Escape",
+    "value": 2
+  },
+  {
+    "enum": "FightFinishStatus",
+    "metadata": "FFSTimeout",
+    "legacy": "FFS_Timeout",
+    "value": 3
+  },
+  {
+    "enum": "FightRewardReason",
+    "metadata": "FRRKill",
+    "legacy": "FRR_Kill",
+    "value": 0
+  },
+  {
+    "enum": "FightRewardReason",
+    "metadata": "FRRCatch",
+    "legacy": "FRR_Catch",
+    "value": 1
+  },
+  {
+    "enum": "HeroBattleInfoSyncReason",
+    "metadata": "HbisrCommon",
+    "legacy": "HBISR_COMMON",
+    "value": 0
+  },
+  {
+    "enum": "HeroBattleInfoSyncReason",
+    "metadata": "HbisrTransPoint",
+    "legacy": "HBISR_TRANS_POINT",
+    "value": 1
+  },
+  {
+    "enum": "HeroBattleInfoSyncReason",
+    "metadata": "HbisrAced",
+    "legacy": "HBISR_ACED",
+    "value": 2
+  },
+  {
+    "enum": "HeroBattleInfoSyncReason",
+    "metadata": "HbisrCharge",
+    "legacy": "HBISR_CHARGE",
+    "value": 3
+  },
+  {
+    "enum": "HeroBattleInfoSyncReason",
+    "metadata": "HbisrDungeonEntrust",
+    "legacy": "HBISR_DUNGEON_ENTRUST",
+    "value": 4
+  },
+  {
+    "enum": "HeroBattleInfoSyncReason",
+    "metadata": "HbisrFsmFightToNormal",
+    "legacy": "HBISR_FSM_FIGHT_TO_NORMAL",
+    "value": 5
+  },
+  {
+    "enum": "GetCatchPetInfoReason",
+    "metadata": "GcpirScan",
+    "legacy": "GCPIR_SCAN",
+    "value": 1
+  },
+  {
+    "enum": "GetCatchPetInfoReason",
+    "metadata": "GcpirCatch",
+    "legacy": "GCPIR_CATCH",
+    "value": 2
+  },
+  {
+    "enum": "BattleSkillOp",
+    "metadata": "Release",
+    "legacy": "RELEASE",
+    "value": 1
+  },
+  {
+    "enum": "BattleSkillOp",
+    "metadata": "ChangeCd",
+    "legacy": "CHANGE_CD",
+    "value": 2
+  },
+  {
+    "enum": "BattleSkillOp",
+    "metadata": "Stop",
+    "legacy": "STOP",
+    "value": 3
+  },
+  {
+    "enum": "BattleSkillOp",
+    "metadata": "Interupt",
+    "legacy": "INTERUPT",
+    "value": 4
+  },
+  {
+    "enum": "BattleEntityOp",
+    "metadata": "Add",
+    "legacy": "ADD",
+    "value": 1
+  },
+  {
+    "enum": "BattleEntityOp",
+    "metadata": "Dead",
+    "legacy": "DEAD",
+    "value": 2
+  },
+  {
+    "enum": "BattleEntityOp",
+    "metadata": "Del",
+    "legacy": "DEL",
+    "value": 3
+  },
+  {
+    "enum": "SummonType",
+    "metadata": "Monster",
+    "legacy": "monster",
+    "value": 1
+  },
+  {
+    "enum": "SummonType",
+    "metadata": "Item",
+    "legacy": "item",
+    "value": 2
+  },
+  {
+    "enum": "SummonType",
+    "metadata": "Independent",
+    "legacy": "independent",
+    "value": 3
+  },
+  {
+    "enum": "SummonType",
+    "metadata": "KiboPet",
+    "legacy": "kibo_pet",
+    "value": 4
+  },
+  {
+    "enum": "SummonType",
+    "metadata": "KiboMonster",
+    "legacy": "kibo_monster",
+    "value": 5
+  },
+  {
+    "enum": "EEntityScene",
+    "metadata": "None",
+    "legacy": "None",
+    "value": 0
+  },
+  {
+    "enum": "EEntityScene",
+    "metadata": "Battle",
+    "legacy": "Battle",
+    "value": 1
+  },
+  {
+    "enum": "EEntityScene",
+    "metadata": "World",
+    "legacy": "World",
+    "value": 2
+  },
+  {
+    "enum": "EEntityScene",
+    "metadata": "BattlePerform",
+    "legacy": "BattlePerform",
+    "value": 3
+  },
+  {
+    "enum": "CampaignStatusType",
+    "metadata": "CstNone",
+    "legacy": "CST_NONE",
+    "value": 0
+  },
+  {
+    "enum": "CampaignStatusType",
+    "metadata": "CstQuit",
+    "legacy": "CST_QUIT",
+    "value": 1
+  },
+  {
+    "enum": "CampaignStatusType",
+    "metadata": "CstStart",
+    "legacy": "CST_START",
+    "value": 2
+  },
+  {
+    "enum": "CampaignStatusType",
+    "metadata": "CstWin",
+    "legacy": "CST_WIN",
+    "value": 3
+  },
+  {
+    "enum": "CampaignStatusType",
+    "metadata": "CstLose",
+    "legacy": "CST_LOSE",
+    "value": 4
+  },
+  {
+    "enum": "CampaignStatusType",
+    "metadata": "CstFinishQuit",
+    "legacy": "CST_FINISH_QUIT",
+    "value": 5
+  },
+  {
+    "enum": "CampaignStatusType",
+    "metadata": "CstLoseQuit",
+    "legacy": "CST_LOSE_QUIT",
+    "value": 6
+  },
+  {
+    "enum": "ActType",
+    "metadata": "EatNone",
+    "legacy": "EAT_NONE",
+    "value": 0
+  },
+  {
+    "enum": "ActType",
+    "metadata": "EatLose",
+    "legacy": "EAT_LOSE",
+    "value": 1
+  },
+  {
+    "enum": "ActType",
+    "metadata": "EatWin",
+    "legacy": "EAT_WIN",
+    "value": 2
+  },
+  {
+    "enum": "ActType",
+    "metadata": "EatQuit",
+    "legacy": "EAT_QUIT",
+    "value": 3
+  },
+  {
+    "enum": "CampaignSceneStatusType",
+    "metadata": "CsstNormal",
+    "legacy": "CSST_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "CampaignSceneStatusType",
+    "metadata": "CsstFinish",
+    "legacy": "CSST_FINISH",
+    "value": 1
+  },
+  {
+    "enum": "CampaignChooseType",
+    "metadata": "CctWorld",
+    "legacy": "CCT_WORLD",
+    "value": 1
+  },
+  {
+    "enum": "CampaignChooseType",
+    "metadata": "CctChoose",
+    "legacy": "CCT_CHOOSE",
+    "value": 2
+  },
+  {
+    "enum": "TeamApplySrc",
+    "metadata": "TasNone",
+    "legacy": "TAS_NONE",
+    "value": 0
+  },
+  {
+    "enum": "TeamApplySrc",
+    "metadata": "TASInvite",
+    "legacy": "TAS_Invite",
+    "value": 1
+  },
+  {
+    "enum": "TeamApplySrc",
+    "metadata": "TASChat",
+    "legacy": "TAS_Chat",
+    "value": 2
+  },
+  {
+    "enum": "TeamApplySrc",
+    "metadata": "TASTeamPlatform",
+    "legacy": "TAS_Team_Platform",
+    "value": 3
+  },
+  {
+    "enum": "StaminaBoxSystemType",
+    "metadata": "SbstCampaign",
+    "legacy": "SBST_CAMPAIGN",
+    "value": 1
+  },
+  {
+    "enum": "StaminaBoxSystemType",
+    "metadata": "SbstBattleCampaign",
+    "legacy": "SBST_BATTLE_CAMPAIGN",
+    "value": 2
+  },
+  {
+    "enum": "StaminaBoxSystemType",
+    "metadata": "SbstWorldEnemy",
+    "legacy": "SBST_WORLD_ENEMY",
+    "value": 3
+  },
+  {
+    "enum": "StaminaBoxSystemType",
+    "metadata": "SbstMultiCampaign",
+    "legacy": "SBST_MULTI_CAMPAIGN",
+    "value": 4
+  },
+  {
+    "enum": "StaminaBoxCountType",
+    "metadata": "SbctInfinite",
+    "legacy": "SBCT_INFINITE",
+    "value": 1
+  },
+  {
+    "enum": "StaminaBoxCountType",
+    "metadata": "SbctDaily",
+    "legacy": "SBCT_DAILY",
+    "value": 2
+  },
+  {
+    "enum": "StaminaBoxCountType",
+    "metadata": "SbctWeekly",
+    "legacy": "SBCT_WEEKLY",
+    "value": 3
+  },
+  {
+    "enum": "BaseMaterialDungeonGroupId",
+    "metadata": "HeroExpDungeon",
+    "legacy": "HeroExpDungeon",
+    "value": 11
+  },
+  {
+    "enum": "BaseMaterialDungeonGroupId",
+    "metadata": "SoulEssenceExpDungeon",
+    "legacy": "SoulEssenceExpDungeon",
+    "value": 12
+  },
+  {
+    "enum": "BaseMaterialDungeonGroupId",
+    "metadata": "PetExpDungeon",
+    "legacy": "PetExpDungeon",
+    "value": 13
+  },
+  {
+    "enum": "BaseMaterialDungeonGroupId",
+    "metadata": "GoldDungeon",
+    "legacy": "GoldDungeon",
+    "value": 20
+  },
+  {
+    "enum": "EntrustType",
+    "metadata": "EtNone",
+    "legacy": "ET_NONE",
+    "value": 0
+  },
+  {
+    "enum": "EntrustType",
+    "metadata": "ETDungeon",
+    "legacy": "ET_Dungeon",
+    "value": 1
+  },
+  {
+    "enum": "EntrustType",
+    "metadata": "ETKibo",
+    "legacy": "ET_Kibo",
+    "value": 5
+  },
+  {
+    "enum": "MultiCampaignStatus",
+    "metadata": "McstNone",
+    "legacy": "MCST_NONE",
+    "value": 0
+  },
+  {
+    "enum": "MultiCampaignStatus",
+    "metadata": "McstQuit",
+    "legacy": "MCST_QUIT",
+    "value": 1
+  },
+  {
+    "enum": "MultiCampaignStatus",
+    "metadata": "McstReady",
+    "legacy": "MCST_READY",
+    "value": 2
+  },
+  {
+    "enum": "MultiCampaignStatus",
+    "metadata": "McstStart",
+    "legacy": "MCST_START",
+    "value": 3
+  },
+  {
+    "enum": "MultiCampaignStatus",
+    "metadata": "McstWin",
+    "legacy": "MCST_WIN",
+    "value": 4
+  },
+  {
+    "enum": "MultiCampaignStatus",
+    "metadata": "McstLose",
+    "legacy": "MCST_LOSE",
+    "value": 5
+  },
+  {
+    "enum": "MultiCampaignStatus",
+    "metadata": "McstFinishQuit",
+    "legacy": "MCST_FINISH_QUIT",
+    "value": 6
+  },
+  {
+    "enum": "CampaignExpandType",
+    "metadata": "CetRogueBox",
+    "legacy": "CET_ROGUE_BOX",
+    "value": 1
+  },
+  {
+    "enum": "CMemOnlineStatus",
+    "metadata": "CmosOnline",
+    "legacy": "CMOS_ONLINE",
+    "value": 0
+  },
+  {
+    "enum": "CMemOnlineStatus",
+    "metadata": "CmosOffline",
+    "legacy": "CMOS_OFFLINE",
+    "value": 1
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "CreateTeam",
+    "legacy": "CREATE_TEAM",
+    "value": 1
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "LeaveTeam",
+    "legacy": "LEAVE_TEAM",
+    "value": 2
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "KickoutTeam",
+    "legacy": "KICKOUT_TEAM",
+    "value": 3
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "InviteTeam",
+    "legacy": "INVITE_TEAM",
+    "value": 4
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "CancelInviteTeam",
+    "legacy": "CANCEL_INVITE_TEAM",
+    "value": 5
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "AcceptInvite",
+    "legacy": "ACCEPT_INVITE",
+    "value": 6
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "RejectInvite",
+    "legacy": "REJECT_INVITE",
+    "value": 7
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "StartMatch",
+    "legacy": "START_MATCH",
+    "value": 8
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "StopMatch",
+    "legacy": "STOP_MATCH",
+    "value": 9
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "ReadyMatch",
+    "legacy": "READY_MATCH",
+    "value": 10
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "UnreadyMatch",
+    "legacy": "UNREADY_MATCH",
+    "value": 11
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "DestroyTeam",
+    "legacy": "DESTROY_TEAM",
+    "value": 12
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "SyncData",
+    "legacy": "SYNC_DATA",
+    "value": 13
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "TransProto",
+    "legacy": "TRANS_PROTO",
+    "value": 14
+  },
+  {
+    "enum": "MatchTeamOptionType",
+    "metadata": "ChangeCaptain",
+    "legacy": "CHANGE_CAPTAIN",
+    "value": 15
+  },
+  {
+    "enum": "MatchTeamDataSyncReason",
+    "metadata": "MtdsrNone",
+    "legacy": "MTDSR_NONE",
+    "value": 0
+  },
+  {
+    "enum": "MatchTeamDataSyncReason",
+    "metadata": "MtdsrLogin",
+    "legacy": "MTDSR_LOGIN",
+    "value": 1
+  },
+  {
+    "enum": "PlayerStoryStopOp",
+    "metadata": "End",
+    "legacy": "END",
+    "value": 1
+  },
+  {
+    "enum": "PlayerStoryStopOp",
+    "metadata": "Skip",
+    "legacy": "SKIP",
+    "value": 2
+  },
+  {
+    "enum": "MatchStatusSyncReason",
+    "metadata": "MssrNone",
+    "legacy": "MSSR_NONE",
+    "value": 0
+  },
+  {
+    "enum": "MatchStatusSyncReason",
+    "metadata": "MssrOvertime",
+    "legacy": "MSSR_OVERTIME",
+    "value": 1
+  },
+  {
+    "enum": "TeamDismissReason",
+    "metadata": "TdrNone",
+    "legacy": "TDR_NONE",
+    "value": 0
+  },
+  {
+    "enum": "TeamDismissReason",
+    "metadata": "TdrOvertime",
+    "legacy": "TDR_OVERTIME",
+    "value": 1
+  },
+  {
+    "enum": "CampaignType",
+    "metadata": "CtScene",
+    "legacy": "CT_SCENE",
+    "value": 1
+  },
+  {
+    "enum": "CampaignType",
+    "metadata": "CtBattle",
+    "legacy": "CT_BATTLE",
+    "value": 2
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtAll",
+    "legacy": "PBQT_ALL",
+    "value": 0
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtName",
+    "legacy": "PBQT_NAME",
+    "value": 1
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtOfflineTime",
+    "legacy": "PBQT_OFFLINE_TIME",
+    "value": 2
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtFaceMini",
+    "legacy": "PBQT_FACE_MINI",
+    "value": 3
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtFaceHalf",
+    "legacy": "PBQT_FACE_HALF",
+    "value": 4
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtFaceBattle",
+    "legacy": "PBQT_FACE_BATTLE",
+    "value": 5
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtFaceDiy",
+    "legacy": "PBQT_FACE_DIY",
+    "value": 6
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtSign",
+    "legacy": "PBQT_SIGN",
+    "value": 7
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtPet",
+    "legacy": "PBQT_PET",
+    "value": 8
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtSimpleShow",
+    "legacy": "PBQT_SIMPLE_SHOW",
+    "value": 9
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtComplexShow",
+    "legacy": "PBQT_COMPLEX_SHOW",
+    "value": 10
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtLevel",
+    "legacy": "PBQT_LEVEL",
+    "value": 11
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtMoney",
+    "legacy": "PBQT_MONEY",
+    "value": 12
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtTitle",
+    "legacy": "PBQT_TITLE",
+    "value": 13
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtBirth",
+    "legacy": "PBQT_BIRTH",
+    "value": 14
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtStandPlates",
+    "legacy": "PBQT_STAND_PLATES",
+    "value": 15
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtApparelInfo",
+    "legacy": "PBQT_APPAREL_INFO",
+    "value": 16
+  },
+  {
+    "enum": "PlayerBasicQueryType",
+    "metadata": "PbqtShowCase",
+    "legacy": "PBQT_SHOW_CASE",
+    "value": 17
+  },
+  {
+    "enum": "PlayerLoginType",
+    "metadata": "PltLogin",
+    "legacy": "PLT_LOGIN",
+    "value": 0
+  },
+  {
+    "enum": "PlayerLoginType",
+    "metadata": "PltCreate",
+    "legacy": "PLT_CREATE",
+    "value": 1
+  },
+  {
+    "enum": "PlayerLoginType",
+    "metadata": "PltShortReconnect",
+    "legacy": "PLT_SHORT_RECONNECT",
+    "value": 2
+  },
+  {
+    "enum": "PlayerLoginType",
+    "metadata": "PltLongReconnect",
+    "legacy": "PLT_LONG_RECONNECT",
+    "value": 3
+  },
+  {
+    "enum": "PlayerLoginType",
+    "metadata": "PltSwitchSvr",
+    "legacy": "PLT_SWITCH_SVR",
+    "value": 4
+  },
+  {
+    "enum": "PlayerNoviceTaskStatus",
+    "metadata": "PntsAccepted",
+    "legacy": "PNTS_ACCEPTED",
+    "value": 0
+  },
+  {
+    "enum": "PlayerNoviceTaskStatus",
+    "metadata": "PntsFinished",
+    "legacy": "PNTS_FINISHED",
+    "value": 1
+  },
+  {
+    "enum": "PlayerNoviceTaskStatus",
+    "metadata": "PntsRewardSent",
+    "legacy": "PNTS_REWARD_SENT",
+    "value": 2
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiNone",
+    "legacy": "SI_NONE",
+    "value": 0
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiHeroFavor",
+    "legacy": "SI_HERO_FAVOR",
+    "value": 50
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiHeroGift",
+    "legacy": "SI_HERO_GIFT",
+    "value": 51
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiNoviceTask",
+    "legacy": "SI_NOVICE_TASK",
+    "value": 58
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiPetSpeical",
+    "legacy": "SI_PET_SPEICAL",
+    "value": 96
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiAchievement",
+    "legacy": "SI_ACHIEVEMENT",
+    "value": 12
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiCharge",
+    "legacy": "SI_CHARGE",
+    "value": 16
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiRandomTask",
+    "legacy": "SI_RANDOM_TASK",
+    "value": 70
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiChangeWardrobe",
+    "legacy": "SI_CHANGE_WARDROBE",
+    "value": 73
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiFieldUnplant",
+    "legacy": "SI_FIELD_UNPLANT",
+    "value": 156
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiFieldClose",
+    "legacy": "SI_FIELD_CLOSE",
+    "value": 157
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiProduct",
+    "legacy": "SI_PRODUCT",
+    "value": 164
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiHomeWorkBibo",
+    "legacy": "SI_HOME_WORK_BIBO",
+    "value": 170
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiHomeRanchKibo",
+    "legacy": "SI_HOME_RANCH_KIBO",
+    "value": 171
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiDungeonEntrust",
+    "legacy": "SI_DUNGEON_ENTRUST",
+    "value": 173
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiPetTalentFood",
+    "legacy": "SI_PET_TALENT_FOOD",
+    "value": 507
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiPetMutation",
+    "legacy": "SI_PET_MUTATION",
+    "value": 509
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiNpcShop",
+    "legacy": "SI_NPC_SHOP",
+    "value": 653
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiHomeOrder",
+    "legacy": "SI_HOME_ORDER",
+    "value": 1301
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiHeroNestCoop",
+    "legacy": "SI_HERO_NEST_COOP",
+    "value": 2001
+  },
+  {
+    "enum": "SystemId",
+    "metadata": "SiRogueLikeEntry",
+    "legacy": "SI_ROGUE_LIKE_ENTRY",
+    "value": 1401
+  },
+  {
+    "enum": "MoveStatus",
+    "metadata": "MsTransfer",
+    "legacy": "MS_TRANSFER",
+    "value": 1
+  },
+  {
+    "enum": "MoveStatus",
+    "metadata": "MsJump",
+    "legacy": "MS_JUMP",
+    "value": 2
+  },
+  {
+    "enum": "MoveStatus",
+    "metadata": "MsDodge",
+    "legacy": "MS_DODGE",
+    "value": 3
+  },
+  {
+    "enum": "MoveStatus",
+    "metadata": "MsRun",
+    "legacy": "MS_RUN",
+    "value": 4
+  },
+  {
+    "enum": "MoveStatus",
+    "metadata": "MsWalk",
+    "legacy": "MS_WALK",
+    "value": 5
+  },
+  {
+    "enum": "RHDGetType",
+    "metadata": "RhdNone",
+    "legacy": "RHD_NONE",
+    "value": 0
+  },
+  {
+    "enum": "RHDGetType",
+    "metadata": "RhdPick",
+    "legacy": "RHD_PICK",
+    "value": 1
+  },
+  {
+    "enum": "RHDGetType",
+    "metadata": "RhdTalk",
+    "legacy": "RHD_TALK",
+    "value": 2
+  },
+  {
+    "enum": "OrnamentEquipType",
+    "metadata": "OetSuit",
+    "legacy": "OET_SUIT",
+    "value": 0
+  },
+  {
+    "enum": "OrnamentEquipType",
+    "metadata": "OetWeapon",
+    "legacy": "OET_WEAPON",
+    "value": 1
+  },
+  {
+    "enum": "OrnamentEquipType",
+    "metadata": "OetChest",
+    "legacy": "OET_CHEST",
+    "value": 2
+  },
+  {
+    "enum": "OrnamentEquipType",
+    "metadata": "OetLeg",
+    "legacy": "OET_LEG",
+    "value": 3
+  },
+  {
+    "enum": "OrnamentEquipType",
+    "metadata": "OetEarrings",
+    "legacy": "OET_EARRINGS",
+    "value": 4
+  },
+  {
+    "enum": "OrnamentEquipType",
+    "metadata": "OetRing",
+    "legacy": "OET_RING",
+    "value": 5
+  },
+  {
+    "enum": "HeroType",
+    "metadata": "HtNormal",
+    "legacy": "HT_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "HeroType",
+    "metadata": "HtMain",
+    "legacy": "HT_MAIN",
+    "value": 1
+  },
+  {
+    "enum": "HeroType",
+    "metadata": "HtTrial",
+    "legacy": "HT_TRIAL",
+    "value": 2
+  },
+  {
+    "enum": "FurnitureType",
+    "metadata": "FtTobegiven",
+    "legacy": "FT_TOBEGIVEN",
+    "value": 0
+  },
+  {
+    "enum": "FurnitureType",
+    "metadata": "FtAccept",
+    "legacy": "FT_ACCEPT",
+    "value": 1
+  },
+  {
+    "enum": "PlayerSexType",
+    "metadata": "PstMale",
+    "legacy": "PST_MALE",
+    "value": 1
+  },
+  {
+    "enum": "PlayerSexType",
+    "metadata": "PstFemale",
+    "legacy": "PST_FEMALE",
+    "value": 2
+  },
+  {
+    "enum": "OrnamentAffixType",
+    "metadata": "OatNone",
+    "legacy": "OAT_NONE",
+    "value": 0
+  },
+  {
+    "enum": "OrnamentAffixType",
+    "metadata": "OatGoldenSide",
+    "legacy": "OAT_GOLDEN_SIDE",
+    "value": 1
+  },
+  {
+    "enum": "BuffFromType",
+    "metadata": "Skill",
+    "legacy": "SKILL",
+    "value": 1
+  },
+  {
+    "enum": "BuffFromType",
+    "metadata": "Scene",
+    "legacy": "SCENE",
+    "value": 2
+  },
+  {
+    "enum": "BuffFromType",
+    "metadata": "BehaviorTree",
+    "legacy": "BEHAVIOR_TREE",
+    "value": 3
+  },
+  {
+    "enum": "BuffFromType",
+    "metadata": "Fsm",
+    "legacy": "FSM",
+    "value": 4
+  },
+  {
+    "enum": "GroupManagerType",
+    "metadata": "GmtWorld",
+    "legacy": "GMT_WORLD",
+    "value": 1
+  },
+  {
+    "enum": "GroupManagerType",
+    "metadata": "GmtRogue",
+    "legacy": "GMT_ROGUE",
+    "value": 3
+  },
+  {
+    "enum": "GroupManagerType",
+    "metadata": "GmtTower",
+    "legacy": "GMT_TOWER",
+    "value": 4
+  },
+  {
+    "enum": "AliveStateType",
+    "metadata": "ASTAlive",
+    "legacy": "AST_Alive",
+    "value": 0
+  },
+  {
+    "enum": "AliveStateType",
+    "metadata": "ASTDead",
+    "legacy": "AST_Dead",
+    "value": 1
+  },
+  {
+    "enum": "AliveStateType",
+    "metadata": "ASTOverHurt",
+    "legacy": "AST_OverHurt",
+    "value": 2
+  },
+  {
+    "enum": "GroupManagerChangeSrc",
+    "metadata": "GmsDeaulft",
+    "legacy": "GMS_DEAULFT",
+    "value": 0
+  },
+  {
+    "enum": "GroupManagerChangeSrc",
+    "metadata": "GmsSwitch",
+    "legacy": "GMS_SWITCH",
+    "value": 1
+  },
+  {
+    "enum": "ChatInfoType",
+    "metadata": "ChatNormal",
+    "legacy": "CHAT_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "ChatInfoType",
+    "metadata": "ChatCommon",
+    "legacy": "CHAT_COMMON",
+    "value": 1
+  },
+  {
+    "enum": "ChatInfoType",
+    "metadata": "ChatEmoji",
+    "legacy": "CHAT_EMOJI",
+    "value": 2
+  },
+  {
+    "enum": "FishWeightStatusType",
+    "metadata": "FwstNormal",
+    "legacy": "FWST_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "FishWeightStatusType",
+    "metadata": "FwstMax",
+    "legacy": "FWST_MAX",
+    "value": 1
+  },
+  {
+    "enum": "FishWeightStatusType",
+    "metadata": "FwstMin",
+    "legacy": "FWST_MIN",
+    "value": 2
+  },
+  {
+    "enum": "FishWeightStatusType",
+    "metadata": "FwstNew",
+    "legacy": "FWST_NEW",
+    "value": 3
+  },
+  {
+    "enum": "CookFinishStatusType",
+    "metadata": "CfstNormal",
+    "legacy": "CFST_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "CookFinishStatusType",
+    "metadata": "CfstPerfect",
+    "legacy": "CFST_PERFECT",
+    "value": 1
+  },
+  {
+    "enum": "CookFinishStatusType",
+    "metadata": "CfstFail",
+    "legacy": "CFST_FAIL",
+    "value": 2
+  },
+  {
+    "enum": "CookFinishStatusType",
+    "metadata": "CfstCount",
+    "legacy": "CFST_COUNT",
+    "value": 3
+  },
+  {
+    "enum": "FoodType",
+    "metadata": "FtHp",
+    "legacy": "FT_HP",
+    "value": 1
+  },
+  {
+    "enum": "FoodType",
+    "metadata": "FtRevive",
+    "legacy": "FT_REVIVE",
+    "value": 2
+  },
+  {
+    "enum": "FoodType",
+    "metadata": "FtDefend",
+    "legacy": "FT_DEFEND",
+    "value": 3
+  },
+  {
+    "enum": "FoodType",
+    "metadata": "FtAttack",
+    "legacy": "FT_ATTACK",
+    "value": 4
+  },
+  {
+    "enum": "FoodType",
+    "metadata": "FtStamina",
+    "legacy": "FT_STAMINA",
+    "value": 5
+  },
+  {
+    "enum": "UseFoodTarget",
+    "metadata": "UftHero",
+    "legacy": "UFT_HERO",
+    "value": 0
+  },
+  {
+    "enum": "UseFoodTarget",
+    "metadata": "UftPet",
+    "legacy": "UFT_PET",
+    "value": 1
+  },
+  {
+    "enum": "HPRechargeType",
+    "metadata": "HprtValue",
+    "legacy": "HPRT_VALUE",
+    "value": 1
+  },
+  {
+    "enum": "HPRechargeType",
+    "metadata": "HprtRate",
+    "legacy": "HPRT_RATE",
+    "value": 2
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "GroupSystem",
+    "legacy": "GroupSystem",
+    "value": 4
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ShopSystem",
+    "legacy": "ShopSystem",
+    "value": 6
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ShopSpecial",
+    "legacy": "ShopSpecial",
+    "value": 680
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HomeSystem",
+    "legacy": "HomeSystem",
+    "value": 7
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HomeTechSystem",
+    "legacy": "HomeTechSystem",
+    "value": 702
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HomeBuildBag",
+    "legacy": "HomeBuildBag",
+    "value": 703
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "AchievementSystem",
+    "legacy": "AchievementSystem",
+    "value": 12
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "MailSystem",
+    "legacy": "MailSystem",
+    "value": 15
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "FriendSystem",
+    "legacy": "FriendSystem",
+    "value": 17
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChatSystem",
+    "legacy": "ChatSystem",
+    "value": 18
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "PersonalCardSystem",
+    "legacy": "PersonalCardSystem",
+    "value": 19
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChangeName",
+    "legacy": "ChangeName",
+    "value": 191
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChangePersonalSign",
+    "legacy": "ChangePersonalSign",
+    "value": 192
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "PhotoSystem",
+    "legacy": "PhotoSystem",
+    "value": 20
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HeroCharDataSystem",
+    "legacy": "HeroCharDataSystem",
+    "value": 26
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HeroCharDataStory",
+    "legacy": "HeroCharDataStory",
+    "value": 261
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HeroCharDataVoice",
+    "legacy": "HeroCharDataVoice",
+    "value": 262
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HeroCharDataStoryline",
+    "legacy": "HeroCharDataStoryline",
+    "value": 263
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "DungeonGate",
+    "legacy": "DungeonGate",
+    "value": 35
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "BaseMaterialDungeon",
+    "legacy": "BaseMaterialDungeon",
+    "value": 36
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HeroFavorSystem",
+    "legacy": "HeroFavorSystem",
+    "value": 50
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "TaskRandomSystem",
+    "legacy": "TaskRandomSystem",
+    "value": 70
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "WorldTimeSyncSystem",
+    "legacy": "WorldTimeSyncSystem",
+    "value": 95
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "StaminaBuy",
+    "legacy": "StaminaBuy",
+    "value": 99
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "PetColorSystem",
+    "legacy": "PetColorSystem",
+    "value": 161
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "PetFlashSystem",
+    "legacy": "PetFlashSystem",
+    "value": 162
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "PetColorFlashSystem",
+    "legacy": "PetColorFlashSystem",
+    "value": 163
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "KiboDuelTypeNpc",
+    "legacy": "KiboDuelTypeNpc",
+    "value": 1010
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "KiboDuelTypeLevels",
+    "legacy": "KiboDuelTypeLevels",
+    "value": 1011
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChangeHomeName",
+    "legacy": "ChangeHomeName",
+    "value": 1100
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChangePetName",
+    "legacy": "ChangePetName",
+    "value": 1101
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChangePetBagName",
+    "legacy": "ChangePetBagName",
+    "value": 1102
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChangeGroupName",
+    "legacy": "ChangeGroupName",
+    "value": 1103
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChangeFriendNickName",
+    "legacy": "ChangeFriendNickName",
+    "value": 1104
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChangeMapSignName",
+    "legacy": "ChangeMapSignName",
+    "value": 1105
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "ChangePhotoTemplateName",
+    "legacy": "ChangePhotoTemplateName",
+    "value": 1106
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "WaterMarkSystem",
+    "legacy": "WaterMarkSystem",
+    "value": 9901
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "CVShowSystem",
+    "legacy": "CVShowSystem",
+    "value": 9902
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "OrderBuildSystem",
+    "legacy": "OrderBuildSystem",
+    "value": 1301
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "StarSynthesisSystem",
+    "legacy": "StarSynthesisSystem",
+    "value": 10121
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "GodTowerSystem",
+    "legacy": "GodTowerSystem",
+    "value": 1501
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "PamiMailSystem",
+    "legacy": "PamiMailSystem",
+    "value": 60
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "MultiBattle",
+    "legacy": "MultiBattle",
+    "value": 1733
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "AssignTask",
+    "legacy": "AssignTask",
+    "value": 173
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "RogueSystem",
+    "legacy": "RogueSystem",
+    "value": 1401
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HomeDorm",
+    "legacy": "HomeDorm",
+    "value": 53
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HomeRanch",
+    "legacy": "HomeRanch",
+    "value": 171
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HomeCenter",
+    "legacy": "HomeCenter",
+    "value": 165
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "HomeBuildPack",
+    "legacy": "HomeBuildPack",
+    "value": 1502
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "CommunitySystem",
+    "legacy": "CommunitySystem",
+    "value": 74
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "BeginTrain",
+    "legacy": "BeginTrain",
+    "value": 1731
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "KiboDuelTask",
+    "legacy": "KiboDuelTask",
+    "value": 1732
+  },
+  {
+    "enum": "GMPGameSystemEnum",
+    "metadata": "RechargeSystem",
+    "legacy": "RechargeSystem",
+    "value": 601
+  },
+  {
+    "enum": "MedicineTargeType",
+    "metadata": "Single",
+    "legacy": "Single",
+    "value": 1
+  },
+  {
+    "enum": "MedicineTargeType",
+    "metadata": "All",
+    "legacy": "all",
+    "value": 2
+  },
+  {
+    "enum": "MedicineType",
+    "metadata": "Damage",
+    "legacy": "Damage",
+    "value": 1
+  },
+  {
+    "enum": "MedicineType",
+    "metadata": "Resistance",
+    "legacy": "Resistance",
+    "value": 2
+  },
+  {
+    "enum": "MedicineType",
+    "metadata": "Relive",
+    "legacy": "Relive",
+    "value": 3
+  },
+  {
+    "enum": "PlatformType",
+    "metadata": "PftPc",
+    "legacy": "PFT_PC",
+    "value": 0
+  },
+  {
+    "enum": "PlatformType",
+    "metadata": "PFTAndriod",
+    "legacy": "PFT_Andriod",
+    "value": 1
+  },
+  {
+    "enum": "PlatformType",
+    "metadata": "PftIos",
+    "legacy": "PFT_IOS",
+    "value": 2
+  },
+  {
+    "enum": "EnterGameType",
+    "metadata": "EGTNormal",
+    "legacy": "EGT_Normal",
+    "value": 1
+  },
+  {
+    "enum": "EnterGameType",
+    "metadata": "EGTReconnect",
+    "legacy": "EGT_Reconnect",
+    "value": 2
+  },
+  {
+    "enum": "EnterGameType",
+    "metadata": "EGTRefresh",
+    "legacy": "EGT_Refresh",
+    "value": 3
+  },
+  {
+    "enum": "FriendChangeType",
+    "metadata": "FriendChangeTypeNone",
+    "legacy": "FriendChangeTypeNone",
+    "value": 0
+  },
+  {
+    "enum": "FriendChangeType",
+    "metadata": "Add2FriendList",
+    "legacy": "Add2FriendList",
+    "value": 1
+  },
+  {
+    "enum": "FriendChangeType",
+    "metadata": "Add2BlackList",
+    "legacy": "Add2BlackList",
+    "value": 2
+  },
+  {
+    "enum": "FriendChangeType",
+    "metadata": "Add2ApplyList",
+    "legacy": "Add2ApplyList",
+    "value": 4
+  },
+  {
+    "enum": "FriendChangeType",
+    "metadata": "DelFromFriendList",
+    "legacy": "DelFromFriendList",
+    "value": 8
+  },
+  {
+    "enum": "FriendChangeType",
+    "metadata": "DelFromBlackList",
+    "legacy": "DelFromBlackList",
+    "value": 16
+  },
+  {
+    "enum": "FriendChangeType",
+    "metadata": "DelFromApplyList",
+    "legacy": "DelFromApplyList",
+    "value": 32
+  },
+  {
+    "enum": "FriendChangeType",
+    "metadata": "ClearApplyList",
+    "legacy": "ClearApplyList",
+    "value": 64
+  },
+  {
+    "enum": "FriendOPType",
+    "metadata": "FOLNone",
+    "legacy": "FOL_None",
+    "value": 0
+  },
+  {
+    "enum": "FriendOPType",
+    "metadata": "FOLFriend",
+    "legacy": "FOL_Friend",
+    "value": 1
+  },
+  {
+    "enum": "FriendOPType",
+    "metadata": "FOLApply",
+    "legacy": "FOL_Apply",
+    "value": 2
+  },
+  {
+    "enum": "FriendOPType",
+    "metadata": "FOLBan",
+    "legacy": "FOL_Ban",
+    "value": 3
+  },
+  {
+    "enum": "FriendOPVal",
+    "metadata": "FOTNone",
+    "legacy": "FOT_None",
+    "value": 0
+  },
+  {
+    "enum": "FriendOPVal",
+    "metadata": "FOTAdd",
+    "legacy": "FOT_Add",
+    "value": 1
+  },
+  {
+    "enum": "FriendOPVal",
+    "metadata": "FOTDel",
+    "legacy": "FOT_Del",
+    "value": 2
+  },
+  {
+    "enum": "FriendOPVal",
+    "metadata": "FOTAllAgree",
+    "legacy": "FOT_AllAgree",
+    "value": 3
+  },
+  {
+    "enum": "FriendOPVal",
+    "metadata": "FOTAllDel",
+    "legacy": "FOT_AllDel",
+    "value": 4
+  },
+  {
+    "enum": "ChatType",
+    "metadata": "CTPersonType",
+    "legacy": "CT_PersonType",
+    "value": 0
+  },
+  {
+    "enum": "ChatType",
+    "metadata": "CTGroupType",
+    "legacy": "CT_GroupType",
+    "value": 1
+  },
+  {
+    "enum": "ChatType",
+    "metadata": "CTWorldType",
+    "legacy": "CT_WorldType",
+    "value": 2
+  },
+  {
+    "enum": "GMMaskType",
+    "metadata": "GMMaskTypeNoCD",
+    "legacy": "GMMaskType_NoCD",
+    "value": 0
+  },
+  {
+    "enum": "GMMaskType",
+    "metadata": "GMMaskTypeNoDmg",
+    "legacy": "GMMaskType_NoDmg",
+    "value": 1
+  },
+  {
+    "enum": "GMMaskType",
+    "metadata": "GMMaskTypeDebugInfo",
+    "legacy": "GMMaskType_DebugInfo",
+    "value": 2
+  },
+  {
+    "enum": "GMMaskType",
+    "metadata": "GMMaskTypeWudi",
+    "legacy": "GMMaskType_Wudi",
+    "value": 3
+  },
+  {
+    "enum": "GMMaskType",
+    "metadata": "GMMaskTypeDali",
+    "legacy": "GMMaskType_Dali",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapBuildStatusType",
+    "metadata": "WmbstNormal",
+    "legacy": "WMBST_NORMAL",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapBuildStatusType",
+    "metadata": "WmbstBuilding",
+    "legacy": "WMBST_BUILDING",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapBuildStatusType",
+    "metadata": "WmbstUpgrading",
+    "legacy": "WMBST_UPGRADING",
+    "value": 3
+  },
+  {
+    "enum": "WorldMapBuildStatusType",
+    "metadata": "WmbstProduct",
+    "legacy": "WMBST_PRODUCT",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtHouse",
+    "legacy": "WMBT_HOUSE",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtProduct",
+    "legacy": "WMBT_PRODUCT",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtDecorate",
+    "legacy": "WMBT_DECORATE",
+    "value": 3
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtCanteen",
+    "legacy": "WMBT_CANTEEN",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtDorm",
+    "legacy": "WMBT_DORM",
+    "value": 5
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtPetCanteen",
+    "legacy": "WMBT_PET_CANTEEN",
+    "value": 6
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtProBuild",
+    "legacy": "WMBT_PRO_BUILD",
+    "value": 7
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtProOrnament",
+    "legacy": "WMBT_PRO_ORNAMENT",
+    "value": 8
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtProCommon",
+    "legacy": "WMBT_PRO_COMMON",
+    "value": 9
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtCook",
+    "legacy": "WMBT_COOK",
+    "value": 10
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtHatch",
+    "legacy": "WMBT_HATCH",
+    "value": 12
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtManage",
+    "legacy": "WMBT_MANAGE",
+    "value": 13
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtStorehouse",
+    "legacy": "WMBT_STOREHOUSE",
+    "value": 14
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtFieldNew",
+    "legacy": "WMBT_FIELD_NEW",
+    "value": 15
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtFieldHouse",
+    "legacy": "WMBT_FIELD_HOUSE",
+    "value": 16
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtParticleStore",
+    "legacy": "WMBT_PARTICLE_STORE",
+    "value": 17
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtHomeOrder",
+    "legacy": "WMBT_HOME_ORDER",
+    "value": 18
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtWarGodTower",
+    "legacy": "WMBT_WAR_GOD_TOWER",
+    "value": 23
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtRanch",
+    "legacy": "WMBT_RANCH",
+    "value": 53
+  },
+  {
+    "enum": "WorldMapBuildType",
+    "metadata": "WmbtField",
+    "legacy": "WMBT_FIELD",
+    "value": 54
+  },
+  {
+    "enum": "ProductType",
+    "metadata": "PTUnkown2",
+    "legacy": "PT_Unkown2",
+    "value": 2
+  },
+  {
+    "enum": "ProductType",
+    "metadata": "PTCook",
+    "legacy": "PT_Cook",
+    "value": 3
+  },
+  {
+    "enum": "ProductType",
+    "metadata": "PTUnkown6",
+    "legacy": "PT_Unkown6",
+    "value": 6
+  },
+  {
+    "enum": "ProductType",
+    "metadata": "PTUnkown7",
+    "legacy": "PT_Unkown7",
+    "value": 7
+  },
+  {
+    "enum": "FreeType",
+    "metadata": "FtPassive",
+    "legacy": "FT_PASSIVE",
+    "value": 1
+  },
+  {
+    "enum": "FreeType",
+    "metadata": "FtActive",
+    "legacy": "FT_ACTIVE",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapFieldStatusType",
+    "metadata": "WmfstClose",
+    "legacy": "WMFST_CLOSE",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapFieldStatusType",
+    "metadata": "WmfstOpen",
+    "legacy": "WMFST_OPEN",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapFieldStatusType",
+    "metadata": "WmfstCrop",
+    "legacy": "WMFST_CROP",
+    "value": 3
+  },
+  {
+    "enum": "WorldMapCropStatusType",
+    "metadata": "WmcstSeed",
+    "legacy": "WMCST_SEED",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapCropStatusType",
+    "metadata": "WmcstGrow",
+    "legacy": "WMCST_GROW",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapCropStatusType",
+    "metadata": "WmcstPreHarvest",
+    "legacy": "WMCST_PRE_HARVEST",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapCropStatusType",
+    "metadata": "WmcstHarvest",
+    "legacy": "WMCST_HARVEST",
+    "value": 3
+  },
+  {
+    "enum": "HomeResidentSpecialWorkType",
+    "metadata": "HrswScience",
+    "legacy": "HRSW_SCIENCE",
+    "value": 1
+  },
+  {
+    "enum": "HomeResidentSpecialWorkType",
+    "metadata": "HrswMax",
+    "legacy": "HRSW_MAX",
+    "value": 2
+  },
+  {
+    "enum": "PetStationedWorkStatusType",
+    "metadata": "PswstNone",
+    "legacy": "PSWST_NONE",
+    "value": 0
+  },
+  {
+    "enum": "PetStationedWorkStatusType",
+    "metadata": "PswstHomeRest",
+    "legacy": "PSWST_HOME_REST",
+    "value": 1
+  },
+  {
+    "enum": "PetStationedWorkStatusType",
+    "metadata": "PswstHomeWork",
+    "legacy": "PSWST_HOME_WORK",
+    "value": 2
+  },
+  {
+    "enum": "PetStationedWorkStatusType",
+    "metadata": "PswstWildRest",
+    "legacy": "PSWST_WILD_REST",
+    "value": 3
+  },
+  {
+    "enum": "PetStationedWorkStatusType",
+    "metadata": "PswstWildWork",
+    "legacy": "PSWST_WILD_WORK",
+    "value": 4
+  },
+  {
+    "enum": "PetStationedWorkStatusType",
+    "metadata": "PswstFieldWork",
+    "legacy": "PSWST_FIELD_WORK",
+    "value": 5
+  },
+  {
+    "enum": "PetStationedWorkStatusType",
+    "metadata": "PswstRanchWork",
+    "legacy": "PSWST_RANCH_WORK",
+    "value": 6
+  },
+  {
+    "enum": "PetStationedWorkStatusType",
+    "metadata": "PswstCenter",
+    "legacy": "PSWST_CENTER",
+    "value": 7
+  },
+  {
+    "enum": "TechSyncType",
+    "metadata": "TstExp",
+    "legacy": "TST_EXP",
+    "value": 1
+  },
+  {
+    "enum": "StationEventType",
+    "metadata": "SetCollect",
+    "legacy": "SET_COLLECT",
+    "value": 1
+  },
+  {
+    "enum": "StationEventType",
+    "metadata": "SetHomeProduct",
+    "legacy": "SET_HOME_PRODUCT",
+    "value": 2
+  },
+  {
+    "enum": "StationEventType",
+    "metadata": "SetHomeField",
+    "legacy": "SET_HOME_FIELD",
+    "value": 3
+  },
+  {
+    "enum": "StationEventType",
+    "metadata": "SetHomeRanch",
+    "legacy": "SET_HOME_RANCH",
+    "value": 4
+  },
+  {
+    "enum": "HomeShortcutBarType",
+    "metadata": "HsbtBuild",
+    "legacy": "HSBT_BUILD",
+    "value": 1
+  },
+  {
+    "enum": "HomeShortcutBarType",
+    "metadata": "HsbtCrop",
+    "legacy": "HSBT_CROP",
+    "value": 2
+  },
+  {
+    "enum": "HomePetAutoWorkType",
+    "metadata": "HpawtWater",
+    "legacy": "HPAWT_WATER",
+    "value": 1
+  },
+  {
+    "enum": "HomePetAutoWorkType",
+    "metadata": "HpawtHarvest",
+    "legacy": "HPAWT_HARVEST",
+    "value": 2
+  },
+  {
+    "enum": "HomePetAutoWorkType",
+    "metadata": "HpawtPlant",
+    "legacy": "HPAWT_PLANT",
+    "value": 3
+  },
+  {
+    "enum": "HomePetAutoWorkType",
+    "metadata": "HranchWork",
+    "legacy": "HRANCH_WORK",
+    "value": 4
+  },
+  {
+    "enum": "HomePetAutoWorkType",
+    "metadata": "HranchHarvest",
+    "legacy": "HRANCH_HARVEST",
+    "value": 5
+  },
+  {
+    "enum": "HomeOperateAutoWorkType",
+    "metadata": "HoawtAdd",
+    "legacy": "HOAWT_ADD",
+    "value": 1
+  },
+  {
+    "enum": "HomeOperateAutoWorkType",
+    "metadata": "HoawtDel",
+    "legacy": "HOAWT_DEL",
+    "value": 2
+  },
+  {
+    "enum": "HomeBuffValType",
+    "metadata": "HbvtNum",
+    "legacy": "HBVT_NUM",
+    "value": 1
+  },
+  {
+    "enum": "HomeBuffValType",
+    "metadata": "HbvtRatio",
+    "legacy": "HBVT_RATIO",
+    "value": 2
+  },
+  {
+    "enum": "HomeBuffValType",
+    "metadata": "HbvtTime",
+    "legacy": "HBVT_TIME",
+    "value": 3
+  },
+  {
+    "enum": "HomeBuffValType",
+    "metadata": "HbvtCatchPet",
+    "legacy": "HBVT_CATCH_PET",
+    "value": 4
+  },
+  {
+    "enum": "HomeBuffValType",
+    "metadata": "HbvtBattleAttr",
+    "legacy": "HBVT_BATTLE_ATTR",
+    "value": 5
+  },
+  {
+    "enum": "HomeBuffValCalcType",
+    "metadata": "HBVCTUncalc",
+    "legacy": "HBVCT_Uncalc",
+    "value": 0
+  },
+  {
+    "enum": "HomeBuffValCalcType",
+    "metadata": "HbvctOutval",
+    "legacy": "HBVCT_OUTVAL",
+    "value": 2
+  },
+  {
+    "enum": "HomeBuffValCalcType",
+    "metadata": "HbvctAdd",
+    "legacy": "HBVCT_ADD",
+    "value": 3
+  },
+  {
+    "enum": "HomeBuffValCalcType",
+    "metadata": "HbvctMax",
+    "legacy": "HBVCT_MAX",
+    "value": 4
+  },
+  {
+    "enum": "HomeBuffValCalcType",
+    "metadata": "HbvctAddmul",
+    "legacy": "HBVCT_ADDMUL",
+    "value": 5
+  },
+  {
+    "enum": "HomeBuffValCalcType",
+    "metadata": "HbvctSubmul",
+    "legacy": "HBVCT_SUBMUL",
+    "value": 6
+  },
+  {
+    "enum": "HomeBuffValCalcType",
+    "metadata": "HbvctMin",
+    "legacy": "HBVCT_MIN",
+    "value": 7
+  },
+  {
+    "enum": "HomeCropStateType",
+    "metadata": "HcstNone",
+    "legacy": "HCST_NONE",
+    "value": 0
+  },
+  {
+    "enum": "HomeCropStateType",
+    "metadata": "HcstSeed",
+    "legacy": "HCST_SEED",
+    "value": 1
+  },
+  {
+    "enum": "HomeCropStateType",
+    "metadata": "HcstGrow1",
+    "legacy": "HCST_GROW1",
+    "value": 2
+  },
+  {
+    "enum": "HomeCropStateType",
+    "metadata": "HcstGrow2",
+    "legacy": "HCST_GROW2",
+    "value": 3
+  },
+  {
+    "enum": "HomeCropStateType",
+    "metadata": "HcstHarvest",
+    "legacy": "HCST_HARVEST",
+    "value": 4
+  },
+  {
+    "enum": "HomeHubTabType",
+    "metadata": "HhttProduct",
+    "legacy": "HHTT_PRODUCT",
+    "value": 1
+  },
+  {
+    "enum": "HomeHubTabType",
+    "metadata": "HhttAutoWork",
+    "legacy": "HHTT_AUTO_WORK",
+    "value": 2
+  },
+  {
+    "enum": "HomeHubTabType",
+    "metadata": "HhttRanch",
+    "legacy": "HHTT_RANCH",
+    "value": 3
+  },
+  {
+    "enum": "HomeHubTabType",
+    "metadata": "HhttCollect",
+    "legacy": "HHTT_COLLECT",
+    "value": 4
+  },
+  {
+    "enum": "PetEggHatchState",
+    "metadata": "PehsNormal",
+    "legacy": "PEHS_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "PetEggHatchState",
+    "metadata": "PehsInHatchQueue",
+    "legacy": "PEHS_IN_HATCH_QUEUE",
+    "value": 1
+  },
+  {
+    "enum": "PetEggHatchState",
+    "metadata": "PehsStartHatch",
+    "legacy": "PEHS_START_HATCH",
+    "value": 2
+  },
+  {
+    "enum": "PetEggHatchState",
+    "metadata": "PehsFinishHatch",
+    "legacy": "PEHS_FINISH_HATCH",
+    "value": 3
+  },
+  {
+    "enum": "EUpDown",
+    "metadata": "EUDNone",
+    "legacy": "EUD_None",
+    "value": 0
+  },
+  {
+    "enum": "EUpDown",
+    "metadata": "EUDUp",
+    "legacy": "EUD_Up",
+    "value": 1
+  },
+  {
+    "enum": "EUpDown",
+    "metadata": "EUDDown",
+    "legacy": "EUD_Down",
+    "value": 2
+  },
+  {
+    "enum": "EOrderType",
+    "metadata": "EOTNone",
+    "legacy": "EOT_None",
+    "value": 0
+  },
+  {
+    "enum": "EOrderType",
+    "metadata": "EOTPlot",
+    "legacy": "EOT_Plot",
+    "value": 1
+  },
+  {
+    "enum": "EOrderType",
+    "metadata": "EOTFixed",
+    "legacy": "EOT_Fixed",
+    "value": 2
+  },
+  {
+    "enum": "EOrderType",
+    "metadata": "EOTMiddle",
+    "legacy": "EOT_Middle",
+    "value": 3
+  },
+  {
+    "enum": "EOrderType",
+    "metadata": "EOTHight",
+    "legacy": "EOT_Hight",
+    "value": 4
+  },
+  {
+    "enum": "EOrderState",
+    "metadata": "EOSNone",
+    "legacy": "EOS_None",
+    "value": 0
+  },
+  {
+    "enum": "EOrderState",
+    "metadata": "EOSAccept",
+    "legacy": "EOS_Accept",
+    "value": 1
+  },
+  {
+    "enum": "EOrderState",
+    "metadata": "EOSComplete",
+    "legacy": "EOS_Complete",
+    "value": 2
+  },
+  {
+    "enum": "KiboDuelType",
+    "metadata": "KDuelTypeNpc",
+    "legacy": "KDuelTypeNpc",
+    "value": 1
+  },
+  {
+    "enum": "KiboDuelType",
+    "metadata": "KDuelTypeLevels",
+    "legacy": "KDuelTypeLevels",
+    "value": 2
+  },
+  {
+    "enum": "KiboDuelStatus",
+    "metadata": "KdsNormal",
+    "legacy": "KDS_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "KiboDuelStatus",
+    "metadata": "KdsQuit",
+    "legacy": "KDS_QUIT",
+    "value": 1
+  },
+  {
+    "enum": "KiboDuelStatus",
+    "metadata": "KdsStart",
+    "legacy": "KDS_START",
+    "value": 2
+  },
+  {
+    "enum": "KiboDuelStatus",
+    "metadata": "KdsAgoing",
+    "legacy": "KDS_AGOING",
+    "value": 3
+  },
+  {
+    "enum": "KiboDuelStatus",
+    "metadata": "KdsEnd",
+    "legacy": "KDS_END",
+    "value": 4
+  },
+  {
+    "enum": "NestCoopSiteStatus",
+    "metadata": "NcssNone",
+    "legacy": "NCSS_NONE",
+    "value": 0
+  },
+  {
+    "enum": "NestCoopSiteStatus",
+    "metadata": "NcssActive",
+    "legacy": "NCSS_ACTIVE",
+    "value": 1
+  },
+  {
+    "enum": "NestCoopSiteStatus",
+    "metadata": "NcssFinish",
+    "legacy": "NCSS_FINISH",
+    "value": 2
+  },
+  {
+    "enum": "NestCoopSiteStatus",
+    "metadata": "NcssRunning",
+    "legacy": "NCSS_RUNNING",
+    "value": 3
+  },
+  {
+    "enum": "NestCoopLimitType",
+    "metadata": "NcltAll",
+    "legacy": "NCLT_ALL",
+    "value": 0
+  },
+  {
+    "enum": "NestCoopLimitType",
+    "metadata": "NcltCurrency",
+    "legacy": "NCLT_CURRENCY",
+    "value": 1
+  },
+  {
+    "enum": "NestCoopLimitType",
+    "metadata": "NcltCatch",
+    "legacy": "NCLT_CATCH",
+    "value": 2
+  },
+  {
+    "enum": "NestCoopLimitType",
+    "metadata": "NcltSpecial",
+    "legacy": "NCLT_SPECIAL",
+    "value": 3
+  },
+  {
+    "enum": "NestCoopStatus",
+    "metadata": "NccsNone",
+    "legacy": "NCCS_NONE",
+    "value": 0
+  },
+  {
+    "enum": "NestCoopStatus",
+    "metadata": "NccsQuit",
+    "legacy": "NCCS_QUIT",
+    "value": 1
+  },
+  {
+    "enum": "NestCoopStatus",
+    "metadata": "NccsReady1",
+    "legacy": "NCCS_READY1",
+    "value": 2
+  },
+  {
+    "enum": "NestCoopStatus",
+    "metadata": "NccsReady2",
+    "legacy": "NCCS_READY2",
+    "value": 7
+  },
+  {
+    "enum": "NestCoopStatus",
+    "metadata": "NccsQuitTimeout",
+    "legacy": "NCCS_QUIT_TIMEOUT",
+    "value": 8
+  },
+  {
+    "enum": "NestCoopStatus",
+    "metadata": "NccsPreStart",
+    "legacy": "NCCS_PRE_START",
+    "value": 9
+  },
+  {
+    "enum": "NestCoopStatus",
+    "metadata": "NccsStart",
+    "legacy": "NCCS_START",
+    "value": 3
+  },
+  {
+    "enum": "NestCoopStatus",
+    "metadata": "NccsWin",
+    "legacy": "NCCS_WIN",
+    "value": 4
+  },
+  {
+    "enum": "NestCoopStatus",
+    "metadata": "NccsLose",
+    "legacy": "NCCS_LOSE",
+    "value": 5
+  },
+  {
+    "enum": "NestCoopFinReason",
+    "metadata": "NcfrInvalid",
+    "legacy": "NCFR_INVALID",
+    "value": 0
+  },
+  {
+    "enum": "NestCoopFinReason",
+    "metadata": "NcfrKillBoss",
+    "legacy": "NCFR_KILL_BOSS",
+    "value": 1
+  },
+  {
+    "enum": "NestCoopFinReason",
+    "metadata": "NcfrTimeout",
+    "legacy": "NCFR_TIMEOUT",
+    "value": 2
+  },
+  {
+    "enum": "NestCoopFinReason",
+    "metadata": "NcfrKillClam",
+    "legacy": "NCFR_KILL_CLAM",
+    "value": 3
+  },
+  {
+    "enum": "NestCoopSummonType",
+    "metadata": "NcstNone",
+    "legacy": "NCST_NONE",
+    "value": 0
+  },
+  {
+    "enum": "NestCoopSummonType",
+    "metadata": "NcstPlayer",
+    "legacy": "NCST_PLAYER",
+    "value": 1
+  },
+  {
+    "enum": "NestCoopSummonType",
+    "metadata": "NcstNpc",
+    "legacy": "NCST_NPC",
+    "value": 2
+  },
+  {
+    "enum": "NestCoopSummonType",
+    "metadata": "NcstClam",
+    "legacy": "NCST_CLAM",
+    "value": 3
+  },
+  {
+    "enum": "NestCoopSummonType",
+    "metadata": "NcstTower",
+    "legacy": "NCST_TOWER",
+    "value": 4
+  },
+  {
+    "enum": "NestCoopStarlinkStatus",
+    "metadata": "NcslsNone",
+    "legacy": "NCSLS_NONE",
+    "value": 0
+  },
+  {
+    "enum": "NestCoopStarlinkStatus",
+    "metadata": "NcslsSucc",
+    "legacy": "NCSLS_SUCC",
+    "value": 1
+  },
+  {
+    "enum": "NestCoopStarlinkStatus",
+    "metadata": "NcslsFail",
+    "legacy": "NCSLS_FAIL",
+    "value": 2
+  },
+  {
+    "enum": "NestCoopStarlinkStatus",
+    "metadata": "NcslsAbort",
+    "legacy": "NCSLS_ABORT",
+    "value": 3
+  },
+  {
+    "enum": "NestCoopPlayerState",
+    "metadata": "NcpsNone",
+    "legacy": "NCPS_NONE",
+    "value": 0
+  },
+  {
+    "enum": "NestCoopPlayerState",
+    "metadata": "NcpsLoad",
+    "legacy": "NCPS_LOAD",
+    "value": 1
+  },
+  {
+    "enum": "NestCoopPlayerState",
+    "metadata": "NcpsReady",
+    "legacy": "NCPS_READY",
+    "value": 2
+  },
+  {
+    "enum": "NestCoopPlayerState",
+    "metadata": "NcpsQuit",
+    "legacy": "NCPS_QUIT",
+    "value": 3
+  },
+  {
+    "enum": "OperateSnackBagType",
+    "metadata": "OsbtSub",
+    "legacy": "OSBT_SUB",
+    "value": 0
+  },
+  {
+    "enum": "OperateSnackBagType",
+    "metadata": "OsbtAdd",
+    "legacy": "OSBT_ADD",
+    "value": 1
+  },
+  {
+    "enum": "OperateSnackBagType",
+    "metadata": "OsbtChangeLoc",
+    "legacy": "OSBT_CHANGE_LOC",
+    "value": 2
+  },
+  {
+    "enum": "FavorSourceType",
+    "metadata": "FstBattle",
+    "legacy": "FST_BATTLE",
+    "value": 1
+  },
+  {
+    "enum": "FavorSourceType",
+    "metadata": "FstFood",
+    "legacy": "FST_FOOD",
+    "value": 2
+  },
+  {
+    "enum": "FavorSourceType",
+    "metadata": "FstFruit",
+    "legacy": "FST_FRUIT",
+    "value": 3
+  },
+  {
+    "enum": "FavorSourceType",
+    "metadata": "FstCaress",
+    "legacy": "FST_CARESS",
+    "value": 4
+  },
+  {
+    "enum": "PetType",
+    "metadata": "PtNormal",
+    "legacy": "PT_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "PetType",
+    "metadata": "PtTrial",
+    "legacy": "PT_TRIAL",
+    "value": 2
+  },
+  {
+    "enum": "PetSpecialType",
+    "metadata": "PstNormal",
+    "legacy": "PST_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "PetSpecialType",
+    "metadata": "PstColor",
+    "legacy": "PST_COLOR",
+    "value": 1
+  },
+  {
+    "enum": "PetSpecialType",
+    "metadata": "PstFlash",
+    "legacy": "PST_FLASH",
+    "value": 2
+  },
+  {
+    "enum": "PetSpecialType",
+    "metadata": "PstFlashColor",
+    "legacy": "PST_FLASH_COLOR",
+    "value": 3
+  },
+  {
+    "enum": "PetState",
+    "metadata": "PetNormal",
+    "legacy": "PET_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "PetState",
+    "metadata": "PetHero",
+    "legacy": "PET_HERO",
+    "value": 2
+  },
+  {
+    "enum": "PetState",
+    "metadata": "PetRoulette",
+    "legacy": "PET_ROULETTE",
+    "value": 3
+  },
+  {
+    "enum": "PetState",
+    "metadata": "PetRide",
+    "legacy": "PET_RIDE",
+    "value": 4
+  },
+  {
+    "enum": "PetState",
+    "metadata": "PetWorking",
+    "legacy": "PET_WORKING",
+    "value": 5
+  },
+  {
+    "enum": "PetState",
+    "metadata": "PetResting",
+    "legacy": "PET_RESTING",
+    "value": 6
+  },
+  {
+    "enum": "PetState",
+    "metadata": "PetPuzzleRoulette",
+    "legacy": "PET_PUZZLE_ROULETTE",
+    "value": 7
+  },
+  {
+    "enum": "PetState",
+    "metadata": "PetHub",
+    "legacy": "PET_HUB",
+    "value": 8
+  },
+  {
+    "enum": "PetFSMStateType",
+    "metadata": "PfstNormal",
+    "legacy": "PFST_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "PetFSMStateType",
+    "metadata": "PfstWork",
+    "legacy": "PFST_WORK",
+    "value": 1
+  },
+  {
+    "enum": "PetFSMStateType",
+    "metadata": "PfstEat",
+    "legacy": "PFST_EAT",
+    "value": 2
+  },
+  {
+    "enum": "PetFSMStateType",
+    "metadata": "PfstPause",
+    "legacy": "PFST_PAUSE",
+    "value": 3
+  },
+  {
+    "enum": "PetFSMStateType",
+    "metadata": "PfstHub",
+    "legacy": "PFST_HUB",
+    "value": 4
+  },
+  {
+    "enum": "RogueGraphNodeType",
+    "metadata": "RgntNormal",
+    "legacy": "RGNT_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "RogueGraphNodeType",
+    "metadata": "RgntBegin",
+    "legacy": "RGNT_BEGIN",
+    "value": 1
+  },
+  {
+    "enum": "RogueGraphNodeType",
+    "metadata": "RgntEnd",
+    "legacy": "RGNT_END",
+    "value": 2
+  },
+  {
+    "enum": "RogueNodeType",
+    "metadata": "RgtShop",
+    "legacy": "RGT_SHOP",
+    "value": 0
+  },
+  {
+    "enum": "RogueNodeType",
+    "metadata": "RgtBattle",
+    "legacy": "RGT_BATTLE",
+    "value": 1
+  },
+  {
+    "enum": "RogueNodeType",
+    "metadata": "RgtRelex",
+    "legacy": "RGT_RELEX",
+    "value": 2
+  },
+  {
+    "enum": "RogueNodeType",
+    "metadata": "RgtCondition",
+    "legacy": "RGT_CONDITION",
+    "value": 3
+  },
+  {
+    "enum": "RogueNodeType",
+    "metadata": "RgtRandom",
+    "legacy": "RGT_RANDOM",
+    "value": 4
+  },
+  {
+    "enum": "RogueNodeType",
+    "metadata": "RgtNodegroup",
+    "legacy": "RGT_NODEGROUP",
+    "value": 5
+  },
+  {
+    "enum": "RogueDungeonState",
+    "metadata": "RdsNone",
+    "legacy": "RDS_NONE",
+    "value": 0
+  },
+  {
+    "enum": "RogueDungeonState",
+    "metadata": "RdsBefore",
+    "legacy": "RDS_BEFORE",
+    "value": 1
+  },
+  {
+    "enum": "RogueDungeonState",
+    "metadata": "RdsChosenb",
+    "legacy": "RDS_CHOSENB",
+    "value": 2
+  },
+  {
+    "enum": "RogueDungeonState",
+    "metadata": "RdsAfter",
+    "legacy": "RDS_AFTER",
+    "value": 3
+  },
+  {
+    "enum": "RogueDungeonState",
+    "metadata": "RdsChosena",
+    "legacy": "RDS_CHOSENA",
+    "value": 4
+  },
+  {
+    "enum": "TaskType",
+    "metadata": "TtMain",
+    "legacy": "TT_MAIN",
+    "value": 1
+  },
+  {
+    "enum": "TaskType",
+    "metadata": "TtBranch",
+    "legacy": "TT_BRANCH",
+    "value": 2
+  },
+  {
+    "enum": "TaskType",
+    "metadata": "TtGuide",
+    "legacy": "TT_GUIDE",
+    "value": 3
+  },
+  {
+    "enum": "TaskType",
+    "metadata": "TtActivity",
+    "legacy": "TT_ACTIVITY",
+    "value": 4
+  },
+  {
+    "enum": "TaskType",
+    "metadata": "TtDailyRandom",
+    "legacy": "TT_DAILY_RANDOM",
+    "value": 7
+  },
+  {
+    "enum": "TaskType",
+    "metadata": "TtJourney",
+    "legacy": "TT_JOURNEY",
+    "value": 9
+  },
+  {
+    "enum": "TaskNodeCollectType",
+    "metadata": "TnctAll",
+    "legacy": "TNCT_ALL",
+    "value": 0
+  },
+  {
+    "enum": "TaskNodeCollectType",
+    "metadata": "TnctSome",
+    "legacy": "TNCT_SOME",
+    "value": 1
+  },
+  {
+    "enum": "TaskNodeType",
+    "metadata": "TntStart",
+    "legacy": "TNT_START",
+    "value": 10
+  },
+  {
+    "enum": "TaskNodeType",
+    "metadata": "TntAction",
+    "legacy": "TNT_ACTION",
+    "value": 20
+  },
+  {
+    "enum": "TaskNodeType",
+    "metadata": "TntCondition",
+    "legacy": "TNT_CONDITION",
+    "value": 30
+  },
+  {
+    "enum": "TaskNodeType",
+    "metadata": "TntStartCondition",
+    "legacy": "TNT_START_CONDITION",
+    "value": 31
+  },
+  {
+    "enum": "TaskNodeType",
+    "metadata": "TntFailCondition",
+    "legacy": "TNT_FAIL_CONDITION",
+    "value": 32
+  },
+  {
+    "enum": "TaskNodeType",
+    "metadata": "TntCollect",
+    "legacy": "TNT_COLLECT",
+    "value": 33
+  },
+  {
+    "enum": "TaskNodeType",
+    "metadata": "TntBranch",
+    "legacy": "TNT_BRANCH",
+    "value": 34
+  },
+  {
+    "enum": "TaskNodeType",
+    "metadata": "TntEnd",
+    "legacy": "TNT_END",
+    "value": 50
+  },
+  {
+    "enum": "TaskNodeType",
+    "metadata": "TntJump",
+    "legacy": "TNT_JUMP",
+    "value": 60
+  },
+  {
+    "enum": "TaskNodeSubType",
+    "metadata": "TnstTask",
+    "legacy": "TNST_TASK",
+    "value": 3010
+  },
+  {
+    "enum": "TaskNodeSubType",
+    "metadata": "TnstLevel",
+    "legacy": "TNST_LEVEL",
+    "value": 3020
+  },
+  {
+    "enum": "TaskNodeSubType",
+    "metadata": "TnstHasItem",
+    "legacy": "TNST_HAS_ITEM",
+    "value": 2030
+  },
+  {
+    "enum": "TaskItemDefine",
+    "metadata": "TidMaxNum",
+    "legacy": "TID_MAX_NUM",
+    "value": 99
+  },
+  {
+    "enum": "TaskExternType",
+    "metadata": "TttActivity",
+    "legacy": "TTT_ACTIVITY",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstWorld",
+    "legacy": "WMST_WORLD",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstCampaign",
+    "legacy": "WMST_CAMPAIGN",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstHome",
+    "legacy": "WMST_HOME",
+    "value": 3
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstPublicWorld",
+    "legacy": "WMST_PUBLIC_WORLD",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstRogue",
+    "legacy": "WMST_ROGUE",
+    "value": 5
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstPbulicDorm",
+    "legacy": "WMST_PBULIC_DORM",
+    "value": 6
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstPriDorm",
+    "legacy": "WMST_PRI_DORM",
+    "value": 7
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstOtaku",
+    "legacy": "WMST_OTAKU",
+    "value": 10
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstInterim",
+    "legacy": "WMST_INTERIM",
+    "value": 11
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstMultiCampaign",
+    "legacy": "WMST_MULTI_CAMPAIGN",
+    "value": 12
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstKiboduel",
+    "legacy": "WMST_KIBODUEL",
+    "value": 13
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstPublicWorldShadow",
+    "legacy": "WMST_PUBLIC_WORLD_SHADOW",
+    "value": 14
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstPhotoGraph",
+    "legacy": "WMST_PHOTO_GRAPH",
+    "value": 20
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstHomeDorm",
+    "legacy": "WMST_HOME_DORM",
+    "value": 21
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstNestCoop",
+    "legacy": "WMST_NEST_COOP",
+    "value": 22
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstWhiteBox",
+    "legacy": "WMST_WHITE_BOX",
+    "value": 100
+  },
+  {
+    "enum": "WorldMapSceneType",
+    "metadata": "WmstInit",
+    "legacy": "WMST_INIT",
+    "value": 101
+  },
+  {
+    "enum": "WorldMapItemState",
+    "metadata": "WmisShow",
+    "legacy": "WMIS_SHOW",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapItemState",
+    "metadata": "WmisHide",
+    "legacy": "WMIS_HIDE",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapItemState",
+    "metadata": "WmisHomeBuildLvup",
+    "legacy": "WMIS_HOME_BUILD_LVUP",
+    "value": 110
+  },
+  {
+    "enum": "WorldMapDefine",
+    "metadata": "WmUpdateInterval",
+    "legacy": "WM_UPDATE_INTERVAL",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapDefine",
+    "metadata": "WmSaveInterval",
+    "legacy": "WM_SAVE_INTERVAL",
+    "value": 5000
+  },
+  {
+    "enum": "WorldMapDefine",
+    "metadata": "WmPlayerExpireTime",
+    "legacy": "WM_PLAYER_EXPIRE_TIME",
+    "value": 300
+  },
+  {
+    "enum": "WorldMapDefine",
+    "metadata": "WmExpireTime",
+    "legacy": "WM_EXPIRE_TIME",
+    "value": 360000
+  },
+  {
+    "enum": "WorldMapDefine",
+    "metadata": "WmMaxPlayerNum",
+    "legacy": "WM_MAX_PLAYER_NUM",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapDefine",
+    "metadata": "WmMaxCmdNum",
+    "legacy": "WM_MAX_CMD_NUM",
+    "value": 256
+  },
+  {
+    "enum": "WorldMapInstanceStatusType",
+    "metadata": "WmistCreate",
+    "legacy": "WMIST_CREATE",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapInstanceStatusType",
+    "metadata": "WmistLoading",
+    "legacy": "WMIST_LOADING",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapInstanceStatusType",
+    "metadata": "WmistLoaded",
+    "legacy": "WMIST_LOADED",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapPlayerStatusType",
+    "metadata": "WmpstNormal",
+    "legacy": "WMPST_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapPlayerStatusType",
+    "metadata": "WmpstMount",
+    "legacy": "WMPST_MOUNT",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapPlayerStatusType",
+    "metadata": "WmpstFish",
+    "legacy": "WMPST_FISH",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapPlayerStatusType",
+    "metadata": "WmpstAction",
+    "legacy": "WMPST_ACTION",
+    "value": 3
+  },
+  {
+    "enum": "WorldMapPlayerStatusType",
+    "metadata": "WmpstHome",
+    "legacy": "WMPST_HOME",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapPlayerStatusType",
+    "metadata": "WmpstSightsee",
+    "legacy": "WMPST_SIGHTSEE",
+    "value": 5
+  },
+  {
+    "enum": "WorldMapPlayerStatusType",
+    "metadata": "WmpstCount",
+    "legacy": "WMPST_COUNT",
+    "value": 6
+  },
+  {
+    "enum": "WorldMapPlayerMountStatusType",
+    "metadata": "WmpmstDefault",
+    "legacy": "WMPMST_DEFAULT",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapPlayerMountStatusType",
+    "metadata": "WmpmstGround",
+    "legacy": "WMPMST_GROUND",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapPlayerMountStatusType",
+    "metadata": "WmpmstFly",
+    "legacy": "WMPMST_FLY",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapPlayerMountStatusType",
+    "metadata": "WmpmstWaterSurface",
+    "legacy": "WMPMST_WATER_SURFACE",
+    "value": 3
+  },
+  {
+    "enum": "WorldMapPlayerMountStatusType",
+    "metadata": "WmpmstWaterUnder",
+    "legacy": "WMPMST_WATER_UNDER",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapTriggerType",
+    "metadata": "WmttNone",
+    "legacy": "WMTT_NONE",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapTriggerType",
+    "metadata": "WmttBattle",
+    "legacy": "WMTT_BATTLE",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapTriggerType",
+    "metadata": "WmttQuestStart",
+    "legacy": "WMTT_QUEST_START",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapTriggerType",
+    "metadata": "WmttQuestFinish",
+    "legacy": "WMTT_QUEST_FINISH",
+    "value": 3
+  },
+  {
+    "enum": "WorldMapTriggerType",
+    "metadata": "WmttInteract",
+    "legacy": "WMTT_INTERACT",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapTriggerType",
+    "metadata": "WmttStep",
+    "legacy": "WMTT_STEP",
+    "value": 5
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctMove",
+    "legacy": "WMCT_MOVE",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctInteract",
+    "legacy": "WMCT_INTERACT",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctBattleStart",
+    "legacy": "WMCT_BATTLE_START",
+    "value": 3
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctBattleFinish",
+    "legacy": "WMCT_BATTLE_FINISH",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctReset",
+    "legacy": "WMCT_RESET",
+    "value": 5
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctQuit",
+    "legacy": "WMCT_QUIT",
+    "value": 6
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctBuildLocate",
+    "legacy": "WMCT_BUILD_LOCATE",
+    "value": 7
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctBuildUnlocate",
+    "legacy": "WMCT_BUILD_UNLOCATE",
+    "value": 8
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctBuildCreate",
+    "legacy": "WMCT_BUILD_CREATE",
+    "value": 9
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctBuildCreateFinish",
+    "legacy": "WMCT_BUILD_CREATE_FINISH",
+    "value": 10
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctQuestStart",
+    "legacy": "WMCT_QUEST_START",
+    "value": 11
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctQuestFinish",
+    "legacy": "WMCT_QUEST_FINISH",
+    "value": 12
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctUnlockPoint",
+    "legacy": "WMCT_UNLOCK_POINT",
+    "value": 13
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctCropLocate",
+    "legacy": "WMCT_CROP_LOCATE",
+    "value": 14
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctCropUnlocate",
+    "legacy": "WMCT_CROP_UNLOCATE",
+    "value": 15
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctCropTake",
+    "legacy": "WMCT_CROP_TAKE",
+    "value": 16
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctMount",
+    "legacy": "WMCT_MOUNT",
+    "value": 17
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctGroup",
+    "legacy": "WMCT_GROUP",
+    "value": 18
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctPlayer",
+    "legacy": "WMCT_PLAYER",
+    "value": 19
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctName",
+    "legacy": "WMCT_NAME",
+    "value": 20
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctFace",
+    "legacy": "WMCT_FACE",
+    "value": 21
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctHomeLevel",
+    "legacy": "WMCT_HOME_LEVEL",
+    "value": 22
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctChat",
+    "legacy": "WMCT_CHAT",
+    "value": 23
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctKick",
+    "legacy": "WMCT_KICK",
+    "value": 24
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctPlayerStatus",
+    "legacy": "WMCT_PLAYER_STATUS",
+    "value": 25
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctProductStart",
+    "legacy": "WMCT_PRODUCT_START",
+    "value": 26
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctProductFinish",
+    "legacy": "WMCT_PRODUCT_FINISH",
+    "value": 27
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctProductCancel",
+    "legacy": "WMCT_PRODUCT_CANCEL",
+    "value": 28
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctFieldOpen",
+    "legacy": "WMCT_FIELD_OPEN",
+    "value": 29
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctFieldClose",
+    "legacy": "WMCT_FIELD_CLOSE",
+    "value": 30
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctFieldPlant",
+    "legacy": "WMCT_FIELD_PLANT",
+    "value": 31
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctFieldWater",
+    "legacy": "WMCT_FIELD_WATER",
+    "value": 32
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctFieldHarvest",
+    "legacy": "WMCT_FIELD_HARVEST",
+    "value": 33
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctFieldUnplant",
+    "legacy": "WMCT_FIELD_UNPLANT",
+    "value": 34
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctFieldAutoWater",
+    "legacy": "WMCT_FIELD_AUTO_WATER",
+    "value": 35
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctHouseRefresh",
+    "legacy": "WMCT_HOUSE_REFRESH",
+    "value": 36
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctRecord",
+    "legacy": "WMCT_RECORD",
+    "value": 37
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctTimer",
+    "legacy": "WMCT_TIMER",
+    "value": 38
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctPetCanteenRefresh",
+    "legacy": "WMCT_PET_CANTEEN_REFRESH",
+    "value": 39
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctHatchRefresh",
+    "legacy": "WMCT_HATCH_REFRESH",
+    "value": 40
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctCollectBuild",
+    "legacy": "WMCT_COLLECT_BUILD",
+    "value": 41
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctSpecial",
+    "legacy": "WMCT_SPECIAL",
+    "value": 42
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctRetract",
+    "legacy": "WMCT_RETRACT",
+    "value": 43
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctHomeInit",
+    "legacy": "WMCT_HOME_INIT",
+    "value": 44
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctHomeRefresh",
+    "legacy": "WMCT_HOME_REFRESH",
+    "value": 45
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctAced",
+    "legacy": "WMCT_ACED",
+    "value": 46
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctDynamicRefresh",
+    "legacy": "WMCT_DYNAMIC_REFRESH",
+    "value": 47
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctBluePrint",
+    "legacy": "WMCT_BLUE_PRINT",
+    "value": 48
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctReloadWorldFlow",
+    "legacy": "WMCT_RELOAD_WORLD_FLOW",
+    "value": 49
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctGmResetItem",
+    "legacy": "WMCT_GM_RESET_ITEM",
+    "value": 255
+  },
+  {
+    "enum": "WorldMapCmdType",
+    "metadata": "WmctEnter",
+    "legacy": "WMCT_ENTER",
+    "value": 256
+  },
+  {
+    "enum": "WorldMapQuestStatusType",
+    "metadata": "WmqstNone",
+    "legacy": "WMQST_NONE",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapQuestStatusType",
+    "metadata": "WmqstStart",
+    "legacy": "WMQST_START",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapQuestStatusType",
+    "metadata": "WmqstFinish",
+    "legacy": "WMQST_FINISH",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapPlayerDirtyType",
+    "metadata": "WmpdtMove",
+    "legacy": "WMPDT_MOVE",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapPlayerDirtyType",
+    "metadata": "WmpdtStatus",
+    "legacy": "WMPDT_STATUS",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapPlayerDirtyType",
+    "metadata": "WmpdtPet",
+    "legacy": "WMPDT_PET",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapPlayerDirtyType",
+    "metadata": "WmpdtMount",
+    "legacy": "WMPDT_MOUNT",
+    "value": 3
+  },
+  {
+    "enum": "WorldMapPlayerDirtyType",
+    "metadata": "WmpdtGroup",
+    "legacy": "WMPDT_GROUP",
+    "value": 4
+  },
+  {
+    "enum": "WorldMapPlayerDirtyType",
+    "metadata": "WmpdtName",
+    "legacy": "WMPDT_NAME",
+    "value": 5
+  },
+  {
+    "enum": "WorldMapPlayerDirtyType",
+    "metadata": "WmpdtFace",
+    "legacy": "WMPDT_FACE",
+    "value": 6
+  },
+  {
+    "enum": "WorldMapItemType",
+    "metadata": "WmitPrivate",
+    "legacy": "WMIT_PRIVATE",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapItemType",
+    "metadata": "WmitPublic",
+    "legacy": "WMIT_PUBLIC",
+    "value": 1
+  },
+  {
+    "enum": "CatchPetType",
+    "metadata": "CptSingle",
+    "legacy": "CPT_SINGLE",
+    "value": 1
+  },
+  {
+    "enum": "CatchPetType",
+    "metadata": "CptMuilt",
+    "legacy": "CPT_MUILT",
+    "value": 2
+  },
+  {
+    "enum": "WorldMapChangeStatusReason",
+    "metadata": "WmcsrNormal",
+    "legacy": "WMCSR_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapChangeStatusReason",
+    "metadata": "WmcsrDie",
+    "legacy": "WMCSR_DIE",
+    "value": 1
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotNone",
+    "legacy": "WOT_NONE",
+    "value": 0
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotNpc",
+    "legacy": "WOT_NPC",
+    "value": 1
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotEnemy",
+    "legacy": "WOT_ENEMY",
+    "value": 2
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotItem",
+    "legacy": "WOT_ITEM",
+    "value": 3
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotEnvironment",
+    "legacy": "WOT_ENVIRONMENT",
+    "value": 4
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotDestroy",
+    "legacy": "WOT_DESTROY",
+    "value": 12
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotPuzzleItem",
+    "legacy": "WOT_PUZZLE_ITEM",
+    "value": 13
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotTeleportSmall",
+    "legacy": "WOT_TELEPORT_SMALL",
+    "value": 21
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotTeleportBig",
+    "legacy": "WOT_TELEPORT_BIG",
+    "value": 22
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotTeleportEdge",
+    "legacy": "WOT_TELEPORT_EDGE",
+    "value": 23
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotTreasureChest",
+    "legacy": "WOT_TREASURE_CHEST",
+    "value": 30
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotPetEgg",
+    "legacy": "WOT_PET_EGG",
+    "value": 31
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotMonster",
+    "legacy": "WOT_MONSTER",
+    "value": 50
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotRandomMonster",
+    "legacy": "WOT_RANDOM_MONSTER",
+    "value": 51
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotInvisibleWall",
+    "legacy": "WOT_INVISIBLE_WALL",
+    "value": 71
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotTrigger",
+    "legacy": "WOT_TRIGGER",
+    "value": 73
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotPuzzle",
+    "legacy": "WOT_PUZZLE",
+    "value": 101
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotPuzzleProperty",
+    "legacy": "WOT_PUZZLE_PROPERTY",
+    "value": 161
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotPuzzleSkill",
+    "legacy": "WOT_PUZZLE_SKILL",
+    "value": 162
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotPuzzleWumi",
+    "legacy": "WOT_PUZZLE_WUMI",
+    "value": 163
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotHomeItem",
+    "legacy": "WOT_HOME_ITEM",
+    "value": 201
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotBattleCampaign",
+    "legacy": "WOT_BATTLE_CAMPAIGN",
+    "value": 301
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotWorldColletBuild",
+    "legacy": "WOT_WORLD_COLLET_BUILD",
+    "value": 302
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotDungeonTeleport",
+    "legacy": "WOT_DUNGEON_TELEPORT",
+    "value": 303
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotDungeonReward",
+    "legacy": "WOT_DUNGEON_REWARD",
+    "value": 304
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotDungeonDropArea",
+    "legacy": "WOT_DUNGEON_DROP_AREA",
+    "value": 305
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotDungeonActive",
+    "legacy": "WOT_DUNGEON_ACTIVE",
+    "value": 306
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotRandomTaskArea",
+    "legacy": "WOT_RANDOM_TASK_AREA",
+    "value": 307
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotWeekBoss",
+    "legacy": "WOT_WEEK_BOSS",
+    "value": 308
+  },
+  {
+    "enum": "WorldObjType",
+    "metadata": "WotFish",
+    "legacy": "WOT_FISH",
+    "value": 309
+  },
+  {
+    "enum": "WorldObjRefreshType",
+    "metadata": "WortFinish",
+    "legacy": "WORT_FINISH",
+    "value": 1
+  },
+  {
+    "enum": "WorldObjRefreshType",
+    "metadata": "WortDaily",
+    "legacy": "WORT_DAILY",
+    "value": 2
+  },
+  {
+    "enum": "WorldObjRefreshType",
+    "metadata": "WortGroupDaily",
+    "legacy": "WORT_GROUP_DAILY",
+    "value": 4
+  },
+  {
+    "enum": "WorldObjRefreshType",
+    "metadata": "WortWeekly",
+    "legacy": "WORT_WEEKLY",
+    "value": 5
+  },
+  {
+    "enum": "WorldObjRefreshType",
+    "metadata": "WortFinishDaily",
+    "legacy": "WORT_FINISH_DAILY",
+    "value": 6
+  },
+  {
+    "enum": "WorldMonsterSettleType",
+    "metadata": "WmstNormal",
+    "legacy": "WMST_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "WorldMonsterSettleType",
+    "metadata": "WmstRounds",
+    "legacy": "WMST_ROUNDS",
+    "value": 1
+  },
+  {
+    "enum": "WorldMapTransportType",
+    "metadata": "WmttMinimap",
+    "legacy": "WMTT_MINIMAP",
+    "value": 0
+  },
+  {
+    "enum": "WorldMapTransportType",
+    "metadata": "WmttTransdoor",
+    "legacy": "WMTT_TRANSDOOR",
+    "value": 1
+  },
+  {
+    "enum": "WorldObjInteractType",
+    "metadata": "InteractNormal",
+    "legacy": "INTERACT_NORMAL",
+    "value": 0
+  },
+  {
+    "enum": "WorldObjInteractType",
+    "metadata": "InteractCollectTool",
+    "legacy": "INTERACT_COLLECT_TOOL",
+    "value": 1
+  },
+  {
+    "enum": "WorldObjInteractType",
+    "metadata": "InteractAttacked",
+    "legacy": "INTERACT_ATTACKED",
+    "value": 2
+  },
+  {
+    "enum": "ExtContextType",
+    "metadata": "EctQiboPuzzle",
+    "legacy": "ECT_QIBO_PUZZLE",
+    "value": 1
+  },
+  {
+    "enum": "PlayerActiveBehavior",
+    "metadata": "PabFall",
+    "legacy": "PAB_FALL",
+    "value": 1
+  },
+  {
+    "enum": "PlayerActiveBehavior",
+    "metadata": "PabReviveLastPoint",
+    "legacy": "PAB_REVIVE_LAST_POINT",
+    "value": 2
+  },
+  {
+    "enum": "PlayerActiveBehavior",
+    "metadata": "PabNearTransPoint",
+    "legacy": "PAB_NEAR_TRANS_POINT",
+    "value": 3
+  },
+  {
+    "enum": "PlayableStatusType",
+    "metadata": "PstNone",
+    "legacy": "PST_NONE",
+    "value": 0
+  },
+  {
+    "enum": "PlayableStatusType",
+    "metadata": "PstStart",
+    "legacy": "PST_START",
+    "value": 1
+  },
+  {
+    "enum": "PlayableStatusType",
+    "metadata": "PstComplete",
+    "legacy": "PST_COMPLETE",
+    "value": 2
+  },
+  {
+    "enum": "PlayableStatusType",
+    "metadata": "PstFinish",
+    "legacy": "PST_FINISH",
+    "value": 3
+  },
+  {
+    "enum": "WorldVotingType",
+    "metadata": "WorldVotingTypeNone",
+    "legacy": "WorldVotingType_None",
+    "value": 0
+  },
+  {
+    "enum": "WorldVotingType",
+    "metadata": "WorldVotingTypeTimeLine",
+    "legacy": "WorldVotingType_TimeLine",
+    "value": 1
+  },
+  {
+    "enum": "WorldVotingType",
+    "metadata": "WorldVotingTypeTransfer",
+    "legacy": "WorldVotingType_Transfer",
+    "value": 2
+  },
+  {
+    "enum": "WorldVotingVal",
+    "metadata": "WorldVotingValNone",
+    "legacy": "WorldVotingVal_None",
+    "value": 0
+  },
+  {
+    "enum": "WorldVotingVal",
+    "metadata": "WorldVotingValWaiver",
+    "legacy": "WorldVotingVal_Waiver",
+    "value": 1
+  },
+  {
+    "enum": "WorldVotingVal",
+    "metadata": "WorldVotingValNo",
+    "legacy": "WorldVotingVal_No",
+    "value": 2
+  },
+  {
+    "enum": "WorldVotingVal",
+    "metadata": "WorldVotingValYes",
+    "legacy": "WorldVotingVal_Yes",
+    "value": 3
+  }
+]

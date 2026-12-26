@@ -1,0 +1,1436 @@
+{
+  "explore_level": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "regionid",
+      "u32"
+    ],
+    [
+      "lv",
+      "u32"
+    ],
+    [
+      "explore_level",
+      "[]const u8"
+    ],
+    [
+      "exp",
+      "u32"
+    ],
+    [
+      "reward",
+      "[]const [3]u32"
+    ],
+    [
+      "if_fly",
+      "u1"
+    ]
+  ],
+  "hero": [
+    [
+      "id",
+      "u24"
+    ],
+    [
+      "name",
+      "LangString"
+    ],
+    [
+      "english_name",
+      "[:0]const u8"
+    ],
+    [
+      "is_collect",
+      "u32"
+    ],
+    [
+      "favor",
+      "u32"
+    ],
+    [
+      "rarity",
+      "u32"
+    ],
+    [
+      "groups",
+      "u32"
+    ],
+    [
+      "cost",
+      "u32"
+    ],
+    [
+      "position",
+      "u32"
+    ],
+    [
+      "battle_tag",
+      "[]const u32"
+    ],
+    [
+      "element",
+      "u32"
+    ],
+    [
+      "unit_id",
+      "u32"
+    ],
+    [
+      "voice",
+      "[]const u8"
+    ],
+    [
+      "avatar_texture",
+      "[]const []const u8"
+    ],
+    [
+      "uiperform",
+      "[]const u8"
+    ],
+    [
+      "uibackground",
+      "[]const u8"
+    ],
+    [
+      "uibackground_gift",
+      "[]const u8"
+    ],
+    [
+      "level_up_param",
+      "[]const f32"
+    ],
+    [
+      "starlink_param",
+      "[]const f32"
+    ],
+    [
+      "ui_charging",
+      "[]const u8"
+    ],
+    [
+      "ui_charging_param",
+      "u32"
+    ],
+    [
+      "attack_skill",
+      "u32"
+    ],
+    [
+      "level_up_type",
+      "u32"
+    ],
+    [
+      "skill_list",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "aerial_skill_list",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "passive_skill_list",
+      "[]const u32"
+    ],
+    [
+      "home_skill_list",
+      "[]const u32"
+    ],
+    [
+      "backup_skill_list",
+      "[]const u32"
+    ],
+    [
+      "skill_bytes_path",
+      "[]const [2][]const u8"
+    ],
+    [
+      "lifeskill_desc",
+      "LangString"
+    ],
+    [
+      "weapon_type",
+      "u32"
+    ],
+    [
+      "weapon_default",
+      "u32"
+    ],
+    [
+      "skill_system",
+      "[]const u32"
+    ],
+    [
+      "dec",
+      "LangString"
+    ],
+    [
+      "property_id",
+      "u32"
+    ],
+    [
+      "leave_behavior_id",
+      "u32"
+    ],
+    [
+      "is_usable",
+      "u32"
+    ],
+    [
+      "main_elementld",
+      "[]const u32"
+    ],
+    [
+      "collision_type",
+      "u32"
+    ],
+    [
+      "swim_param",
+      "[]const f32"
+    ],
+    [
+      "nest_coop_team",
+      "[]const [3]f32"
+    ],
+    [
+      "nest_coop_team_action",
+      "[]const u8"
+    ],
+    [
+      "kibo_duel_info",
+      "[]const [3]f32"
+    ],
+    [
+      "kibo_duel_formation",
+      "[]const [3]f32"
+    ],
+    [
+      "gift_info",
+      "[]const [3]f32"
+    ],
+    [
+      "gift_action",
+      "[]const u8"
+    ],
+    [
+      "fish_action",
+      "u32"
+    ],
+    [
+      "cut_stone_param",
+      "[]const f32"
+    ],
+    [
+      "cut_tree_param",
+      "[]const f32"
+    ],
+    [
+      "playercard_dress",
+      "[]const []const u32"
+    ],
+    [
+      "enter_skill_offset",
+      "f32"
+    ],
+    [
+      "hero_pixel_idle",
+      "[]const u8"
+    ],
+    [
+      "hero_pixel_walk",
+      "[]const u8"
+    ],
+    [
+      "nestcoop_success_action",
+      "[]const u8"
+    ]
+  ],
+  "hero_level": [
+    [
+      "lv",
+      "u8"
+    ],
+    [
+      "exp",
+      "u32"
+    ],
+    [
+      "condition",
+      "[]const u32"
+    ]
+  ],
+  "mount": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "name",
+      "LangString"
+    ],
+    [
+      "move_type",
+      "[]const u32"
+    ],
+    [
+      "default_move_type",
+      "u32"
+    ],
+    [
+      "default_move_type_water",
+      "u32"
+    ],
+    [
+      "move_desc",
+      "LangString"
+    ],
+    [
+      "desc",
+      "LangString"
+    ],
+    [
+      "rarity",
+      "u32"
+    ],
+    [
+      "control_config",
+      "[]const u8"
+    ],
+    [
+      "icon",
+      "[]const u8"
+    ],
+    [
+      "default_saddle",
+      "[]const u8"
+    ],
+    [
+      "unlock_condition",
+      "[]const u32"
+    ],
+    [
+      "homelevelshow",
+      "u32"
+    ],
+    [
+      "fast_move_speed",
+      "u32"
+    ],
+    [
+      "deceleration",
+      "u32"
+    ],
+    [
+      "max_fly_distance",
+      "u32"
+    ],
+    [
+      "landing_distance",
+      "u32"
+    ],
+    [
+      "sprint_cd",
+      "[]const f32"
+    ],
+    [
+      "collision_type",
+      "u32"
+    ],
+    [
+      "consume",
+      "[3][2]f32"
+    ],
+    [
+      "dash_cost",
+      "f32"
+    ],
+    [
+      "jump_cost",
+      "f32"
+    ],
+    [
+      "skill_cost",
+      "f32"
+    ],
+    [
+      "min_water_depth",
+      "f32"
+    ],
+    [
+      "collider_info",
+      "[4]f32"
+    ],
+    [
+      "skill_ability",
+      "u32"
+    ]
+  ],
+  "mount_saddle": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "name",
+      "LangString"
+    ],
+    [
+      "desc",
+      "LangString"
+    ],
+    [
+      "special_desc",
+      "LangString"
+    ],
+    [
+      "icon",
+      "[]const u8"
+    ],
+    [
+      "rarity",
+      "u32"
+    ],
+    [
+      "default_saddle",
+      "[]const u8"
+    ],
+    [
+      "default_id",
+      "u32"
+    ]
+  ],
+  "pet": [
+    [
+      "id",
+      "u24"
+    ],
+    [
+      "name",
+      "LangString"
+    ],
+    [
+      "unit_id",
+      "u32"
+    ],
+    [
+      "element",
+      "[]const u32"
+    ],
+    [
+      "egg",
+      "u32"
+    ],
+    [
+      "race",
+      "[]const u32"
+    ],
+    [
+      "pet_stage",
+      "u32"
+    ],
+    [
+      "is_rename",
+      "bool"
+    ],
+    [
+      "battle_tag",
+      "[]const u32"
+    ],
+    [
+      "size",
+      "u32"
+    ],
+    [
+      "desc",
+      "LangString"
+    ],
+    [
+      "unit_rotation_type",
+      "u32"
+    ],
+    [
+      "body_type",
+      "u32"
+    ],
+    [
+      "unit_position_get",
+      "[3]f32"
+    ],
+    [
+      "unit_rotation_get",
+      "[3]f32"
+    ],
+    [
+      "unit_scale",
+      "u32"
+    ],
+    [
+      "unit_position",
+      "[]const f32"
+    ],
+    [
+      "unit_camera_position",
+      "[]const f32"
+    ],
+    [
+      "pet_icon",
+      "[]const u8"
+    ],
+    [
+      "pet_pixel_icon",
+      "[]const u8"
+    ],
+    [
+      "pet_pixel_position",
+      "[3]f32"
+    ],
+    [
+      "kibo_box_card_icon",
+      "[]const []const u8"
+    ],
+    [
+      "kibo_card_icon",
+      "[]const u8"
+    ],
+    [
+      "pet_talk_icon",
+      "[]const u8"
+    ],
+    [
+      "name_sp",
+      "[]const LangString"
+    ],
+    [
+      "kibo_box_card_icon_sp",
+      "[]const []const []const u8"
+    ],
+    [
+      "kibo_card_icon_sp",
+      "[]const []const u8"
+    ],
+    [
+      "kibo_multi_team_hub_card_icon",
+      "[]const u8"
+    ],
+    [
+      "kibo_multi_team_hub_card_fv",
+      "[]const u8"
+    ],
+    [
+      "kibo_multi_team_hub_card_bg",
+      "[]const u8"
+    ],
+    [
+      "pet_talk_icon_sp",
+      "[]const []const u8"
+    ],
+    [
+      "pet_icon_sp",
+      "[]const []const u8"
+    ],
+    [
+      "pet_pixel_icon_sp",
+      "[]const []const u8"
+    ],
+    [
+      "pet_pixel_position_sp",
+      "[]const [3]f32"
+    ],
+    [
+      "grade_score_sp",
+      "[]const u32"
+    ],
+    [
+      "pet_special",
+      "[]const u8"
+    ],
+    [
+      "pet_special_weight",
+      "[]const u8"
+    ],
+    [
+      "grade_score",
+      "u32"
+    ],
+    [
+      "is_catch",
+      "bool"
+    ],
+    [
+      "catch_hp",
+      "u32"
+    ],
+    [
+      "catch_modulus",
+      "u32"
+    ],
+    [
+      "catch_radian_modulus",
+      "u32"
+    ],
+    [
+      "growth_attribute",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "base_attribute",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "dna",
+      "[]const [2]u32"
+    ],
+    [
+      "is_battle",
+      "bool"
+    ],
+    [
+      "pet_stay_type",
+      "u32"
+    ],
+    [
+      "stay_time",
+      "u32"
+    ],
+    [
+      "behavior_type",
+      "u32"
+    ],
+    [
+      "signature_skill_list",
+      "[]const [3]u32"
+    ],
+    [
+      "blink_skill_list",
+      "[]const [3]u32"
+    ],
+    [
+      "skill_list_count",
+      "u32"
+    ],
+    [
+      "skill_list",
+      "[]const [3]u32"
+    ],
+    [
+      "r_propertyskill_count",
+      "u32"
+    ],
+    [
+      "r_propertyskill_list",
+      "[]const [3]u32"
+    ],
+    [
+      "f_propertyskill_list",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "break_skill_list",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "fixed_skill_list",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "skill_bytes_path",
+      "[]const []const []const u8"
+    ],
+    [
+      "property_id",
+      "u32"
+    ],
+    [
+      "collision_type",
+      "u32"
+    ],
+    [
+      "kibo_duel_tag",
+      "[]const u32"
+    ],
+    [
+      "kibo_skill_list",
+      "[]const []const u32"
+    ],
+    [
+      "b_propertyskill_list",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "kibo_b_propertyskill_list",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "aim_range",
+      "[]const f32"
+    ],
+    [
+      "cf",
+      "[]const u8"
+    ],
+    [
+      "kibo_set_time",
+      "u32"
+    ],
+    [
+      "kibo_type",
+      "u32"
+    ],
+    [
+      "kibo_base_attribute",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "feature",
+      "[]const u32"
+    ],
+    [
+      "petlong_icon",
+      "[]const u8"
+    ],
+    [
+      "puzzle_type",
+      "[]const u32"
+    ],
+    [
+      "pet_puzzle_icon",
+      "[]const u8"
+    ],
+    [
+      "species_id",
+      "u32"
+    ],
+    [
+      "move_type",
+      "[]const u32"
+    ],
+    [
+      "default_move_type",
+      "u32"
+    ],
+    [
+      "iconography_num",
+      "u32"
+    ],
+    [
+      "iconography_num_suffix",
+      "[]const u8"
+    ],
+    [
+      "iconographyshow",
+      "u32"
+    ],
+    [
+      "iconography_task_id",
+      "[]const u32"
+    ],
+    [
+      "iconography_unit_position",
+      "[]const f32"
+    ],
+    [
+      "iconography_drop",
+      "[]const u32"
+    ],
+    [
+      "iconography_map_pos",
+      "[]const []const u32"
+    ],
+    [
+      "kibo_dna_list",
+      "[]const u32"
+    ],
+    [
+      "house_type",
+      "u32"
+    ],
+    [
+      "no_shadow",
+      "[]const []const u8"
+    ],
+    [
+      "pet_daily_refresh_prob",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "pet_once_refresh_prob",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "pet_nest_prob",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "petrare",
+      "u32"
+    ]
+  ],
+  "pet_grade": [
+    [
+      "id",
+      "u8"
+    ],
+    [
+      "grade",
+      "[2]u32"
+    ],
+    [
+      "grade_score",
+      "[]const u8"
+    ],
+    [
+      "grade_background",
+      "[]const u8"
+    ],
+    [
+      "icon",
+      "[]const u8"
+    ],
+    [
+      "icon_square",
+      "[]const u8"
+    ],
+    [
+      "pet_pixel_base",
+      "[]const u8"
+    ],
+    [
+      "pet_grade_frame",
+      "[]const u8"
+    ],
+    [
+      "name",
+      "[:0]const u8"
+    ]
+  ],
+  "pet_learningenum": [
+    [
+      "id",
+      "u8"
+    ],
+    [
+      "name",
+      "LangString"
+    ],
+    [
+      "enum_num",
+      "u8"
+    ],
+    [
+      "order",
+      "u8"
+    ],
+    [
+      "color",
+      "[]const u8"
+    ],
+    [
+      "new_icon",
+      "[]const u8"
+    ]
+  ],
+  "pet_learningtalent": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "level",
+      "[]const u8"
+    ],
+    [
+      "type",
+      "u8"
+    ],
+    [
+      "enum_id",
+      "u8"
+    ],
+    [
+      "range",
+      "[2]u32"
+    ]
+  ],
+  "pet_level": [
+    [
+      "lv",
+      "u8"
+    ],
+    [
+      "exp",
+      "u32"
+    ],
+    [
+      "condition",
+      "[]const u32"
+    ]
+  ],
+  "pet_rank": [
+    [
+      "pet_id",
+      "u24"
+    ],
+    [
+      "pet_group",
+      "u32"
+    ],
+    [
+      "pet_group_name",
+      "LangString"
+    ],
+    [
+      "next_pet_id",
+      "u24"
+    ],
+    [
+      "rank_breakthrough_item",
+      "[]const [3]u32"
+    ],
+    [
+      "rank_breakthrough_coin",
+      "u32"
+    ],
+    [
+      "level_need",
+      "u32"
+    ],
+    [
+      "evo_perform",
+      "[]const u8"
+    ],
+    [
+      "loop_frame",
+      "u32"
+    ],
+    [
+      "evolution_pre",
+      "[]const u8"
+    ],
+    [
+      "evolution_after_start",
+      "[]const u8"
+    ],
+    [
+      "pet1_scale",
+      "u32"
+    ],
+    [
+      "pet1_rotation",
+      "[]const f32"
+    ],
+    [
+      "pet2_scale",
+      "u32"
+    ],
+    [
+      "pet2_rotation",
+      "[]const f32"
+    ],
+    [
+      "color1",
+      "[]const u8"
+    ]
+  ],
+  "player_level": [
+    [
+      "id",
+      "u8"
+    ],
+    [
+      "exp",
+      "u32"
+    ],
+    [
+      "stamina",
+      "u32"
+    ],
+    [
+      "reward",
+      "[]const []const u32"
+    ]
+  ],
+  "skill_level": [
+    [
+      "id",
+      "[]const u8"
+    ],
+    [
+      "skill_id",
+      "u32"
+    ],
+    [
+      "level",
+      "u32"
+    ],
+    [
+      "can_up",
+      "u1"
+    ],
+    [
+      "gold",
+      "u32"
+    ],
+    [
+      "item",
+      "[]const []const u32"
+    ],
+    [
+      "hero_level",
+      "u32"
+    ],
+    [
+      "hero_rank",
+      "u32"
+    ],
+    [
+      "sub_skill_id",
+      "u32"
+    ],
+    [
+      "cool_down",
+      "u32"
+    ],
+    [
+      "sp_cost",
+      "u32"
+    ],
+    [
+      "skill_describe",
+      "LangString"
+    ],
+    [
+      "skill_describe_detail",
+      "LangString"
+    ],
+    [
+      "name",
+      "[]const LangString"
+    ],
+    [
+      "value",
+      "[]const []const u8"
+    ],
+    [
+      "skill_special_desc",
+      "LangString"
+    ]
+  ],
+  "soulessence": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "name",
+      "LangString"
+    ],
+    [
+      "rarity",
+      "u32"
+    ],
+    [
+      "valid_profession",
+      "[]const u32"
+    ],
+    [
+      "attribute",
+      "u32"
+    ],
+    [
+      "reishi_skill",
+      "u32"
+    ],
+    [
+      "reishi_exp",
+      "u32"
+    ],
+    [
+      "icon",
+      "[]const []const u8"
+    ],
+    [
+      "resource_path",
+      "[]const u8"
+    ],
+    [
+      "cg_path",
+      "[]const u8"
+    ],
+    [
+      "ui_path",
+      "[]const u8"
+    ],
+    [
+      "desc",
+      "LangString"
+    ],
+    [
+      "video",
+      "[]const u8"
+    ],
+    [
+      "video_sound",
+      "[]const u8"
+    ],
+    [
+      "animation_sound",
+      "[]const u8"
+    ],
+    [
+      "task",
+      "u32"
+    ],
+    [
+      "story",
+      "u32"
+    ],
+    [
+      "story_lock",
+      "[]const []const u32"
+    ],
+    [
+      "is_valid",
+      "u1"
+    ]
+  ],
+  "soulessence_rank": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "related_id",
+      "u32"
+    ],
+    [
+      "rank",
+      "u32"
+    ],
+    [
+      "rank_up_item",
+      "[]const []const u32"
+    ],
+    [
+      "rank_up_coin",
+      "u32"
+    ],
+    [
+      "condition",
+      "[]const u32"
+    ],
+    [
+      "rank_level_limit",
+      "u32"
+    ],
+    [
+      "rank_up_attribute",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "rank_up_attribute_all",
+      "[]const MapEntry(u32, u32)"
+    ]
+  ],
+  "soulessence_value": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "base_attribute",
+      "[]const MapEntry(u32, f32)"
+    ]
+  ],
+  "template_hero": [
+    [
+      "type",
+      "u32"
+    ],
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "ascension",
+      "u32"
+    ],
+    [
+      "base_attribute",
+      "u32"
+    ],
+    [
+      "level",
+      "u32"
+    ]
+  ],
+  "template_value": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "base_attribute",
+      "[]const MapEntry(u32, f32)"
+    ]
+  ],
+  "unit_property": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "base_attribute_id",
+      "u32"
+    ],
+    [
+      "behavior",
+      "u32"
+    ],
+    [
+      "confront_distance",
+      "f32"
+    ],
+    [
+      "avoidness_heat_level",
+      "u32"
+    ],
+    [
+      "avoidness_heat_decay_rate",
+      "f32"
+    ],
+    [
+      "flash_rate",
+      "u32"
+    ],
+    [
+      "follow_id",
+      "i32"
+    ]
+  ],
+  "world_area": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "name",
+      "LangString"
+    ],
+    [
+      "scene_id",
+      "u32"
+    ],
+    [
+      "teleportation",
+      "[]const u32"
+    ],
+    [
+      "type",
+      "u32"
+    ],
+    [
+      "area_pos",
+      "[3]f32"
+    ],
+    [
+      "enter_focus_point",
+      "[]const f32"
+    ],
+    [
+      "enter_scale",
+      "f32"
+    ],
+    [
+      "area_map",
+      "[]const u8"
+    ],
+    [
+      "map_size",
+      "[]const u32"
+    ],
+    [
+      "map_offset",
+      "[]const f32"
+    ],
+    [
+      "map_rotation",
+      "f32"
+    ],
+    [
+      "scene_size",
+      "[]const u32"
+    ],
+    [
+      "vertices",
+      "[]const [3]f32"
+    ],
+    [
+      "height",
+      "u32"
+    ],
+    [
+      "cell_info",
+      "[]const u32"
+    ],
+    [
+      "area_level_collect_id",
+      "u32"
+    ],
+    [
+      "north_angle",
+      "u32"
+    ],
+    [
+      "mini_map_resolution",
+      "[]const u32"
+    ],
+    [
+      "map_mask_icon",
+      "[]const u8"
+    ],
+    [
+      "mini_map_init_scale",
+      "f32"
+    ],
+    [
+      "main_area",
+      "u32"
+    ]
+  ],
+  "world_borthpos": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "name",
+      "LangString"
+    ],
+    [
+      "city_id",
+      "u32"
+    ],
+    [
+      "type",
+      "u32"
+    ],
+    [
+      "main_point",
+      "u32"
+    ],
+    [
+      "lock_point",
+      "u32"
+    ],
+    [
+      "borth_point",
+      "[6]f32"
+    ],
+    [
+      "aoi_center_pos",
+      "u32"
+    ]
+  ],
+  "world_city": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "city",
+      "[]const u8"
+    ],
+    [
+      "type",
+      "u32"
+    ],
+    [
+      "city_story",
+      "struct {}"
+    ],
+    [
+      "mount_available",
+      "u32"
+    ],
+    [
+      "default_time",
+      "u32"
+    ],
+    [
+      "time_pass_available",
+      "u32"
+    ],
+    [
+      "lobby_users",
+      "u32"
+    ],
+    [
+      "scene_reborn_time",
+      "u32"
+    ],
+    [
+      "explore_switch",
+      "u1"
+    ],
+    [
+      "formation_sence",
+      "[]const u8"
+    ],
+    [
+      "charge",
+      "u32"
+    ],
+    [
+      "bgm",
+      "[]const u8"
+    ],
+    [
+      "amb",
+      "[]const u8"
+    ],
+    [
+      "art_scene",
+      "[]const u8"
+    ],
+    [
+      "play_module",
+      "[]const u8"
+    ],
+    [
+      "feature_block_list",
+      "[]const u32"
+    ],
+    [
+      "enter_point",
+      "[]const MapEntry(u32, u32)"
+    ],
+    [
+      "default_height_limit",
+      "u32"
+    ]
+  ],
+  "world_difficulty_obj_level": [
+    [
+      "id",
+      "u32"
+    ],
+    [
+      "groupid",
+      "u32"
+    ],
+    [
+      "difficult_lv",
+      "u32"
+    ],
+    [
+      "monster_level",
+      "u32"
+    ],
+    [
+      "mapid",
+      "u32"
+    ]
+  ]
+}

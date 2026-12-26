@@ -1,0 +1,7 @@
+.{
+    .cdnsv_url = "http://127.0.0.1:20001",
+    .resource_url = "https://l1-xq-patch-all-p3-cn.manjuu.com/project-3",
+    .backup_resource_url = "https://l2-xq-patch-all-p3-cn.manjuu.com/project-3",
+    .logsv_url = "http://127.0.0.1:20003",
+    .log_http_requests = true,
+}

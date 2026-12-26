@@ -1,0 +1,7 @@
+.{
+    .{ "10_static_package_35166676.hash", "7a25b21bc95489e2357b1ab09cbe5ef2" },
+    .{ "10_raw_streaming_package_35166676.hash", "b5a757e44101b614fe2fcaf9ff0b27dd" },
+    .{ "10_raw_nostreaming_package_35166676.hash", "c4f413fcaea8c610a47ca8919c557c79" },
+    .{ "10_raw_base_package_35166676.hash", "079aca0c07c4149174e53a2a987c4db0" },
+    .{ "10_default_package_35166676.hash", "64868701ec8298a10f1a9f03f699afbe" },
+}

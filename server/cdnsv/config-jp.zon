@@ -1,0 +1,14 @@
+.{
+    .recv_buffer_size = 16384,
+    .send_buffer_size = 16384,
+
+    .request_timeout_milliseconds = 1000,
+
+    .drain_timeout_milliseconds = 500,
+
+    .listen_address = "127.0.0.1:20001",
+
+    .gamesv_address = "127.0.0.1:20002",
+
+    .hot_revision = "35166676.35166676.35166676.35166676.35166676",
+}

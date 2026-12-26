@@ -1,0 +1,7507 @@
+[
+  {
+    "metadata": "ErrCodeSucc",
+    "label": "Succ",
+    "value": 0
+  },
+  {
+    "metadata": "ErrcodeLGUnkonwChannel",
+    "label": "LGUnkonwChannel",
+    "value": 100
+  },
+  {
+    "metadata": "ErrcodeLGNotPassValid",
+    "label": "LGNotPassValid",
+    "value": 101
+  },
+  {
+    "metadata": "ErrcodeLGOverTime",
+    "label": "LGOverTime",
+    "value": 102
+  },
+  {
+    "metadata": "ErrcodeLGForbidden",
+    "label": "LGForbidden",
+    "value": 103
+  },
+  {
+    "metadata": "ErrcodeLGInMaintenance",
+    "label": "LGInMaintenance",
+    "value": 104
+  },
+  {
+    "metadata": "ErrcodeLGResUpdate",
+    "label": "LGResUpdate",
+    "value": 105
+  },
+  {
+    "metadata": "ErrcodeRegFull",
+    "label": "RegFull",
+    "value": 106
+  },
+  {
+    "metadata": "ErrcodeTeenTimeLimit",
+    "label": "TeenTimeLimit",
+    "value": 107
+  },
+  {
+    "metadata": "ErrcodeSessionExpired",
+    "label": "SessionExpired",
+    "value": 108
+  },
+  {
+    "metadata": "ErrcodePlatformInvalidResponce",
+    "label": "PlatformInvalidResponce",
+    "value": 109
+  },
+  {
+    "metadata": "ErrcodeServerInMaintenance",
+    "label": "ServerInMaintenance",
+    "value": 110
+  },
+  {
+    "metadata": "ErrCodeDB",
+    "label": "DB",
+    "value": 1001
+  },
+  {
+    "metadata": "ErrCodeGame",
+    "label": "Game",
+    "value": 1002
+  },
+  {
+    "metadata": "ErrCodeBattle",
+    "label": "Battle",
+    "value": 1003
+  },
+  {
+    "metadata": "ErrCodeInteract",
+    "label": "Interact",
+    "value": 1004
+  },
+  {
+    "metadata": "ErrCodeSysBusy",
+    "label": "SysBusy",
+    "value": 1005
+  },
+  {
+    "metadata": "ErrCodeGM",
+    "label": "GM",
+    "value": 1006
+  },
+  {
+    "metadata": "ErrCodeGameConfig",
+    "label": "GameConfig",
+    "value": 1007
+  },
+  {
+    "metadata": "ErrCodeGameSvrNotFound",
+    "label": "GameSvrNotFound",
+    "value": 1008
+  },
+  {
+    "metadata": "ErrCodeChatSvr",
+    "label": "ChatSvr",
+    "value": 1009
+  },
+  {
+    "metadata": "ErrCodeRdSvr",
+    "label": "RdSvr",
+    "value": 1010
+  },
+  {
+    "metadata": "ErrCodeServerNotReach",
+    "label": "ServerNotReach",
+    "value": 1011
+  },
+  {
+    "metadata": "ErrCodeDBNotFound",
+    "label": "DBNotFound",
+    "value": 1012
+  },
+  {
+    "metadata": "ErrCodeInvalidProtoID",
+    "label": "InvalidProtoID",
+    "value": 1021
+  },
+  {
+    "metadata": "ErrCodeInvalidPacket",
+    "label": "InvalidPacket",
+    "value": 1022
+  },
+  {
+    "metadata": "ErrCodeEncodeFailure",
+    "label": "EncodeFailure",
+    "value": 1023
+  },
+  {
+    "metadata": "ErrCodeInvalidArgument",
+    "label": "InvalidArgument",
+    "value": 1024
+  },
+  {
+    "metadata": "ErrCodeInvalidPlayerID",
+    "label": "InvalidPlayerID",
+    "value": 1025
+  },
+  {
+    "metadata": "ErrCodeCantLoginTemporarily",
+    "label": "CantLoginTemporarily",
+    "value": 1026
+  },
+  {
+    "metadata": "ErrCodeNoPlayerWithTheGivenName",
+    "label": "NoPlayerWithTheGivenName",
+    "value": 1027
+  },
+  {
+    "metadata": "ErrCodeNoPlayerWithTheGivenID",
+    "label": "NoPlayerWithTheGivenID",
+    "value": 1028
+  },
+  {
+    "metadata": "ErrcodeInvalidLogic",
+    "label": "InvalidLogic",
+    "value": 1029
+  },
+  {
+    "metadata": "ErrCodeInvalidTarget",
+    "label": "InvalidTarget",
+    "value": 1030
+  },
+  {
+    "metadata": "ErrCodeUnexistLineId",
+    "label": "UnexistLineId",
+    "value": 1031
+  },
+  {
+    "metadata": "ErrCodeInvalidTime",
+    "label": "InvalidTime",
+    "value": 1032
+  },
+  {
+    "metadata": "ErrCodeInvalidReq",
+    "label": "InvalidReq",
+    "value": 1033
+  },
+  {
+    "metadata": "ErrCodeTimeout",
+    "label": "Timeout",
+    "value": 1034
+  },
+  {
+    "metadata": "ErrCodePlayerIDHasFull",
+    "label": "PlayerIDHasFull",
+    "value": 1035
+  },
+  {
+    "metadata": "ErrCodeProtoNotReturn",
+    "label": "ProtoNotReturn",
+    "value": 1036
+  },
+  {
+    "metadata": "ErrCodeProtoTooFast",
+    "label": "ProtoTooFast",
+    "value": 1037
+  },
+  {
+    "metadata": "ErrCodeProtoRetun2Login",
+    "label": "ProtoRetun2Login",
+    "value": 1038
+  },
+  {
+    "metadata": "ErrCodeDecrptErr",
+    "label": "DecrptErr",
+    "value": 1039
+  },
+  {
+    "metadata": "ErrCodeSeqNo",
+    "label": "SeqNo",
+    "value": 1040
+  },
+  {
+    "metadata": "ErrCodeAuthCheckFailed",
+    "label": "AuthCheckFailed",
+    "value": 1041
+  },
+  {
+    "metadata": "ErrCodeZoneCheckFailed",
+    "label": "ZoneCheckFailed",
+    "value": 1042
+  },
+  {
+    "metadata": "ErrCodeVersionOld",
+    "label": "VersionOld",
+    "value": 1043
+  },
+  {
+    "metadata": "ErrCodeFunctionClosed",
+    "label": "FunctionClosed",
+    "value": 1044
+  },
+  {
+    "metadata": "ErrCodeBranchMismatch",
+    "label": "BranchMismatch",
+    "value": 1045
+  },
+  {
+    "metadata": "ErrCodeKickPrevLogin",
+    "label": "KickPrevLogin",
+    "value": 1901
+  },
+  {
+    "metadata": "ErrCodeKickByGM",
+    "label": "KickByGM",
+    "value": 1902
+  },
+  {
+    "metadata": "ErrCodeTokenErr",
+    "label": "TokenErr",
+    "value": 1903
+  },
+  {
+    "metadata": "ErrCodeInQueue",
+    "label": "InQueue",
+    "value": 1904
+  },
+  {
+    "metadata": "ErrCodeReconnectFail",
+    "label": "ReconnectFail",
+    "value": 1905
+  },
+  {
+    "metadata": "ErrCodeDuplicateLogin",
+    "label": "DuplicateLogin",
+    "value": 1906
+  },
+  {
+    "metadata": "ErrCodeQueueFail",
+    "label": "QueueFail",
+    "value": 1907
+  },
+  {
+    "metadata": "ErrCodeKickByGS",
+    "label": "KickByGS",
+    "value": 1908
+  },
+  {
+    "metadata": "ErrCodeKickByGmHotUpdate",
+    "label": "KickByGmHotUpdate",
+    "value": 1909
+  },
+  {
+    "metadata": "ErrCodeHaveNotCreatedPlayer",
+    "label": "HaveNotCreatedPlayer",
+    "value": 10001
+  },
+  {
+    "metadata": "ErrCodeAlreadyCreatedPlayer",
+    "label": "AlreadyCreatedPlayer",
+    "value": 10002
+  },
+  {
+    "metadata": "ErrCodeHaveNotEnterGame",
+    "label": "HaveNotEnterGame",
+    "value": 10003
+  },
+  {
+    "metadata": "ErrCodeToken",
+    "label": "Token",
+    "value": 10004
+  },
+  {
+    "metadata": "ErrCodePlayerOffline",
+    "label": "PlayerOffline",
+    "value": 10005
+  },
+  {
+    "metadata": "ErrCodeAlreadyName",
+    "label": "AlreadyName",
+    "value": 10006
+  },
+  {
+    "metadata": "ErrCodeDirtyWord",
+    "label": "DirtyWord",
+    "value": 10007
+  },
+  {
+    "metadata": "ErrCodeInvalidNick",
+    "label": "InvalidNick",
+    "value": 10008
+  },
+  {
+    "metadata": "ErrCodeBan",
+    "label": "Ban",
+    "value": 10009
+  },
+  {
+    "metadata": "ErrCodeAlreadyCustomData",
+    "label": "AlreadyCustomData",
+    "value": 10010
+  },
+  {
+    "metadata": "ErrCodeIllegalTarget",
+    "label": "IllegalTarget",
+    "value": 10011
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceCostRepeated",
+    "label": "SoulEssenceCostRepeated",
+    "value": 10012
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceOnWear",
+    "label": "SoulEssenceOnWear",
+    "value": 10013
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceNoConfig",
+    "label": "SoulEssenceNoConfig",
+    "value": 10014
+  },
+  {
+    "metadata": "ErrCodeItemNotEnough",
+    "label": "ItemNotEnough",
+    "value": 10015
+  },
+  {
+    "metadata": "ErrCodeInvalidArgs",
+    "label": "InvalidArgs",
+    "value": 10018
+  },
+  {
+    "metadata": "ErrCodeEquipOrnament",
+    "label": "EquipOrnament",
+    "value": 10019
+  },
+  {
+    "metadata": "ErrCodeOrnamentMaxLv",
+    "label": "OrnamentMaxLv",
+    "value": 10020
+  },
+  {
+    "metadata": "ErrCodeLockOrnament",
+    "label": "LockOrnament",
+    "value": 10021
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceMaxRank",
+    "label": "SoulEssenceMaxRank",
+    "value": 10022
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceCantRankUp",
+    "label": "SoulEssenceCantRankUp",
+    "value": 10023
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceStartMax",
+    "label": "SoulEssenceStartMax",
+    "value": 10024
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceMaxExp",
+    "label": "SoulEssenceMaxExp",
+    "value": 10025
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceNotExist",
+    "label": "SoulEssenceNotExist",
+    "value": 10026
+  },
+  {
+    "metadata": "ErrCodeOrnamentNotExist",
+    "label": "OrnamentNotExist",
+    "value": 10027
+  },
+  {
+    "metadata": "ErrCodeOrnamentConfFail",
+    "label": "OrnamentConfFail",
+    "value": 10028
+  },
+  {
+    "metadata": "ErrCodeOrnamentHeroMaxLimit",
+    "label": "OrnamentHeroMaxLimit",
+    "value": 10029
+  },
+  {
+    "metadata": "ErrCodeOrnamentUpgradeFail",
+    "label": "OrnamentUpgradeFail",
+    "value": 10030
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceHadNotRank",
+    "label": "SoulEssenceHadNotRank",
+    "value": 10031
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceRankUpPLv",
+    "label": "SoulEssenceRankUpPLv",
+    "value": 10032
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceAdvCostSame",
+    "label": "SoulEssenceAdvCostSame",
+    "value": 10033
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceStarNotItem",
+    "label": "SoulEssenceStarNotItem",
+    "value": 10034
+  },
+  {
+    "metadata": "ErrCodeLockSoulEssence",
+    "label": "LockSoulEssence",
+    "value": 10035
+  },
+  {
+    "metadata": "ErrCodeWearSoulEssence",
+    "label": "WearSoulEssence",
+    "value": 10036
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceConfNotExist",
+    "label": "SoulEssenceConfNotExist",
+    "value": 10037
+  },
+  {
+    "metadata": "ErrCodeCurrencyConfNotExist",
+    "label": "CurrencyConfNotExist",
+    "value": 10038
+  },
+  {
+    "metadata": "ErrCodeAddItemNumLessThanZero",
+    "label": "AddItemNumLessThanZero",
+    "value": 10039
+  },
+  {
+    "metadata": "ErrCodeItemTypeNotExist",
+    "label": "ItemTypeNotExist",
+    "value": 10040
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceComCostSame",
+    "label": "SoulEssenceComCostSame",
+    "value": 10041
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceCostLock",
+    "label": "SoulEssenceCostLock",
+    "value": 10042
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceCostConfNot",
+    "label": "SoulEssenceCostConfNot",
+    "value": 10043
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceCostNotEnough",
+    "label": "SoulEssenceCostNotEnough",
+    "value": 10044
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceAdvNoCost",
+    "label": "SoulEssenceAdvNoCost",
+    "value": 10045
+  },
+  {
+    "metadata": "ErrCodeAccessoryLevelUpConfFail",
+    "label": "AccessoryLevelUpConfFail",
+    "value": 10046
+  },
+  {
+    "metadata": "ErrCodeAccessoryBreakDownConfFail",
+    "label": "AccessoryBreakDownConfFail",
+    "value": 10047
+  },
+  {
+    "metadata": "ErrCodeOrnamentScoreMax",
+    "label": "OrnamentScoreMax",
+    "value": 10048
+  },
+  {
+    "metadata": "ErrCodeEnhanceOrnamentParam",
+    "label": "EnhanceOrnamentParam",
+    "value": 10049
+  },
+  {
+    "metadata": "ErrCodeInvalidWorld",
+    "label": "InvalidWorld",
+    "value": 10050
+  },
+  {
+    "metadata": "ErrCodeWorldSizeLimit",
+    "label": "WorldSizeLimit",
+    "value": 10051
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceIdErr",
+    "label": "SoulEssenceIdErr",
+    "value": 10052
+  },
+  {
+    "metadata": "ErrCodeBagFullSendItemByMail",
+    "label": "BagFullSendItemByMail",
+    "value": 10053
+  },
+  {
+    "metadata": "ErrCodeKickOffMsg",
+    "label": "KickOffMsg",
+    "value": 10056
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceBagFull",
+    "label": "SoulEssenceBagFull",
+    "value": 10057
+  },
+  {
+    "metadata": "ErrCodeSoulEssenceComCostEmpty",
+    "label": "SoulEssenceComCostEmpty",
+    "value": 10058
+  },
+  {
+    "metadata": "ErrCodeOrnamentBagFull",
+    "label": "OrnamentBagFull",
+    "value": 10059
+  },
+  {
+    "metadata": "ErrCodeCollectToolBagFull",
+    "label": "CollectToolBagFull",
+    "value": 10060
+  },
+  {
+    "metadata": "ErrCodePetEggBagFull",
+    "label": "PetEggBagFull",
+    "value": 10061
+  },
+  {
+    "metadata": "ErrCodeItemOnlyOneBeAllowed",
+    "label": "ItemOnlyOneBeAllowed",
+    "value": 10062
+  },
+  {
+    "metadata": "ErrCodeItemNumOverflow",
+    "label": "ItemNumOverflow",
+    "value": 10063
+  },
+  {
+    "metadata": "ErrCodeDungeonOrnamentBagFull",
+    "label": "DungeonOrnamentBagFull",
+    "value": 10065
+  },
+  {
+    "metadata": "ErrCodeHasTooManyArabicDigits",
+    "label": "HasTooManyArabicDigits",
+    "value": 10066
+  },
+  {
+    "metadata": "ErrCodeStamina",
+    "label": "Stamina",
+    "value": 10111
+  },
+  {
+    "metadata": "ErrCodeStaminaIsMax",
+    "label": "StaminaIsMax",
+    "value": 10112
+  },
+  {
+    "metadata": "ErrCodeItemCannotFound",
+    "label": "ItemCannotFound",
+    "value": 10113
+  },
+  {
+    "metadata": "ErrCodeUseItemSendNumZero",
+    "label": "UseItemSendNumZero",
+    "value": 10114
+  },
+  {
+    "metadata": "ErrCodeHeroHpFoodIdZero",
+    "label": "HeroHpFoodIdZero",
+    "value": 10115
+  },
+  {
+    "metadata": "ErrCodeHPFull",
+    "label": "HPFull",
+    "value": 10116
+  },
+  {
+    "metadata": "ErrCodeBagItemFull",
+    "label": "BagItemFull",
+    "value": 10117
+  },
+  {
+    "metadata": "ErrCodeUseItemArgFail",
+    "label": "UseItemArgFail",
+    "value": 10118
+  },
+  {
+    "metadata": "ErrCodeBuyStamina",
+    "label": "BuyStamina",
+    "value": 10119
+  },
+  {
+    "metadata": "ErrCodeSelectGiftItemNotExist",
+    "label": "SelectGiftItemNotExist",
+    "value": 10120
+  },
+  {
+    "metadata": "ErrCodeSelectGiftIsNull",
+    "label": "SelectGiftIsNull",
+    "value": 10121
+  },
+  {
+    "metadata": "ErrCodexchangeItemSendNumZero",
+    "label": "xchangeItemSendNumZero",
+    "value": 10122
+  },
+  {
+    "metadata": "ErrCodePetVitalityFoodIdZero",
+    "label": "PetVitalityFoodIdZero",
+    "value": 10123
+  },
+  {
+    "metadata": "ErrCodeHPAddZero",
+    "label": "HPAddZero",
+    "value": 10124
+  },
+  {
+    "metadata": "ErrCodeSelectGiftArgsSize",
+    "label": "SelectGiftArgsSize",
+    "value": 10125
+  },
+  {
+    "metadata": "ErrCodeHeroFavorExpLocked",
+    "label": "HeroFavorExpLocked",
+    "value": 10126
+  },
+  {
+    "metadata": "ErrCodeShortcutItemType",
+    "label": "ShortcutItemType",
+    "value": 10127
+  },
+  {
+    "metadata": "ErrCodeShortcutItemSlotInVilid",
+    "label": "ShortcutItemSlotInVilid",
+    "value": 10128
+  },
+  {
+    "metadata": "ErrCodeShortcutItemSlotRepeated",
+    "label": "ShortcutItemSlotRepeated",
+    "value": 10129
+  },
+  {
+    "metadata": "ErrCodeWeaponWrongType",
+    "label": "WeaponWrongType",
+    "value": 10130
+  },
+  {
+    "metadata": "ErrCodeMailLoading",
+    "label": "MailLoading",
+    "value": 10140
+  },
+  {
+    "metadata": "ErrCodePreInsUnLocked",
+    "label": "PreInsUnLocked",
+    "value": 10202
+  },
+  {
+    "metadata": "ErrCodeIPBan",
+    "label": "IPBan",
+    "value": 10205
+  },
+  {
+    "metadata": "ErrCodeIDBan",
+    "label": "IDBan",
+    "value": 10206
+  },
+  {
+    "metadata": "ErrCodeDeviceBan",
+    "label": "DeviceBan",
+    "value": 10207
+  },
+  {
+    "metadata": "ErrCodeReqTooFrequent",
+    "label": "ReqTooFrequent",
+    "value": 10208
+  },
+  {
+    "metadata": "ErrCodeHeartTimeOut",
+    "label": "HeartTimeOut",
+    "value": 10209
+  },
+  {
+    "metadata": "ErrCodeNotLogin",
+    "label": "NotLogin",
+    "value": 10210
+  },
+  {
+    "metadata": "ErrCodeServerTokenInvalid",
+    "label": "ServerTokenInvalid",
+    "value": 10211
+  },
+  {
+    "metadata": "ErrCodeLoginFailed",
+    "label": "LoginFailed",
+    "value": 10212
+  },
+  {
+    "metadata": "ErrCodeLoginTimeOut",
+    "label": "LoginTimeOut",
+    "value": 10213
+  },
+  {
+    "metadata": "ErrCodeLoginGetPidFailed",
+    "label": "LoginGetPidFailed",
+    "value": 10214
+  },
+  {
+    "metadata": "ErrCodeTokenFailed",
+    "label": "TokenFailed",
+    "value": 10215
+  },
+  {
+    "metadata": "ErrCodeTokenTimeOut",
+    "label": "TokenTimeOut",
+    "value": 10216
+  },
+  {
+    "metadata": "ErrCodeBanFailed",
+    "label": "BanFailed",
+    "value": 10217
+  },
+  {
+    "metadata": "ErrCodeBanTimeOut",
+    "label": "BanTimeOut",
+    "value": 10218
+  },
+  {
+    "metadata": "ErrCodeLendPetIsNull",
+    "label": "LendPetIsNull",
+    "value": 10219
+  },
+  {
+    "metadata": "ErrCodePetCanNotMutation",
+    "label": "PetCanNotMutation",
+    "value": 10220
+  },
+  {
+    "metadata": "ErrCodeWhiteListFailed",
+    "label": "WhiteListFailed",
+    "value": 10221
+  },
+  {
+    "metadata": "ErrCodeMsgContentOutOfLimit",
+    "label": "MsgContentOutOfLimit",
+    "value": 10222
+  },
+  {
+    "metadata": "ErrCodePetCharacterDNACannotMutate",
+    "label": "PetCharacterDNACannotMutate",
+    "value": 10223
+  },
+  {
+    "metadata": "ErrCodeAceClientNoResp",
+    "label": "AceClientNoResp",
+    "value": 10224
+  },
+  {
+    "metadata": "ErrCodeClothesItemConfValid",
+    "label": "ClothesItemConfValid",
+    "value": 10230
+  },
+  {
+    "metadata": "ErrCodeClothesOccupyConfValid",
+    "label": "ClothesOccupyConfValid",
+    "value": 10231
+  },
+  {
+    "metadata": "ErrCodeClothesOccupyValid",
+    "label": "ClothesOccupyValid",
+    "value": 10232
+  },
+  {
+    "metadata": "ErrCodeClothesColorConfValid",
+    "label": "ClothesColorConfValid",
+    "value": 10233
+  },
+  {
+    "metadata": "ErrCodeClothesIdIsZero",
+    "label": "ClothesIdIsZero",
+    "value": 10234
+  },
+  {
+    "metadata": "ErrCodeClothesTypeIdValid",
+    "label": "ClothesTypeIdValid",
+    "value": 10235
+  },
+  {
+    "metadata": "ErrCodeClothesNotUnlocked",
+    "label": "ClothesNotUnlocked",
+    "value": 10236
+  },
+  {
+    "metadata": "ErrCodeCultTrailNotChallenge",
+    "label": "CultTrailNotChallenge",
+    "value": 10249
+  },
+  {
+    "metadata": "ErrCodeChapterNotOpen",
+    "label": "ChapterNotOpen",
+    "value": 10250
+  },
+  {
+    "metadata": "ErrCodeInstanceSingleIdNotExisted",
+    "label": "InstanceSingleIdNotExisted",
+    "value": 10251
+  },
+  {
+    "metadata": "ErrCodePGToBattleIllegal",
+    "label": "PGToBattleIllegal",
+    "value": 10252
+  },
+  {
+    "metadata": "ErrCodeInstanceSystemNotOpne",
+    "label": "InstanceSystemNotOpne",
+    "value": 10253
+  },
+  {
+    "metadata": "ErrCodeRandomInstanceIdNotExisted",
+    "label": "RandomInstanceIdNotExisted",
+    "value": 10254
+  },
+  {
+    "metadata": "ErrCodeInstanceNotWin",
+    "label": "InstanceNotWin",
+    "value": 10255
+  },
+  {
+    "metadata": "ErrCodeEnterInstanceSceneFail",
+    "label": "EnterInstanceSceneFail",
+    "value": 10256
+  },
+  {
+    "metadata": "ErrCodeInstanceSceneConfNotExist",
+    "label": "InstanceSceneConfNotExist",
+    "value": 10257
+  },
+  {
+    "metadata": "ErrCodeDungeonHasNotScene",
+    "label": "DungeonHasNotScene",
+    "value": 10258
+  },
+  {
+    "metadata": "ErrCodeEntrustConfigNone",
+    "label": "EntrustConfigNone",
+    "value": 10259
+  },
+  {
+    "metadata": "ErrCodeEntrustConfigUnlock",
+    "label": "EntrustConfigUnlock",
+    "value": 10260
+  },
+  {
+    "metadata": "ErrCodeEntrustGroupUnlock",
+    "label": "EntrustGroupUnlock",
+    "value": 10261
+  },
+  {
+    "metadata": "ErrCodeEntrustDifficultyUnlock",
+    "label": "EntrustDifficultyUnlock",
+    "value": 10262
+  },
+  {
+    "metadata": "ErrCodeEntrustStarConfigNone",
+    "label": "EntrustStarConfigNone",
+    "value": 10263
+  },
+  {
+    "metadata": "ErrCodeEntrustStarAlready",
+    "label": "EntrustStarAlready",
+    "value": 10264
+  },
+  {
+    "metadata": "ErrCodeEntrustStarNotReached",
+    "label": "EntrustStarNotReached",
+    "value": 10265
+  },
+  {
+    "metadata": "ErrCodeEntrustUnlock",
+    "label": "EntrustUnlock",
+    "value": 10266
+  },
+  {
+    "metadata": "ErrCodeInstanceIdOutTime",
+    "label": "InstanceIdOutTime",
+    "value": 10267
+  },
+  {
+    "metadata": "ErrCodeInstanceTypeError",
+    "label": "InstanceTypeError",
+    "value": 10268
+  },
+  {
+    "metadata": "ErrCodeInstanceMultiIdNotExisted",
+    "label": "InstanceMultiIdNotExisted",
+    "value": 10269
+  },
+  {
+    "metadata": "ErrCodeInstanceGroupIdNotExisted",
+    "label": "InstanceGroupIdNotExisted",
+    "value": 10270
+  },
+  {
+    "metadata": "ErrCodeInstanceGroupDiffError",
+    "label": "InstanceGroupDiffError",
+    "value": 10271
+  },
+  {
+    "metadata": "ErrCodeInstanceCheckGroupLimit",
+    "label": "InstanceCheckGroupLimit",
+    "value": 10272
+  },
+  {
+    "metadata": "ErrCodeInstanceRandSceneNotExist",
+    "label": "InstanceRandSceneNotExist",
+    "value": 10273
+  },
+  {
+    "metadata": "ErrCodeEntrustIdNone",
+    "label": "EntrustIdNone",
+    "value": 10274
+  },
+  {
+    "metadata": "ErrCodeEntrustMapInvalid",
+    "label": "EntrustMapInvalid",
+    "value": 10275
+  },
+  {
+    "metadata": "ErrCodeEntrustNotInEntrust",
+    "label": "EntrustNotInEntrust",
+    "value": 10276
+  },
+  {
+    "metadata": "ErrCodeEntrustNotEqual",
+    "label": "EntrustNotEqual",
+    "value": 10277
+  },
+  {
+    "metadata": "ErrCodeMapInvalid",
+    "label": "MapInvalid",
+    "value": 10278
+  },
+  {
+    "metadata": "ErrCodeNotInDungeonMap",
+    "label": "NotInDungeonMap",
+    "value": 10279
+  },
+  {
+    "metadata": "ErrCodeNestCoopInvalidLevel",
+    "label": "NestCoopInvalidLevel",
+    "value": 10280
+  },
+  {
+    "metadata": "ErrCodeNestCoopStarLimit",
+    "label": "NestCoopStarLimit",
+    "value": 10281
+  },
+  {
+    "metadata": "ErrCodeMapAreaFull",
+    "label": "MapAreaFull",
+    "value": 10312
+  },
+  {
+    "metadata": "ErrCodeMapAreaDestroyed",
+    "label": "MapAreaDestroyed",
+    "value": 10313
+  },
+  {
+    "metadata": "ErrCodeNestCoopSummonBadParam",
+    "label": "NestCoopSummonBadParam",
+    "value": 10282
+  },
+  {
+    "metadata": "ErrCodeNestCoopSummonSystemError",
+    "label": "NestCoopSummonSystemError",
+    "value": 10283
+  },
+  {
+    "metadata": "ErrCodeNestCoopSummonNumLimit",
+    "label": "NestCoopSummonNumLimit",
+    "value": 10284
+  },
+  {
+    "metadata": "ErrCodeNestCoopSummonCostLimit",
+    "label": "NestCoopSummonCostLimit",
+    "value": 10285
+  },
+  {
+    "metadata": "ErrCodeNestCoopSummonCardsLimit",
+    "label": "NestCoopSummonCardsLimit",
+    "value": 10286
+  },
+  {
+    "metadata": "ErrCodeNestCoopSummonReplaceLimit",
+    "label": "NestCoopSummonReplaceLimit",
+    "value": 10287
+  },
+  {
+    "metadata": "ErrCodeMapPlayStateLimit",
+    "label": "MapPlayStateLimit",
+    "value": 10288
+  },
+  {
+    "metadata": "ErrCodeNestCoopSummonAreaLimit",
+    "label": "NestCoopSummonAreaLimit",
+    "value": 10289
+  },
+  {
+    "metadata": "ErrCodeNestTeamPlayerNumLimit",
+    "label": "NestTeamPlayerNumLimit",
+    "value": 10290
+  },
+  {
+    "metadata": "ErrCodeNestSiteNone",
+    "label": "NestSiteNone",
+    "value": 10291
+  },
+  {
+    "metadata": "ErrCodeNestSiteStateFinish",
+    "label": "NestSiteStateFinish",
+    "value": 10292
+  },
+  {
+    "metadata": "ErrCodeNestSiteGuideLimit",
+    "label": "NestSiteGuideLimit",
+    "value": 10293
+  },
+  {
+    "metadata": "ErrCodeNestSiteStateRunning",
+    "label": "NestSiteStateRunning",
+    "value": 10294
+  },
+  {
+    "metadata": "ErrCodeNestTeamGuideLimit",
+    "label": "NestTeamGuideLimit",
+    "value": 10295
+  },
+  {
+    "metadata": "ErrCodePopperPartyBadParam",
+    "label": "PopperPartyBadParam",
+    "value": 10297
+  },
+  {
+    "metadata": "ErrCodePopperPartySystemError",
+    "label": "PopperPartySystemError",
+    "value": 10298
+  },
+  {
+    "metadata": "ErrCodePopperPartyTransferBompCDLimit",
+    "label": "PopperPartyTransferBompCDLimit",
+    "value": 10304
+  },
+  {
+    "metadata": "ErrCodePopperPartyTransferBompTargetDead",
+    "label": "PopperPartyTransferBompTargetDead",
+    "value": 10296
+  },
+  {
+    "metadata": "ErrCodePopperPartyTransferBompCastLimit",
+    "label": "PopperPartyTransferBompCastLimit",
+    "value": 10299
+  },
+  {
+    "metadata": "ErrCodePopperPartyTransferBompTargetNExist",
+    "label": "PopperPartyTransferBompTargetNExist",
+    "value": 10300
+  },
+  {
+    "metadata": "ErrCodePopperPartyTransferBompDistanceLimit",
+    "label": "PopperPartyTransferBompDistanceLimit",
+    "value": 10301
+  },
+  {
+    "metadata": "ErrCodePopperPartyStateLimit",
+    "label": "PopperPartyStateLimit",
+    "value": 10302
+  },
+  {
+    "metadata": "ErrCodePopperPartyPlayStateLimit",
+    "label": "PopperPartyPlayStateLimit",
+    "value": 10303
+  },
+  {
+    "metadata": "ErrCodePopperPartyCardCooldownLimit",
+    "label": "PopperPartyCardCooldownLimit",
+    "value": 10305
+  },
+  {
+    "metadata": "ErrCodePopperPartyCardDistanceLimit",
+    "label": "PopperPartyCardDistanceLimit",
+    "value": 10306
+  },
+  {
+    "metadata": "ErrCodePopperPartyCardSkillNExist",
+    "label": "PopperPartyCardSkillNExist",
+    "value": 10307
+  },
+  {
+    "metadata": "ErrCodePopperPartyCardSkillCooldownLimit",
+    "label": "PopperPartyCardSkillCooldownLimit",
+    "value": 10308
+  },
+  {
+    "metadata": "ErrCodePopperPartyCardSkillTimesLimit",
+    "label": "PopperPartyCardSkillTimesLimit",
+    "value": 10309
+  },
+  {
+    "metadata": "ErrCodePopperPartyMatchTimeLimit",
+    "label": "PopperPartyMatchTimeLimit",
+    "value": 10310
+  },
+  {
+    "metadata": "ErrCodePopperPartyMatchBanLimit",
+    "label": "PopperPartyMatchBanLimit",
+    "value": 10311
+  },
+  {
+    "metadata": "ErrCodeCultConfHeroEmpty",
+    "label": "CultConfHeroEmpty",
+    "value": 10314
+  },
+  {
+    "metadata": "ErrCodeNotInCultTrial",
+    "label": "NotInCultTrial",
+    "value": 10315
+  },
+  {
+    "metadata": "ErrCodeDungeonConfNotExist",
+    "label": "DungeonConfNotExist",
+    "value": 10316
+  },
+  {
+    "metadata": "ErrCodeCultTrailNotUnlock",
+    "label": "CultTrailNotUnlock",
+    "value": 10317
+  },
+  {
+    "metadata": "ErrCodeCultTrailStageNotEqual",
+    "label": "CultTrailStageNotEqual",
+    "value": 10318
+  },
+  {
+    "metadata": "ErrCodeCultTrailNotSelectTrial",
+    "label": "CultTrailNotSelectTrial",
+    "value": 10319
+  },
+  {
+    "metadata": "ErrCodeCultTrailSelectTrialNotEqual",
+    "label": "CultTrailSelectTrialNotEqual",
+    "value": 10320
+  },
+  {
+    "metadata": "ErrCodeCurStageCannotSelectTrial",
+    "label": "CurStageCannotSelectTrial",
+    "value": 10321
+  },
+  {
+    "metadata": "ErrCodeCannotSelectTrial",
+    "label": "CannotSelectTrial",
+    "value": 10322
+  },
+  {
+    "metadata": "ErrCodeAlreadySelectTrial",
+    "label": "AlreadySelectTrial",
+    "value": 10323
+  },
+  {
+    "metadata": "ErrCodeCultTrailCannotSweep",
+    "label": "CultTrailCannotSweep",
+    "value": 10324
+  },
+  {
+    "metadata": "ErrCodeCultTrailNotReachSweep",
+    "label": "CultTrailNotReachSweep",
+    "value": 10325
+  },
+  {
+    "metadata": "ErrCodeCannotModifyWaves",
+    "label": "CannotModifyWaves",
+    "value": 10326
+  },
+  {
+    "metadata": "ErrCodeTypeErrorCannotModifyWaves",
+    "label": "TypeErrorCannotModifyWaves",
+    "value": 10327
+  },
+  {
+    "metadata": "ErrCodeModifyWavesInvalid",
+    "label": "ModifyWavesInvalid",
+    "value": 10328
+  },
+  {
+    "metadata": "ErrCodeBattleTypeFail",
+    "label": "BattleTypeFail",
+    "value": 10329
+  },
+  {
+    "metadata": "ErrCodeAreadyInBattleGroup",
+    "label": "AreadyInBattleGroup",
+    "value": 10330
+  },
+  {
+    "metadata": "ErrCodeNotInBattleGroup",
+    "label": "NotInBattleGroup",
+    "value": 10331
+  },
+  {
+    "metadata": "ErrCodeNotExistsBattleGroup",
+    "label": "NotExistsBattleGroup",
+    "value": 10332
+  },
+  {
+    "metadata": "ErrCodeBattleGroupFull",
+    "label": "BattleGroupFull",
+    "value": 10333
+  },
+  {
+    "metadata": "ErrCodeNotBattleGroupLeader",
+    "label": "NotBattleGroupLeader",
+    "value": 10334
+  },
+  {
+    "metadata": "ErrCodeBattleGroupNotReay",
+    "label": "BattleGroupNotReay",
+    "value": 10335
+  },
+  {
+    "metadata": "ErrCodeBattleGroupInviteRefuse",
+    "label": "BattleGroupInviteRefuse",
+    "value": 10336
+  },
+  {
+    "metadata": "ErrCodeDungeonNotIn",
+    "label": "DungeonNotIn",
+    "value": 10337
+  },
+  {
+    "metadata": "ErrCodeCannotEnterBattle",
+    "label": "CannotEnterBattle",
+    "value": 10338
+  },
+  {
+    "metadata": "ErrCodeInvalidBattle",
+    "label": "InvalidBattle",
+    "value": 10339
+  },
+  {
+    "metadata": "ErrCodePlayerNotInMap",
+    "label": "PlayerNotInMap",
+    "value": 10340
+  },
+  {
+    "metadata": "ErrCodePlayerNotInHome",
+    "label": "PlayerNotInHome",
+    "value": 10341
+  },
+  {
+    "metadata": "ErrCodeNoHomeMgr",
+    "label": "NoHomeMgr",
+    "value": 10342
+  },
+  {
+    "metadata": "ErrCodeHomeNoBuild",
+    "label": "HomeNoBuild",
+    "value": 10343
+  },
+  {
+    "metadata": "ErrCodeHomeBuildCannotUpdate",
+    "label": "HomeBuildCannotUpdate",
+    "value": 10344
+  },
+  {
+    "metadata": "ErrCodeHomeBuildCannotCreate",
+    "label": "HomeBuildCannotCreate",
+    "value": 10345
+  },
+  {
+    "metadata": "ErrCodeHomeBuildInvalidStatus",
+    "label": "HomeBuildInvalidStatus",
+    "value": 10346
+  },
+  {
+    "metadata": "ErrCodeHomeBuildCannotMove",
+    "label": "HomeBuildCannotMove",
+    "value": 10347
+  },
+  {
+    "metadata": "ErrCodeHomeNoProductConf",
+    "label": "HomeNoProductConf",
+    "value": 10348
+  },
+  {
+    "metadata": "ErrCodeHomeProductStartContError",
+    "label": "HomeProductStartContError",
+    "value": 10349
+  },
+  {
+    "metadata": "ErrCodeHomeProductHasFinishCount",
+    "label": "HomeProductHasFinishCount",
+    "value": 10350
+  },
+  {
+    "metadata": "ErrCodeHomeProductNotSendCount",
+    "label": "HomeProductNotSendCount",
+    "value": 10351
+  },
+  {
+    "metadata": "ErrCodeHomeProductCanteenConfFail",
+    "label": "HomeProductCanteenConfFail",
+    "value": 10352
+  },
+  {
+    "metadata": "ErrCodeHomeProductNeedPetStation",
+    "label": "HomeProductNeedPetStation",
+    "value": 10353
+  },
+  {
+    "metadata": "ErrCodeHomeShortCutBar",
+    "label": "HomeShortCutBar",
+    "value": 10354
+  },
+  {
+    "metadata": "ErrCodeHomeHasSaddle",
+    "label": "HomeHasSaddle",
+    "value": 10355
+  },
+  {
+    "metadata": "ErrCodeHomeBuildGroupHadmax",
+    "label": "HomeBuildGroupHadmax",
+    "value": 10356
+  },
+  {
+    "metadata": "ErrCodeBuildLock",
+    "label": "BuildLock",
+    "value": 10357
+  },
+  {
+    "metadata": "ErrCodeSystemLock",
+    "label": "SystemLock",
+    "value": 10358
+  },
+  {
+    "metadata": "ErrCodeHomeProductLimit",
+    "label": "HomeProductLimit",
+    "value": 10359
+  },
+  {
+    "metadata": "ErrCodeHomeScienceResearing",
+    "label": "HomeScienceResearing",
+    "value": 10360
+  },
+  {
+    "metadata": "ErrCodeHomeScienceItemNotEnough",
+    "label": "HomeScienceItemNotEnough",
+    "value": 10361
+  },
+  {
+    "metadata": "ErrCodeHomeScienceConfigNotFound",
+    "label": "HomeScienceConfigNotFound",
+    "value": 10362
+  },
+  {
+    "metadata": "ErrCodeHomeScienceIsLock",
+    "label": "HomeScienceIsLock",
+    "value": 10363
+  },
+  {
+    "metadata": "ErrCodeHomeScienceNotResearing",
+    "label": "HomeScienceNotResearing",
+    "value": 10364
+  },
+  {
+    "metadata": "ErrCodeHomeScienceComplete",
+    "label": "HomeScienceComplete",
+    "value": 10365
+  },
+  {
+    "metadata": "ErrCodeHomePeopleConfNotEnough",
+    "label": "HomePeopleConfNotEnough",
+    "value": 10366
+  },
+  {
+    "metadata": "ErrCodeBuildTypeNotMatch",
+    "label": "BuildTypeNotMatch",
+    "value": 10367
+  },
+  {
+    "metadata": "ErrCodeBuildConfNotFound",
+    "label": "BuildConfNotFound",
+    "value": 10368
+  },
+  {
+    "metadata": "ErrCodeRoomNotFoundPeoPle",
+    "label": "RoomNotFoundPeoPle",
+    "value": 10369
+  },
+  {
+    "metadata": "ErrCodeHomeProductNeedLaborBuff",
+    "label": "HomeProductNeedLaborBuff",
+    "value": 10370
+  },
+  {
+    "metadata": "ErrCodeHomeProductNeedLaborScore",
+    "label": "HomeProductNeedLaborScore",
+    "value": 10371
+  },
+  {
+    "metadata": "ErrCodeCanteenItemNotEnough",
+    "label": "CanteenItemNotEnough",
+    "value": 10373
+  },
+  {
+    "metadata": "ErrCodeCanteenIsRunning",
+    "label": "CanteenIsRunning",
+    "value": 10374
+  },
+  {
+    "metadata": "ErrCodeResidentConfNotFound",
+    "label": "ResidentConfNotFound",
+    "value": 10375
+  },
+  {
+    "metadata": "ErrCodePeopleInfoNotFound",
+    "label": "PeopleInfoNotFound",
+    "value": 10376
+  },
+  {
+    "metadata": "ErrCodeRecruitTimeNotEnough",
+    "label": "RecruitTimeNotEnough",
+    "value": 10377
+  },
+  {
+    "metadata": "ErrCodeWorkPeopleNotEnough",
+    "label": "WorkPeopleNotEnough",
+    "value": 10378
+  },
+  {
+    "metadata": "ErrCodeRoomIdNotMatch",
+    "label": "RoomIdNotMatch",
+    "value": 10379
+  },
+  {
+    "metadata": "ErrCodeHomeBuildCannotUnlocate",
+    "label": "HomeBuildCannotUnlocate",
+    "value": 10387
+  },
+  {
+    "metadata": "ErrCodeDormitoryAreaUnlock",
+    "label": "DormitoryAreaUnlock",
+    "value": 10388
+  },
+  {
+    "metadata": "ErrCodeHeroAlreadyInDormitory",
+    "label": "HeroAlreadyInDormitory",
+    "value": 10389
+  },
+  {
+    "metadata": "ErrCodeHomeLevelLower",
+    "label": "HomeLevelLower",
+    "value": 10390
+  },
+  {
+    "metadata": "ErrCodeHomeLevelRewardGet",
+    "label": "HomeLevelRewardGet",
+    "value": 10391
+  },
+  {
+    "metadata": "ErrCodeHomeLvConfigNotFound",
+    "label": "HomeLvConfigNotFound",
+    "value": 10392
+  },
+  {
+    "metadata": "ErrCodeGenPayOrderFail",
+    "label": "GenPayOrderFail",
+    "value": 10401
+  },
+  {
+    "metadata": "ErrCodeCanteenProductFail",
+    "label": "CanteenProductFail",
+    "value": 10402
+  },
+  {
+    "metadata": "ErrCodeBuildNotInProduce",
+    "label": "BuildNotInProduce",
+    "value": 10403
+  },
+  {
+    "metadata": "ErrCodeCanteenItemNotMatch",
+    "label": "CanteenItemNotMatch",
+    "value": 10404
+  },
+  {
+    "metadata": "ErrCodeCanteenConfNotFound",
+    "label": "CanteenConfNotFound",
+    "value": 10405
+  },
+  {
+    "metadata": "ErrCodeCanteenProductIDError",
+    "label": "CanteenProductIDError",
+    "value": 10406
+  },
+  {
+    "metadata": "ErrCodeLeadIsWorking",
+    "label": "LeadIsWorking",
+    "value": 10407
+  },
+  {
+    "metadata": "ErrCodePetWorkingCannotNext",
+    "label": "PetWorkingCannotNext",
+    "value": 10412
+  },
+  {
+    "metadata": "ErrCodePetWorkingStatusRoulette",
+    "label": "PetWorkingStatusRoulette",
+    "value": 10413
+  },
+  {
+    "metadata": "ErrCodePetWorkingStatusValid",
+    "label": "PetWorkingStatusValid",
+    "value": 10414
+  },
+  {
+    "metadata": "ErrCodePetNotInWorking",
+    "label": "PetNotInWorking",
+    "value": 10415
+  },
+  {
+    "metadata": "ErrCodeHeroFa",
+    "label": "HeroFa",
+    "value": 10416
+  },
+  {
+    "metadata": "ErrCodeCollectWorkLimit",
+    "label": "CollectWorkLimit",
+    "value": 10417
+  },
+  {
+    "metadata": "ErrCodeFieldOrCarPetFail",
+    "label": "FieldOrCarPetFail",
+    "value": 10418
+  },
+  {
+    "metadata": "ErrCodeInvaldField",
+    "label": "InvaldField",
+    "value": 10419
+  },
+  {
+    "metadata": "kActiveTaskNotComplete",
+    "label": "kActiveTaskNotComplete",
+    "value": 10420
+  },
+  {
+    "metadata": "ErrCodePetIsWorking",
+    "label": "PetIsWorking",
+    "value": 10421
+  },
+  {
+    "metadata": "ErrCodeNeedPet",
+    "label": "NeedPet",
+    "value": 10422
+  },
+  {
+    "metadata": "ErrCodePetNotMatchBuild",
+    "label": "PetNotMatchBuild",
+    "value": 10423
+  },
+  {
+    "metadata": "ErrCodeNoMatchSeed",
+    "label": "NoMatchSeed",
+    "value": 10424
+  },
+  {
+    "metadata": "ErrCodeSeedNumNotEnough",
+    "label": "SeedNumNotEnough",
+    "value": 10425
+  },
+  {
+    "metadata": "ErrCodeShortcutBarTypeInvalid",
+    "label": "ShortcutBarTypeInvalid",
+    "value": 10426
+  },
+  {
+    "metadata": "ErrCodeShortcutBarArgInvalid",
+    "label": "ShortcutBarArgInvalid",
+    "value": 10427
+  },
+  {
+    "metadata": "ErrCodeShortcutBarBuildInvalid",
+    "label": "ShortcutBarBuildInvalid",
+    "value": 10428
+  },
+  {
+    "metadata": "ErrCodeShortcutBarCropInvalid",
+    "label": "ShortcutBarCropInvalid",
+    "value": 10429
+  },
+  {
+    "metadata": "ErrCodeProductQueueFull",
+    "label": "ProductQueueFull",
+    "value": 10430
+  },
+  {
+    "metadata": "ErrCodePlanArgInvalid",
+    "label": "PlanArgInvalid",
+    "value": 10431
+  },
+  {
+    "metadata": "ErrCodeBuildUpdateConfFail",
+    "label": "BuildUpdateConfFail",
+    "value": 10432
+  },
+  {
+    "metadata": "ErrCodeWorldmapLoadFail",
+    "label": "WorldmapLoadFail",
+    "value": 10433
+  },
+  {
+    "metadata": "ErrCodeFixedFieldCanNotMove",
+    "label": "FixedFieldCanNotMove",
+    "value": 10434
+  },
+  {
+    "metadata": "ErrCodeFixedFieldNumMax",
+    "label": "FixedFieldNumMax",
+    "value": 10435
+  },
+  {
+    "metadata": "ErrCodeFieldCloseLimit",
+    "label": "FieldCloseLimit",
+    "value": 10436
+  },
+  {
+    "metadata": "ErrCodeSeedStoreFull",
+    "label": "SeedStoreFull",
+    "value": 10437
+  },
+  {
+    "metadata": "ErrCodeHeroGradeMax",
+    "label": "HeroGradeMax",
+    "value": 10440
+  },
+  {
+    "metadata": "ErrCodeHeroGradeConfigInvalid",
+    "label": "HeroGradeConfigInvalid",
+    "value": 10441
+  },
+  {
+    "metadata": "ErrCodeRogueRefreshConfNone",
+    "label": "RogueRefreshConfNone",
+    "value": 10500
+  },
+  {
+    "metadata": "ErrCodeRogueRefreshTimesLimit",
+    "label": "RogueRefreshTimesLimit",
+    "value": 10501
+  },
+  {
+    "metadata": "ErrCodeRogueRefreshTypeNode",
+    "label": "RogueRefreshTypeNode",
+    "value": 10502
+  },
+  {
+    "metadata": "ErrCodeRogueRefreshConfZero",
+    "label": "RogueRefreshConfZero",
+    "value": 10504
+  },
+  {
+    "metadata": "ErrCodeRogueNotRelaxNode",
+    "label": "RogueNotRelaxNode",
+    "value": 10505
+  },
+  {
+    "metadata": "ErrCodeRogueHpFreeEffectNotFound",
+    "label": "RogueHpFreeEffectNotFound",
+    "value": 10506
+  },
+  {
+    "metadata": "ErrCodeRogueDragonShopLocked",
+    "label": "RogueDragonShopLocked",
+    "value": 10507
+  },
+  {
+    "metadata": "ErrCodeQuestReward",
+    "label": "QuestReward",
+    "value": 10550
+  },
+  {
+    "metadata": "ErrCodeRentPetRewardNull",
+    "label": "RentPetRewardNull",
+    "value": 10551
+  },
+  {
+    "metadata": "ErrCodeRentPetRewardLimit",
+    "label": "RentPetRewardLimit",
+    "value": 10552
+  },
+  {
+    "metadata": "ErrCodeBuildPetAutoWorkInvalid",
+    "label": "BuildPetAutoWorkInvalid",
+    "value": 10553
+  },
+  {
+    "metadata": "ErrCodePetTalentNotMatch",
+    "label": "PetTalentNotMatch",
+    "value": 10554
+  },
+  {
+    "metadata": "ErrCodePetAutoWorkNoReward",
+    "label": "PetAutoWorkNoReward",
+    "value": 10555
+  },
+  {
+    "metadata": "ErrCodeProductNoStart",
+    "label": "ProductNoStart",
+    "value": 10556
+  },
+  {
+    "metadata": "ErrCodeDelPetNumMax",
+    "label": "DelPetNumMax",
+    "value": 10557
+  },
+  {
+    "metadata": "ErrCodeDelEggNumMax",
+    "label": "DelEggNumMax",
+    "value": 10558
+  },
+  {
+    "metadata": "ErrCodeSpecialPetDel",
+    "label": "SpecialPetDel",
+    "value": 10559
+  },
+  {
+    "metadata": "ErrCodePetInHero",
+    "label": "PetInHero",
+    "value": 10560
+  },
+  {
+    "metadata": "ErrCodePetInRoultte",
+    "label": "PetInRoultte",
+    "value": 10561
+  },
+  {
+    "metadata": "ErrCodePetBoxAlreadlyLock",
+    "label": "PetBoxAlreadlyLock",
+    "value": 10562
+  },
+  {
+    "metadata": "ErrCodePetBoxNotExist",
+    "label": "PetBoxNotExist",
+    "value": 10563
+  },
+  {
+    "metadata": "ErrCodePetBoxNotAllowLockAll",
+    "label": "PetBoxNotAllowLockAll",
+    "value": 10564
+  },
+  {
+    "metadata": "ErrCodeBuildIsCollecting",
+    "label": "BuildIsCollecting",
+    "value": 10565
+  },
+  {
+    "metadata": "ErrCodeAutoWorkBuildInBlock",
+    "label": "AutoWorkBuildInBlock",
+    "value": 10566
+  },
+  {
+    "metadata": "ErrCodeBuildPetPlantLimit",
+    "label": "BuildPetPlantLimit",
+    "value": 10567
+  },
+  {
+    "metadata": "ErrCodePetBoxIdZero",
+    "label": "PetBoxIdZero",
+    "value": 10568
+  },
+  {
+    "metadata": "ErrCodePetRankConfNotExit",
+    "label": "PetRankConfNotExit",
+    "value": 10569
+  },
+  {
+    "metadata": "ErrCodeHomeHubPosErr",
+    "label": "HomeHubPosErr",
+    "value": 10570
+  },
+  {
+    "metadata": "ErrCodeHomeHubFull",
+    "label": "HomeHubFull",
+    "value": 10571
+  },
+  {
+    "metadata": "ErrCodeHomeCreateArgNone",
+    "label": "HomeCreateArgNone",
+    "value": 10572
+  },
+  {
+    "metadata": "ErrCodeHomeBuildConditionLimit",
+    "label": "HomeBuildConditionLimit",
+    "value": 10573
+  },
+  {
+    "metadata": "ErrCodeHomeBuildStatusLimit",
+    "label": "HomeBuildStatusLimit",
+    "value": 10574
+  },
+  {
+    "metadata": "ErrCodeHomeBuildNextNone",
+    "label": "HomeBuildNextNone",
+    "value": 10575
+  },
+  {
+    "metadata": "ErrCodeHomeBuildNone",
+    "label": "HomeBuildNone",
+    "value": 10576
+  },
+  {
+    "metadata": "ErrCodeHomeBuildInvalidReward",
+    "label": "HomeBuildInvalidReward",
+    "value": 10577
+  },
+  {
+    "metadata": "ErrCodeHomeBuildGuidInvild",
+    "label": "HomeBuildGuidInvild",
+    "value": 10578
+  },
+  {
+    "metadata": "ErrCodeHomeBuildFinishNone",
+    "label": "HomeBuildFinishNone",
+    "value": 10579
+  },
+  {
+    "metadata": "ErrCodeHomeBuildNoProductConf",
+    "label": "HomeBuildNoProductConf",
+    "value": 10580
+  },
+  {
+    "metadata": "ErrCodeHomeBuildLocateConfLimit",
+    "label": "HomeBuildLocateConfLimit",
+    "value": 10581
+  },
+  {
+    "metadata": "ErrCodeHomeBuildCannotLocate",
+    "label": "HomeBuildCannotLocate",
+    "value": 10582
+  },
+  {
+    "metadata": "ErrCodeBuildProductConfNotFound",
+    "label": "BuildProductConfNotFound",
+    "value": 10583
+  },
+  {
+    "metadata": "ErrCodeBuildGroupConfNotFound",
+    "label": "BuildGroupConfNotFound",
+    "value": 10584
+  },
+  {
+    "metadata": "ErrCodeBuildGroupInfoNotMatch",
+    "label": "BuildGroupInfoNotMatch",
+    "value": 10585
+  },
+  {
+    "metadata": "ErrCodeHomeProductAllFinished",
+    "label": "HomeProductAllFinished",
+    "value": 10586
+  },
+  {
+    "metadata": "ErrCodeHomeBuildLocateNumMax",
+    "label": "HomeBuildLocateNumMax",
+    "value": 10587
+  },
+  {
+    "metadata": "ErrCodeMountSaddleConfNotFound",
+    "label": "MountSaddleConfNotFound",
+    "value": 10589
+  },
+  {
+    "metadata": "ErrCodeBuildCanNotSmelt",
+    "label": "BuildCanNotSmelt",
+    "value": 10590
+  },
+  {
+    "metadata": "ErrCodeSmeltLimitNumZero",
+    "label": "SmeltLimitNumZero",
+    "value": 10591
+  },
+  {
+    "metadata": "ErrCodePetFavorDailyValLimit",
+    "label": "PetFavorDailyValLimit",
+    "value": 10592
+  },
+  {
+    "metadata": "ErrCodeSmeFavorLvLimit",
+    "label": "SmeFavorLvLimit",
+    "value": 10593
+  },
+  {
+    "metadata": "ErrCodeHomeMaterialWishlistNumLimit",
+    "label": "HomeMaterialWishlistNumLimit",
+    "value": 10594
+  },
+  {
+    "metadata": "ErrCodeHomeMaterialWishlistExsit",
+    "label": "HomeMaterialWishlistExsit",
+    "value": 10595
+  },
+  {
+    "metadata": "ErrCodeHomeMaterialWishlistNotExsit",
+    "label": "HomeMaterialWishlistNotExsit",
+    "value": 10596
+  },
+  {
+    "metadata": "ErrCodeHomeMaterialWishlistBeTraced",
+    "label": "HomeMaterialWishlistBeTraced",
+    "value": 10597
+  },
+  {
+    "metadata": "ErrCodeHomeMaterialWishlistBeUnTraced",
+    "label": "HomeMaterialWishlistBeUnTraced",
+    "value": 10598
+  },
+  {
+    "metadata": "ErrCodeHomeMaterialWishlistConfInvalid",
+    "label": "HomeMaterialWishlistConfInvalid",
+    "value": 10599
+  },
+  {
+    "metadata": "ErrCodeHomeDormCharacterNumLimit",
+    "label": "HomeDormCharacterNumLimit",
+    "value": 10600
+  },
+  {
+    "metadata": "ErrCodeHomeDormHeroIn",
+    "label": "HomeDormHeroIn",
+    "value": 10601
+  },
+  {
+    "metadata": "ErrCodeHomeDormHeroNotIn",
+    "label": "HomeDormHeroNotIn",
+    "value": 10602
+  },
+  {
+    "metadata": "ErrCodeHomeDormHeroInOther",
+    "label": "HomeDormHeroInOther",
+    "value": 10603
+  },
+  {
+    "metadata": "ErrCodeHomeDormNotEmpty",
+    "label": "HomeDormNotEmpty",
+    "value": 10604
+  },
+  {
+    "metadata": "ErrCodeHomeDormTypeLimit",
+    "label": "HomeDormTypeLimit",
+    "value": 10605
+  },
+  {
+    "metadata": "ErrCodeHomeDormFurnitureExisted",
+    "label": "HomeDormFurnitureExisted",
+    "value": 10606
+  },
+  {
+    "metadata": "ErrCodeHomeDormFurnitureMatchErr",
+    "label": "HomeDormFurnitureMatchErr",
+    "value": 10607
+  },
+  {
+    "metadata": "ErrCodeHomeDormSceneConfNone",
+    "label": "HomeDormSceneConfNone",
+    "value": 10608
+  },
+  {
+    "metadata": "ErrCodeHomeDormFurnitureArgs",
+    "label": "HomeDormFurnitureArgs",
+    "value": 10609
+  },
+  {
+    "metadata": "ErrCodeSendHeroFavorItemError",
+    "label": "SendHeroFavorItemError",
+    "value": 10610
+  },
+  {
+    "metadata": "ErrCodeHomeDormFurnitureConf",
+    "label": "HomeDormFurnitureConf",
+    "value": 10611
+  },
+  {
+    "metadata": "ErrCodeHomeDormFurnitureHaved",
+    "label": "HomeDormFurnitureHaved",
+    "value": 10612
+  },
+  {
+    "metadata": "ErrCodeHomeDormHeroOutNotIn",
+    "label": "HomeDormHeroOutNotIn",
+    "value": 106013
+  },
+  {
+    "metadata": "ErrCodeHomeDormIndexLimit",
+    "label": "HomeDormIndexLimit",
+    "value": 10614
+  },
+  {
+    "metadata": "ErrCodeHomeDormIdNotMatch",
+    "label": "HomeDormIdNotMatch",
+    "value": 10615
+  },
+  {
+    "metadata": "ErrCodeHomeDormIndexZero",
+    "label": "HomeDormIndexZero",
+    "value": 10616
+  },
+  {
+    "metadata": "ErrCodeHomeDormDressUpItemNotEnough",
+    "label": "HomeDormDressUpItemNotEnough",
+    "value": 10617
+  },
+  {
+    "metadata": "ErrCodeBatchHatchSlotOccupied",
+    "label": "BatchHatchSlotOccupied",
+    "value": 10618
+  },
+  {
+    "metadata": "ErrCodeBatchHatchSlotEmpty",
+    "label": "BatchHatchSlotEmpty",
+    "value": 10619
+  },
+  {
+    "metadata": "ErrCodeBatchHatchSlotInvalid",
+    "label": "BatchHatchSlotInvalid",
+    "value": 10725
+  },
+  {
+    "metadata": "ErrCodeBatchHatchEggNotReady",
+    "label": "BatchHatchEggNotReady",
+    "value": 10726
+  },
+  {
+    "metadata": "ErrCodeBatchHatchBuildNotFound",
+    "label": "BatchHatchBuildNotFound",
+    "value": 10727
+  },
+  {
+    "metadata": "ErrCodeBatchHatchEggNotFound",
+    "label": "BatchHatchEggNotFound",
+    "value": 10728
+  },
+  {
+    "metadata": "ErrCodeRogueShopCarpBuyLimit",
+    "label": "RogueShopCarpBuyLimit",
+    "value": 10620
+  },
+  {
+    "metadata": "ErrCodeRogueShopCarpNoConf",
+    "label": "RogueShopCarpNoConf",
+    "value": 10621
+  },
+  {
+    "metadata": "ErrCodeRogueShopCostNotEnough",
+    "label": "RogueShopCostNotEnough",
+    "value": 10622
+  },
+  {
+    "metadata": "ErrCodeRogueGraphRunningNone",
+    "label": "RogueGraphRunningNone",
+    "value": 10630
+  },
+  {
+    "metadata": "ErrCodeRogueNodeConfNotExit",
+    "label": "RogueNodeConfNotExit",
+    "value": 10631
+  },
+  {
+    "metadata": "ErrCodeRogueGraphConfNotExit",
+    "label": "RogueGraphConfNotExit",
+    "value": 10632
+  },
+  {
+    "metadata": "ErrCodeRogueGraphIndexNotExit",
+    "label": "RogueGraphIndexNotExit",
+    "value": 10633
+  },
+  {
+    "metadata": "ErrCodeRogueGraphIdNone",
+    "label": "RogueGraphIdNone",
+    "value": 10634
+  },
+  {
+    "metadata": "ErrCodeRogueNodeUidNone",
+    "label": "RogueNodeUidNone",
+    "value": 10635
+  },
+  {
+    "metadata": "ErrCodeRogueCurrNodeNotFinish",
+    "label": "RogueCurrNodeNotFinish",
+    "value": 10636
+  },
+  {
+    "metadata": "ErrCodeRogueNextNotInCurrPath",
+    "label": "RogueNextNotInCurrPath",
+    "value": 10637
+  },
+  {
+    "metadata": "ErrCodeRogueCurrUidNone",
+    "label": "RogueCurrUidNone",
+    "value": 10638
+  },
+  {
+    "metadata": "ErrCodeRogueActConfNotExit",
+    "label": "RogueActConfNotExit",
+    "value": 10639
+  },
+  {
+    "metadata": "ErrCodeRogueActTimeLimit",
+    "label": "RogueActTimeLimit",
+    "value": 10640
+  },
+  {
+    "metadata": "ErrCodeRogueActDifficultyLimit",
+    "label": "RogueActDifficultyLimit",
+    "value": 10641
+  },
+  {
+    "metadata": "ErrCodeRogueRestoreDataAlready",
+    "label": "RogueRestoreDataAlready",
+    "value": 10642
+  },
+  {
+    "metadata": "ErrCodeRogueRandomGraphIdNone",
+    "label": "RogueRandomGraphIdNone",
+    "value": 10643
+  },
+  {
+    "metadata": "ErrCodeRogueSelectEventNotExist",
+    "label": "RogueSelectEventNotExist",
+    "value": 10644
+  },
+  {
+    "metadata": "ErrCodeRogueGatherEventInProgress",
+    "label": "RogueGatherEventInProgress",
+    "value": 10645
+  },
+  {
+    "metadata": "ErrCodeRogueActDungeonNotMatch",
+    "label": "RogueActDungeonNotMatch",
+    "value": 10646
+  },
+  {
+    "metadata": "ErrCodeRogueCurrNodeAlreadyFinish",
+    "label": "RogueCurrNodeAlreadyFinish",
+    "value": 10647
+  },
+  {
+    "metadata": "ErrCodeRogueNextNodeNotFond",
+    "label": "RogueNextNodeNotFond",
+    "value": 10648
+  },
+  {
+    "metadata": "ErrCodeRogueHeroEmpty",
+    "label": "RogueHeroEmpty",
+    "value": 10649
+  },
+  {
+    "metadata": "ErrCodeHomeOrderNotExists",
+    "label": "HomeOrderNotExists",
+    "value": 10650
+  },
+  {
+    "metadata": "ErrCodeHomeOrderNotAccept",
+    "label": "HomeOrderNotAccept",
+    "value": 10651
+  },
+  {
+    "metadata": "ErrCodeHomeOrderConfInvalid",
+    "label": "HomeOrderConfInvalid",
+    "value": 10652
+  },
+  {
+    "metadata": "ErrCodeHomeOrderCannotRefresh",
+    "label": "HomeOrderCannotRefresh",
+    "value": 10653
+  },
+  {
+    "metadata": "ErrCodeHomeOrderRefreshCountMax",
+    "label": "HomeOrderRefreshCountMax",
+    "value": 10654
+  },
+  {
+    "metadata": "ErrCodeHomeOrderCannotSubmit",
+    "label": "HomeOrderCannotSubmit",
+    "value": 10655
+  },
+  {
+    "metadata": "ErrCodeHomeOrderRefreshNoChange",
+    "label": "HomeOrderRefreshNoChange",
+    "value": 10656
+  },
+  {
+    "metadata": "ErrCodeHomeOrderConfigNotExists",
+    "label": "HomeOrderConfigNotExists",
+    "value": 10657
+  },
+  {
+    "metadata": "ErrCodeHomeOrderQualityNotMatch",
+    "label": "HomeOrderQualityNotMatch",
+    "value": 10658
+  },
+  {
+    "metadata": "ErrCodeHomeOrderNotReturn",
+    "label": "HomeOrderNotReturn",
+    "value": 10659
+  },
+  {
+    "metadata": "ErrCodeHomeOrderNotOpen",
+    "label": "HomeOrderNotOpen",
+    "value": 10660
+  },
+  {
+    "metadata": "ErrCodeRoguePreLevelNotFond",
+    "label": "RoguePreLevelNotFond",
+    "value": 10670
+  },
+  {
+    "metadata": "ErrCodePlayerNotInRogueMap",
+    "label": "PlayerNotInRogueMap",
+    "value": 10671
+  },
+  {
+    "metadata": "ErrCodeRogueHeroRepeated",
+    "label": "RogueHeroRepeated",
+    "value": 10672
+  },
+  {
+    "metadata": "ErrCodeRoguePetRepeated",
+    "label": "RoguePetRepeated",
+    "value": 10673
+  },
+  {
+    "metadata": "ErrCodeRogueHeroNumLimit",
+    "label": "RogueHeroNumLimit",
+    "value": 10674
+  },
+  {
+    "metadata": "ErrCodeRogueBoxIdNone",
+    "label": "RogueBoxIdNone",
+    "value": 10675
+  },
+  {
+    "metadata": "ErrCodeRogueEmergenciesGatherConfNone",
+    "label": "RogueEmergenciesGatherConfNone",
+    "value": 10676
+  },
+  {
+    "metadata": "ErrCodeRogueNodeMismatch",
+    "label": "RogueNodeMismatch",
+    "value": 10677
+  },
+  {
+    "metadata": "ErrCodeRogueCommon",
+    "label": "RogueCommon",
+    "value": 10678
+  },
+  {
+    "metadata": "ErrCodeRogueActLevelLimit",
+    "label": "RogueActLevelLimit",
+    "value": 10679
+  },
+  {
+    "metadata": "ErrCodeRogueInvalidRewardType",
+    "label": "RogueInvalidRewardType",
+    "value": 10680
+  },
+  {
+    "metadata": "ErrCodeRogueEmergenciesEffectConfNone",
+    "label": "RogueEmergenciesEffectConfNone",
+    "value": 10681
+  },
+  {
+    "metadata": "ErrCodeRogueCurrencyConfNone",
+    "label": "RogueCurrencyConfNone",
+    "value": 10682
+  },
+  {
+    "metadata": "ErrCodeRogueQualityWeight",
+    "label": "RogueQualityWeight",
+    "value": 10683
+  },
+  {
+    "metadata": "ErrCodeRogueInvalidRewardId",
+    "label": "RogueInvalidRewardId",
+    "value": 10684
+  },
+  {
+    "metadata": "ErrCodeRogueMustReqByType",
+    "label": "RogueMustReqByType",
+    "value": 10685
+  },
+  {
+    "metadata": "ErrCodeRogueRequireInvalid",
+    "label": "RogueRequireInvalid",
+    "value": 10686
+  },
+  {
+    "metadata": "ErrCodeRogueRandomContentConfig",
+    "label": "RogueRandomContentConfig",
+    "value": 10687
+  },
+  {
+    "metadata": "ErrCodeRogueRandomContentExecute",
+    "label": "RogueRandomContentExecute",
+    "value": 10688
+  },
+  {
+    "metadata": "ErrCodeRogueGatherNextContentTypeError",
+    "label": "RogueGatherNextContentTypeError",
+    "value": 10689
+  },
+  {
+    "metadata": "ErrCodeRogueRecoverDeny",
+    "label": "RogueRecoverDeny",
+    "value": 10690
+  },
+  {
+    "metadata": "ErrCodeRogueRecoverNotEnoughResource",
+    "label": "RogueRecoverNotEnoughResource",
+    "value": 10691
+  },
+  {
+    "metadata": "ErrCodeRogueRecoverInvalidHero",
+    "label": "RogueRecoverInvalidHero",
+    "value": 10692
+  },
+  {
+    "metadata": "ErrCodeRogueActTurnConfNotExit",
+    "label": "RogueActTurnConfNotExit",
+    "value": 10693
+  },
+  {
+    "metadata": "ErrCodeRogueMaxHPZero",
+    "label": "RogueMaxHPZero",
+    "value": 10694
+  },
+  {
+    "metadata": "ErrCodeNoMail",
+    "label": "NoMail",
+    "value": 10700
+  },
+  {
+    "metadata": "ErrCodeAlreadyFetched",
+    "label": "AlreadyFetched",
+    "value": 10701
+  },
+  {
+    "metadata": "ErrCodeNotFetched",
+    "label": "NotFetched",
+    "value": 10702
+  },
+  {
+    "metadata": "ErrCodeInvalidMailID",
+    "label": "InvalidMailID",
+    "value": 10703
+  },
+  {
+    "metadata": "ErrCodeMailOverTime",
+    "label": "MailOverTime",
+    "value": 10704
+  },
+  {
+    "metadata": "ErrCodeCleanMailFail",
+    "label": "CleanMailFail",
+    "value": 10705
+  },
+  {
+    "metadata": "ErrCodeCollected",
+    "label": "Collected",
+    "value": 10706
+  },
+  {
+    "metadata": "ErrCodeCollectedMax",
+    "label": "CollectedMax",
+    "value": 10707
+  },
+  {
+    "metadata": "ErrCodeMailUnread",
+    "label": "MailUnread",
+    "value": 10708
+  },
+  {
+    "metadata": "ErrCodeMailHasSend",
+    "label": "MailHasSend",
+    "value": 10709
+  },
+  {
+    "metadata": "ErrCodeMailUrlNotFound",
+    "label": "MailUrlNotFound",
+    "value": 10710
+  },
+  {
+    "metadata": "ErrCodeMailConfigError",
+    "label": "MailConfigError",
+    "value": 10711
+  },
+  {
+    "metadata": "ErrCodeAlreadyGetReward",
+    "label": "AlreadyGetReward",
+    "value": 10712
+  },
+  {
+    "metadata": "ErrCodeMailConditionInvilid",
+    "label": "MailConditionInvilid",
+    "value": 10713
+  },
+  {
+    "metadata": "ErrCodeMailConditionType",
+    "label": "MailConditionType",
+    "value": 10714
+  },
+  {
+    "metadata": "ErrCodeMailPetFull",
+    "label": "MailPetFull",
+    "value": 10715
+  },
+  {
+    "metadata": "ErrCodePetBoxRenameSystemLock",
+    "label": "PetBoxRenameSystemLock",
+    "value": 10716
+  },
+  {
+    "metadata": "ErrCodeMailTitleTooLong",
+    "label": "MailTitleTooLong",
+    "value": 10717
+  },
+  {
+    "metadata": "ErrCodeMailContentTooLong",
+    "label": "MailContentTooLong",
+    "value": 10718
+  },
+  {
+    "metadata": "ErrCodeMailSenderTooLong",
+    "label": "MailSenderTooLong",
+    "value": 10719
+  },
+  {
+    "metadata": "ErrCodeRuneComConfNotFound",
+    "label": "RuneComConfNotFound",
+    "value": 10720
+  },
+  {
+    "metadata": "ErrCodeRuneBreakItemInvilid",
+    "label": "RuneBreakItemInvilid",
+    "value": 10721
+  },
+  {
+    "metadata": "ErrCodeRuneBaseMaterialLimt",
+    "label": "RuneBaseMaterialLimt",
+    "value": 10722
+  },
+  {
+    "metadata": "ErrCodeRuneCalcTimesLimit",
+    "label": "RuneCalcTimesLimit",
+    "value": 10723
+  },
+  {
+    "metadata": "ErrCodeRuneConditionLimit",
+    "label": "RuneConditionLimit",
+    "value": 10724
+  },
+  {
+    "metadata": "ErrCodeHomeProductSysLock",
+    "label": "HomeProductSysLock",
+    "value": 10753
+  },
+  {
+    "metadata": "ErrCodeHomeTalentFoodSysLock",
+    "label": "HomeTalentFoodSysLock",
+    "value": 10754
+  },
+  {
+    "metadata": "ErrCodeWorkBiboSysLock",
+    "label": "WorkBiboSysLock",
+    "value": 10755
+  },
+  {
+    "metadata": "ErrCodeUnplantSysLock",
+    "label": "UnplantSysLock",
+    "value": 10756
+  },
+  {
+    "metadata": "ErrCodeWardrobeSysLock",
+    "label": "WardrobeSysLock",
+    "value": 10757
+  },
+  {
+    "metadata": "ErrCodeWardrobeIDNotExist",
+    "label": "WardrobeIDNotExist",
+    "value": 10758
+  },
+  {
+    "metadata": "ErrCodeWardrobeColorNotExist",
+    "label": "WardrobeColorNotExist",
+    "value": 10759
+  },
+  {
+    "metadata": "ErrCodeWardrobeIDNotMatch",
+    "label": "WardrobeIDNotMatch",
+    "value": 10760
+  },
+  {
+    "metadata": "ErrCodeStoryConfNotExist",
+    "label": "StoryConfNotExist",
+    "value": 10761
+  },
+  {
+    "metadata": "ErrCodeUnitIsHaved",
+    "label": "UnitIsHaved",
+    "value": 10771
+  },
+  {
+    "metadata": "ErrCodeNeedPreUnit",
+    "label": "NeedPreUnit",
+    "value": 10772
+  },
+  {
+    "metadata": "ErrCodeUnLockTaskNotFinish",
+    "label": "UnLockTaskNotFinish",
+    "value": 10773
+  },
+  {
+    "metadata": "ErrCodeUnitNotInBag",
+    "label": "UnitNotInBag",
+    "value": 10774
+  },
+  {
+    "metadata": "ErrCodeUnitRecruitFailed",
+    "label": "UnitRecruitFailed",
+    "value": 10775
+  },
+  {
+    "metadata": "ErrCodeUnitExpIsZero",
+    "label": "UnitExpIsZero",
+    "value": 10776
+  },
+  {
+    "metadata": "ErrCodeUnitLvUpItem",
+    "label": "UnitLvUpItem",
+    "value": 10777
+  },
+  {
+    "metadata": "ErrCodeUnitsIsUnlock",
+    "label": "UnitsIsUnlock",
+    "value": 10778
+  },
+  {
+    "metadata": "ErrCodePreUnitIDNotMatch",
+    "label": "PreUnitIDNotMatch",
+    "value": 10779
+  },
+  {
+    "metadata": "ErrCodeUnitsTroopsRepeat",
+    "label": "UnitsTroopsRepeat",
+    "value": 10780
+  },
+  {
+    "metadata": "ErrCodeUnitUpFailed",
+    "label": "UnitUpFailed",
+    "value": 10781
+  },
+  {
+    "metadata": "ErrCodeProductConfNotExist",
+    "label": "ProductConfNotExist",
+    "value": 10782
+  },
+  {
+    "metadata": "ErrCodeProductNumOverLimit",
+    "label": "ProductNumOverLimit",
+    "value": 10783
+  },
+  {
+    "metadata": "ErrCodeProductTakeNotEnough",
+    "label": "ProductTakeNotEnough",
+    "value": 10784
+  },
+  {
+    "metadata": "ErrCodeProductCancelNotEnough",
+    "label": "ProductCancelNotEnough",
+    "value": 10785
+  },
+  {
+    "metadata": "ErrCodeProductUnlockCondition",
+    "label": "ProductUnlockCondition",
+    "value": 10786
+  },
+  {
+    "metadata": "ErrCodeProductSelectMaterialFail",
+    "label": "ProductSelectMaterialFail",
+    "value": 10787
+  },
+  {
+    "metadata": "ErrCodeProductConfReqSizeNotMatch",
+    "label": "ProductConfReqSizeNotMatch",
+    "value": 10788
+  },
+  {
+    "metadata": "ErrCodeProductConfReqGroupNotMatch",
+    "label": "ProductConfReqGroupNotMatch",
+    "value": 10789
+  },
+  {
+    "metadata": "ErrCodeHeroRankRewardNone",
+    "label": "HeroRankRewardNone",
+    "value": 10790
+  },
+  {
+    "metadata": "ErrCodeHeroRankLimit",
+    "label": "HeroRankLimit",
+    "value": 10791
+  },
+  {
+    "metadata": "ErrCodeHeroRankRewarded",
+    "label": "HeroRankRewarded",
+    "value": 10792
+  },
+  {
+    "metadata": "ErrCodeHeroRankRewardConfNone",
+    "label": "HeroRankRewardConfNone",
+    "value": 10793
+  },
+  {
+    "metadata": "ErrCodeHeroFavorConfNone",
+    "label": "HeroFavorConfNone",
+    "value": 10794
+  },
+  {
+    "metadata": "ErrCodeHeroFavorRewardEmpty",
+    "label": "HeroFavorRewardEmpty",
+    "value": 10795
+  },
+  {
+    "metadata": "ErrCodeHeroNotExist",
+    "label": "HeroNotExist",
+    "value": 10796
+  },
+  {
+    "metadata": "ErrCodeHeroSkillUpCheckFailed",
+    "label": "HeroSkillUpCheckFailed",
+    "value": 10797
+  },
+  {
+    "metadata": "ErrCodeHeroStarUpCheckFailed",
+    "label": "HeroStarUpCheckFailed",
+    "value": 10798
+  },
+  {
+    "metadata": "ErrCodeHeroRankUpCheckFailed",
+    "label": "HeroRankUpCheckFailed",
+    "value": 10799
+  },
+  {
+    "metadata": "ErrCodeHeroLvNextConfNotExist",
+    "label": "HeroLvNextConfNotExist",
+    "value": 10800
+  },
+  {
+    "metadata": "ErrCodeHeroLvItemLack",
+    "label": "HeroLvItemLack",
+    "value": 10801
+  },
+  {
+    "metadata": "ErrCodeHeroRankSlotLimit",
+    "label": "HeroRankSlotLimit",
+    "value": 10802
+  },
+  {
+    "metadata": "ErrCodeHeroRankConfNotExist",
+    "label": "HeroRankConfNotExist",
+    "value": 10803
+  },
+  {
+    "metadata": "ErrCodeHeroRankConfItemNotExist",
+    "label": "HeroRankConfItemNotExist",
+    "value": 10804
+  },
+  {
+    "metadata": "ErrCodeHeroLvConfNotExist",
+    "label": "HeroLvConfNotExist",
+    "value": 10805
+  },
+  {
+    "metadata": "ErrCodebuySoulEssenceFull",
+    "label": "buySoulEssenceFull",
+    "value": 10806
+  },
+  {
+    "metadata": "ErrCodebuyPoolIsNotOpen",
+    "label": "buyPoolIsNotOpen",
+    "value": 10807
+  },
+  {
+    "metadata": "ErrCodebuyPoolTimesLimited",
+    "label": "buyPoolTimesLimited",
+    "value": 10808
+  },
+  {
+    "metadata": "ErrCodeHeroSlotIdNotExist",
+    "label": "HeroSlotIdNotExist",
+    "value": 10809
+  },
+  {
+    "metadata": "ErrCodePetLvItemLack",
+    "label": "PetLvItemLack",
+    "value": 10810
+  },
+  {
+    "metadata": "ErrCodePetNotExist",
+    "label": "PetNotExist",
+    "value": 10811
+  },
+  {
+    "metadata": "ErrCodeEggNotExist",
+    "label": "EggNotExist",
+    "value": 10812
+  },
+  {
+    "metadata": "ErrCodeEggNoHatch",
+    "label": "EggNoHatch",
+    "value": 10813
+  },
+  {
+    "metadata": "ErrCodeEggInHatch",
+    "label": "EggInHatch",
+    "value": 10814
+  },
+  {
+    "metadata": "ErrCodeIncubationPoolNotExist",
+    "label": "IncubationPoolNotExist",
+    "value": 10815
+  },
+  {
+    "metadata": "ErrCodeIncubationPoolInUse",
+    "label": "IncubationPoolInUse",
+    "value": 10816
+  },
+  {
+    "metadata": "ErrCodeEggConfNotExist",
+    "label": "EggConfNotExist",
+    "value": 10817
+  },
+  {
+    "metadata": "ErrCodeIncubationPoolNoUse",
+    "label": "IncubationPoolNoUse",
+    "value": 10818
+  },
+  {
+    "metadata": "ErrCodeHatchNotFinish",
+    "label": "HatchNotFinish",
+    "value": 10819
+  },
+  {
+    "metadata": "ErrCodePetInBattle",
+    "label": "PetInBattle",
+    "value": 10820
+  },
+  {
+    "metadata": "ErrCodePetVitalityIsLimit",
+    "label": "PetVitalityIsLimit",
+    "value": 10821
+  },
+  {
+    "metadata": "ErrCodePetVitalityIsZero",
+    "label": "PetVitalityIsZero",
+    "value": 10822
+  },
+  {
+    "metadata": "ErrCodeBagPetFullForCatch",
+    "label": "BagPetFullForCatch",
+    "value": 10823
+  },
+  {
+    "metadata": "ErrCodePetGeneAddFail",
+    "label": "PetGeneAddFail",
+    "value": 10824
+  },
+  {
+    "metadata": "ErrCodePoolAddFail",
+    "label": "PoolAddFail",
+    "value": 10825
+  },
+  {
+    "metadata": "ErrCodePetVitalityNotEnough",
+    "label": "PetVitalityNotEnough",
+    "value": 10826
+  },
+  {
+    "metadata": "ErrCodeGeneEditTimesNotEnough",
+    "label": "GeneEditTimesNotEnough",
+    "value": 10827
+  },
+  {
+    "metadata": "ErrCodeBagPetFullForHatch",
+    "label": "BagPetFullForHatch",
+    "value": 10828
+  },
+  {
+    "metadata": "ErrCodePetLockOperate",
+    "label": "PetLockOperate",
+    "value": 10829
+  },
+  {
+    "metadata": "ErrCodePetIsLock",
+    "label": "PetIsLock",
+    "value": 10830
+  },
+  {
+    "metadata": "ErrCodeGeneConfIsNull",
+    "label": "GeneConfIsNull",
+    "value": 10831
+  },
+  {
+    "metadata": "ErrCodeOldPetNotExist",
+    "label": "OldPetNotExist",
+    "value": 10832
+  },
+  {
+    "metadata": "ErrCodePetAddFail",
+    "label": "PetAddFail",
+    "value": 10833
+  },
+  {
+    "metadata": "ErrCodeFriendBreedNumZero",
+    "label": "FriendBreedNumZero",
+    "value": 10834
+  },
+  {
+    "metadata": "ErrCodePetAbilityNotExist",
+    "label": "PetAbilityNotExist",
+    "value": 10835
+  },
+  {
+    "metadata": "ErrCodeBagPetFullForAdd",
+    "label": "BagPetFullForAdd",
+    "value": 10836
+  },
+  {
+    "metadata": "ErrCodeActiveValueNotEnough",
+    "label": "ActiveValueNotEnough",
+    "value": 10837
+  },
+  {
+    "metadata": "ErrCodeActiveRewardAlreadyGet",
+    "label": "ActiveRewardAlreadyGet",
+    "value": 10838
+  },
+  {
+    "metadata": "ErrCodeIncubationPoolUseNumNotEnough",
+    "label": "IncubationPoolUseNumNotEnough",
+    "value": 10839
+  },
+  {
+    "metadata": "ErrCodePetRankUpFail",
+    "label": "PetRankUpFail",
+    "value": 10840
+  },
+  {
+    "metadata": "ErrCodeEggIsLock",
+    "label": "EggIsLock",
+    "value": 10841
+  },
+  {
+    "metadata": "ErrCodeActiveRewardTypeFail",
+    "label": "ActiveRewardTypeFail",
+    "value": 10842
+  },
+  {
+    "metadata": "ErrCodePetConfNotExist",
+    "label": "PetConfNotExist",
+    "value": 10843
+  },
+  {
+    "metadata": "ErrCodePetNextConfNotExist",
+    "label": "PetNextConfNotExist",
+    "value": 10844
+  },
+  {
+    "metadata": "ErrCodePetLvNotEnough",
+    "label": "PetLvNotEnough",
+    "value": 10845
+  },
+  {
+    "metadata": "ErrCodeDelPetNotSend",
+    "label": "DelPetNotSend",
+    "value": 10846
+  },
+  {
+    "metadata": "ErrCodeDelPetEggNotSend",
+    "label": "DelPetEggNotSend",
+    "value": 10847
+  },
+  {
+    "metadata": "ErrCodeItemNotPetEggHatch",
+    "label": "ItemNotPetEggHatch",
+    "value": 10848
+  },
+  {
+    "metadata": "ErrCodePetNotBattle",
+    "label": "PetNotBattle",
+    "value": 10849
+  },
+  {
+    "metadata": "ErrCodePetNotMount",
+    "label": "PetNotMount",
+    "value": 10850
+  },
+  {
+    "metadata": "ErrCodeTargetIsMe",
+    "label": "TargetIsMe",
+    "value": 10851
+  },
+  {
+    "metadata": "ErrCodeFriendNumMax",
+    "label": "FriendNumMax",
+    "value": 10852
+  },
+  {
+    "metadata": "ErrCodeTargetFriendApplyNumMax",
+    "label": "TargetFriendApplyNumMax",
+    "value": 10853
+  },
+  {
+    "metadata": "ErrCodeHadFriend",
+    "label": "HadFriend",
+    "value": 10854
+  },
+  {
+    "metadata": "ErrCodeTargetFriendNumMax",
+    "label": "TargetFriendNumMax",
+    "value": 10855
+  },
+  {
+    "metadata": "ErrCodeFriendOpIsFail",
+    "label": "FriendOpIsFail",
+    "value": 10856
+  },
+  {
+    "metadata": "ErrCodeBanNumMax",
+    "label": "BanNumMax",
+    "value": 10857
+  },
+  {
+    "metadata": "ErrCodeTargetBanYou",
+    "label": "TargetBanYou",
+    "value": 10858
+  },
+  {
+    "metadata": "ErrCodeYouBanTarget",
+    "label": "YouBanTarget",
+    "value": 10859
+  },
+  {
+    "metadata": "ErrCodeTargetGetYourApply",
+    "label": "TargetGetYourApply",
+    "value": 10860
+  },
+  {
+    "metadata": "ErrCodeLengthMoreThanMax",
+    "label": "LengthMoreThanMax",
+    "value": 10861
+  },
+  {
+    "metadata": "ErrCodeChatInfoIsMax",
+    "label": "ChatInfoIsMax",
+    "value": 10862
+  },
+  {
+    "metadata": "ErrCodeChatNumIsMax",
+    "label": "ChatNumIsMax",
+    "value": 10863
+  },
+  {
+    "metadata": "ErrCodeTargetIsNotYourFriend",
+    "label": "TargetIsNotYourFriend",
+    "value": 10864
+  },
+  {
+    "metadata": "ErrCodeChatIsIllegal",
+    "label": "ChatIsIllegal",
+    "value": 10865
+  },
+  {
+    "metadata": "ErrCodeChatHadReq",
+    "label": "ChatHadReq",
+    "value": 10866
+  },
+  {
+    "metadata": "ErrCodeChatIsNull",
+    "label": "ChatIsNull",
+    "value": 10867
+  },
+  {
+    "metadata": "ErrCodeChatHadShield",
+    "label": "ChatHadShield",
+    "value": 10868
+  },
+  {
+    "metadata": "ErrCodeChatCD",
+    "label": "ChatCD",
+    "value": 10869
+  },
+  {
+    "metadata": "ErrCodeChatInvalidMsg",
+    "label": "ChatInvalidMsg",
+    "value": 10870
+  },
+  {
+    "metadata": "ErrCodePetBoxLimit",
+    "label": "PetBoxLimit",
+    "value": 10871
+  },
+  {
+    "metadata": "ErrCodePetSatietyConfNotExists",
+    "label": "PetSatietyConfNotExists",
+    "value": 10872
+  },
+  {
+    "metadata": "ErrCodeFoodValueNotEnough",
+    "label": "FoodValueNotEnough",
+    "value": 10873
+  },
+  {
+    "metadata": "ErrCodeItemIsNotFood",
+    "label": "ItemIsNotFood",
+    "value": 10874
+  },
+  {
+    "metadata": "ErrCodeHomeFoodOver",
+    "label": "HomeFoodOver",
+    "value": 10875
+  },
+  {
+    "metadata": "ErrCodePetNotInPetCanteen",
+    "label": "PetNotInPetCanteen",
+    "value": 10876
+  },
+  {
+    "metadata": "ErrCodePetCanteenIsFull",
+    "label": "PetCanteenIsFull",
+    "value": 10877
+  },
+  {
+    "metadata": "ErrCodePetHomeConfNotExist",
+    "label": "PetHomeConfNotExist",
+    "value": 10878
+  },
+  {
+    "metadata": "ErrCodePetInWork",
+    "label": "PetInWork",
+    "value": 10879
+  },
+  {
+    "metadata": "ErrCodePetBoxNumLimimt",
+    "label": "PetBoxNumLimimt",
+    "value": 10880
+  },
+  {
+    "metadata": "ErrCodePetBoxIdIsExist",
+    "label": "PetBoxIdIsExist",
+    "value": 10881
+  },
+  {
+    "metadata": "ErrCodePetSatietyInvalid",
+    "label": "PetSatietyInvalid",
+    "value": 10882
+  },
+  {
+    "metadata": "ErrCodePetSatietyIsFull",
+    "label": "PetSatietyIsFull",
+    "value": 10883
+  },
+  {
+    "metadata": "ErrCodeFoodIsNotPetUse",
+    "label": "FoodIsNotPetUse",
+    "value": 10884
+  },
+  {
+    "metadata": "ErrCodePetBagFull",
+    "label": "PetBagFull",
+    "value": 10885
+  },
+  {
+    "metadata": "ErrCodePetEggConfNotFind",
+    "label": "PetEggConfNotFind",
+    "value": 10886
+  },
+  {
+    "metadata": "ErrCodePetFoodSubFail",
+    "label": "PetFoodSubFail",
+    "value": 10887
+  },
+  {
+    "metadata": "ErrCodeChangeNameTimeLimit",
+    "label": "ChangeNameTimeLimit",
+    "value": 10888
+  },
+  {
+    "metadata": "ErrCodeBirthdayNotChange",
+    "label": "BirthdayNotChange",
+    "value": 10889
+  },
+  {
+    "metadata": "ErrCodeBirthdayDateInvald",
+    "label": "BirthdayDateInvald",
+    "value": 10890
+  },
+  {
+    "metadata": "ErrCodeChoseHeroDataInvaild",
+    "label": "ChoseHeroDataInvaild",
+    "value": 10891
+  },
+  {
+    "metadata": "ErrCodePetIdSame",
+    "label": "PetIdSame",
+    "value": 10892
+  },
+  {
+    "metadata": "ErrCodePetLaborNotMatch",
+    "label": "PetLaborNotMatch",
+    "value": 10893
+  },
+  {
+    "metadata": "ErrCodeFoodConfNotExist",
+    "label": "FoodConfNotExist",
+    "value": 10894
+  },
+  {
+    "metadata": "ErrCodePetLvItemSizeInvilid",
+    "label": "PetLvItemSizeInvilid",
+    "value": 10895
+  },
+  {
+    "metadata": "ErrCodePetLvItemInvilid",
+    "label": "PetLvItemInvilid",
+    "value": 10896
+  },
+  {
+    "metadata": "ErrCodePetComprehensionItemSizeInvilid",
+    "label": "PetComprehensionItemSizeInvilid",
+    "value": 10897
+  },
+  {
+    "metadata": "ErrCodePetComprehensionItemInvilid",
+    "label": "PetComprehensionItemInvilid",
+    "value": 10898
+  },
+  {
+    "metadata": "ErrCodePetComprehensionNotExist",
+    "label": "PetComprehensionNotExist",
+    "value": 10899
+  },
+  {
+    "metadata": "ErrCodePetCanNotRelease",
+    "label": "PetCanNotRelease",
+    "value": 10979
+  },
+  {
+    "metadata": "ErrCodeRogueRoomNotExist",
+    "label": "RogueRoomNotExist",
+    "value": 10900
+  },
+  {
+    "metadata": "ErrCodeRogueVersionNotExist",
+    "label": "RogueVersionNotExist",
+    "value": 10901
+  },
+  {
+    "metadata": "ErrCodeRogueRewardNotExist",
+    "label": "RogueRewardNotExist",
+    "value": 10902
+  },
+  {
+    "metadata": "ErrCodeRogueRewardArgsFail",
+    "label": "RogueRewardArgsFail",
+    "value": 10903
+  },
+  {
+    "metadata": "ErrCodeRogueCurrencyNotEnough",
+    "label": "RogueCurrencyNotEnough",
+    "value": 10904
+  },
+  {
+    "metadata": "ErrCodeRogueEchoHadExist",
+    "label": "RogueEchoHadExist",
+    "value": 10905
+  },
+  {
+    "metadata": "ErrCodeRogueEchoNotExist",
+    "label": "RogueEchoNotExist",
+    "value": 10906
+  },
+  {
+    "metadata": "ErrCodeRogueEchoHadDel",
+    "label": "RogueEchoHadDel",
+    "value": 10907
+  },
+  {
+    "metadata": "ErrCodeRogueEchoArgsFail",
+    "label": "RogueEchoArgsFail",
+    "value": 10908
+  },
+  {
+    "metadata": "ErrCodeRoguePlanNotExist",
+    "label": "RoguePlanNotExist",
+    "value": 10909
+  },
+  {
+    "metadata": "ErrCodeRoguePlanFail",
+    "label": "RoguePlanFail",
+    "value": 10910
+  },
+  {
+    "metadata": "ErrCodeRogueNotExist",
+    "label": "RogueNotExist",
+    "value": 10911
+  },
+  {
+    "metadata": "ErrCodeRogueHadExist",
+    "label": "RogueHadExist",
+    "value": 10912
+  },
+  {
+    "metadata": "ErrCodeRogueExistFight",
+    "label": "RogueExistFight",
+    "value": 10913
+  },
+  {
+    "metadata": "ErrCodeRogueResearchNotExist",
+    "label": "RogueResearchNotExist",
+    "value": 10914
+  },
+  {
+    "metadata": "ErrCodeRogueLockPercentResearch",
+    "label": "RogueLockPercentResearch",
+    "value": 10915
+  },
+  {
+    "metadata": "ErrCodeRogueResearchNumNotEnough",
+    "label": "RogueResearchNumNotEnough",
+    "value": 10916
+  },
+  {
+    "metadata": "ErrCodeRogueResearchHadUnlock",
+    "label": "RogueResearchHadUnlock",
+    "value": 10917
+  },
+  {
+    "metadata": "ErrCodeRogueSurveyRewardNotExit",
+    "label": "RogueSurveyRewardNotExit",
+    "value": 10918
+  },
+  {
+    "metadata": "ErrCodeRogueSurveyNumNotEnough",
+    "label": "RogueSurveyNumNotEnough",
+    "value": 10919
+  },
+  {
+    "metadata": "ErrCodeRogueNotInScene",
+    "label": "RogueNotInScene",
+    "value": 10920
+  },
+  {
+    "metadata": "ErrCodeRogueHadRewardNotGet",
+    "label": "RogueHadRewardNotGet",
+    "value": 10921
+  },
+  {
+    "metadata": "ErrCodeRogueBattleNotExist",
+    "label": "RogueBattleNotExist",
+    "value": 10922
+  },
+  {
+    "metadata": "ErrCodeRogueNotBattleEvent",
+    "label": "RogueNotBattleEvent",
+    "value": 10923
+  },
+  {
+    "metadata": "ErrCodeRogueBossNotExist",
+    "label": "RogueBossNotExist",
+    "value": 10924
+  },
+  {
+    "metadata": "ErrCodeRogueEventHadFinish",
+    "label": "RogueEventHadFinish",
+    "value": 10925
+  },
+  {
+    "metadata": "ErrCodeRogueEventNotExist",
+    "label": "RogueEventNotExist",
+    "value": 10926
+  },
+  {
+    "metadata": "ErrCodeRogueBossNotWin",
+    "label": "RogueBossNotWin",
+    "value": 10927
+  },
+  {
+    "metadata": "ErrCodeRogueHadGetSurveyReward",
+    "label": "RogueHadGetSurveyReward",
+    "value": 10928
+  },
+  {
+    "metadata": "ErrCodeRogueEventArgFail",
+    "label": "RogueEventArgFail",
+    "value": 10929
+  },
+  {
+    "metadata": "ErrCodeRogueHadGetMonthReward",
+    "label": "RogueHadGetMonthReward",
+    "value": 10930
+  },
+  {
+    "metadata": "ErrCodeRogueHadMonthNumNotEnough",
+    "label": "RogueHadMonthNumNotEnough",
+    "value": 10931
+  },
+  {
+    "metadata": "ErrCodeRogueMonthRewardNotExist",
+    "label": "RogueMonthRewardNotExist",
+    "value": 10932
+  },
+  {
+    "metadata": "ErrCodeRogueDialogSelectNotExist",
+    "label": "RogueDialogSelectNotExist",
+    "value": 10933
+  },
+  {
+    "metadata": "ErrCodeRogueLocatedMapLimit",
+    "label": "RogueLocatedMapLimit",
+    "value": 10934
+  },
+  {
+    "metadata": "ErrCodeRogueSkillActivited",
+    "label": "RogueSkillActivited",
+    "value": 10935
+  },
+  {
+    "metadata": "ErrCodeRogueSkillLinkUnlock",
+    "label": "RogueSkillLinkUnlock",
+    "value": 10936
+  },
+  {
+    "metadata": "ErrCodeRogueSkillEmpty",
+    "label": "RogueSkillEmpty",
+    "value": 10937
+  },
+  {
+    "metadata": "ErrCodeRogueSkillConfNotFond",
+    "label": "RogueSkillConfNotFond",
+    "value": 10938
+  },
+  {
+    "metadata": "ErrCodeHeroGiftArgs",
+    "label": "HeroGiftArgs",
+    "value": 10940
+  },
+  {
+    "metadata": "ErrCodeHeroGifNumFull",
+    "label": "HeroGifNumFull",
+    "value": 10941
+  },
+  {
+    "metadata": "ErrCodeHeroGiftUnlock",
+    "label": "HeroGiftUnlock",
+    "value": 10942
+  },
+  {
+    "metadata": "ErrCodeGradeUnlock",
+    "label": "GradeUnlock",
+    "value": 10943
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelLocked",
+    "label": "RepeatEventLevelLocked",
+    "value": 10970
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelTimeLimited",
+    "label": "RepeatEventLevelTimeLimited",
+    "value": 10971
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelInvalidMode",
+    "label": "RepeatEventLevelInvalidMode",
+    "value": 10972
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelInvalidActivityConf",
+    "label": "RepeatEventLevelInvalidActivityConf",
+    "value": 10973
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelInvalidEventConf",
+    "label": "RepeatEventLevelInvalidEventConf",
+    "value": 10974
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelInvalidEventTimeLimit",
+    "label": "RepeatEventLevelInvalidEventTimeLimit",
+    "value": 10975
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelInvalidChapterConf",
+    "label": "RepeatEventLevelInvalidChapterConf",
+    "value": 10976
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelInvalidLevelGroupConf",
+    "label": "RepeatEventLevelInvalidLevelGroupConf",
+    "value": 10977
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelInvalidLevelConf",
+    "label": "RepeatEventLevelInvalidLevelConf",
+    "value": 10978
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelRewardNoUsabled",
+    "label": "RepeatEventLevelRewardNoUsabled",
+    "value": 10980
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelRewardFetched",
+    "label": "RepeatEventLevelRewardFetched",
+    "value": 10981
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelFirstPassRewardFetched",
+    "label": "RepeatEventLevelFirstPassRewardFetched",
+    "value": 10982
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelTaskNotDone",
+    "label": "RepeatEventLevelTaskNotDone",
+    "value": 10983
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelTaskConfigError",
+    "label": "RepeatEventLevelTaskConfigError",
+    "value": 10984
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelDisabled",
+    "label": "RepeatEventLevelDisabled",
+    "value": 10985
+  },
+  {
+    "metadata": "ErrCodeRepeatEventLevelMapInvalid",
+    "label": "RepeatEventLevelMapInvalid",
+    "value": 10986
+  },
+  {
+    "metadata": "ErrCodeCultTrailGroupAlreadyRefresh",
+    "label": "CultTrailGroupAlreadyRefresh",
+    "value": 10987
+  },
+  {
+    "metadata": "ErrCodePointInvalid",
+    "label": "PointInvalid",
+    "value": 12001
+  },
+  {
+    "metadata": "ErrCodeKeyPointConfIsNull",
+    "label": "KeyPointConfIsNull",
+    "value": 12002
+  },
+  {
+    "metadata": "ErrCodeKeyPointChoseIsNull",
+    "label": "KeyPointChoseIsNull",
+    "value": 12003
+  },
+  {
+    "metadata": "ErrCodePetItemStateInvalid",
+    "label": "PetItemStateInvalid",
+    "value": 12004
+  },
+  {
+    "metadata": "ErrCodePetItemNotFind",
+    "label": "PetItemNotFind",
+    "value": 12005
+  },
+  {
+    "metadata": "ErrCodePetItemIsFinish",
+    "label": "PetItemIsFinish",
+    "value": 12006
+  },
+  {
+    "metadata": "ErrCodePetItemIsNoInit",
+    "label": "PetItemIsNoInit",
+    "value": 12007
+  },
+  {
+    "metadata": "ErrCodePetItemFoodIsZero",
+    "label": "PetItemFoodIsZero",
+    "value": 12008
+  },
+  {
+    "metadata": "ErrCodePetItemFoodIsOver",
+    "label": "PetItemFoodIsOver",
+    "value": 12009
+  },
+  {
+    "metadata": "ErrCodeEnterFail",
+    "label": "EnterFail",
+    "value": 12010
+  },
+  {
+    "metadata": "ErrCodePlaceInvalid",
+    "label": "PlaceInvalid",
+    "value": 12011
+  },
+  {
+    "metadata": "ErrCodePlaceHeroUsed",
+    "label": "PlaceHeroUsed",
+    "value": 12012
+  },
+  {
+    "metadata": "ErrCodePoseRefuse",
+    "label": "PoseRefuse",
+    "value": 12013
+  },
+  {
+    "metadata": "ErrCodePoseLeaveMap",
+    "label": "PoseLeaveMap",
+    "value": 12014
+  },
+  {
+    "metadata": "ErrCodePosePosing",
+    "label": "PosePosing",
+    "value": 12015
+  },
+  {
+    "metadata": "ErrCodeEnteringWrold",
+    "label": "EnteringWrold",
+    "value": 12016
+  },
+  {
+    "metadata": "ErrCodeExplorationLvInitLimit",
+    "label": "ExplorationLvInitLimit",
+    "value": 12017
+  },
+  {
+    "metadata": "ErrCodeMapMarkCountLimit",
+    "label": "MapMarkCountLimit",
+    "value": 12018
+  },
+  {
+    "metadata": "ErrCodeMapMarkDecDirty",
+    "label": "MapMarkDecDirty",
+    "value": 12019
+  },
+  {
+    "metadata": "ErrCodeMapMarkDecLenLimit",
+    "label": "MapMarkDecLenLimit",
+    "value": 12020
+  },
+  {
+    "metadata": "ErrCodeWorldNoConf",
+    "label": "WorldNoConf",
+    "value": 12021
+  },
+  {
+    "metadata": "ErrCodeWorldNoPoint",
+    "label": "WorldNoPoint",
+    "value": 12022
+  },
+  {
+    "metadata": "ErrCodeWorldNoTriggerConf",
+    "label": "WorldNoTriggerConf",
+    "value": 12023
+  },
+  {
+    "metadata": "ErrCodeWorldTriggerType",
+    "label": "WorldTriggerType",
+    "value": 12024
+  },
+  {
+    "metadata": "ErrCodeWorldBattleItemEmpty",
+    "label": "WorldBattleItemEmpty",
+    "value": 12025
+  },
+  {
+    "metadata": "ErrCodeWorldBattleItemLevel",
+    "label": "WorldBattleItemLevel",
+    "value": 12026
+  },
+  {
+    "metadata": "ErrCodeWorldLineFull",
+    "label": "WorldLineFull",
+    "value": 12027
+  },
+  {
+    "metadata": "ErrCodeNoStaminaBoxTimeLimit",
+    "label": "NoStaminaBoxTimeLimit",
+    "value": 12028
+  },
+  {
+    "metadata": "ErrCodeStaminaBoxNumLimit",
+    "label": "StaminaBoxNumLimit",
+    "value": 12029
+  },
+  {
+    "metadata": "ErrCodeNotFoundPlayerMap",
+    "label": "NotFoundPlayerMap",
+    "value": 12030
+  },
+  {
+    "metadata": "ErrCodeNotFoundBirthPoint",
+    "label": "NotFoundBirthPoint",
+    "value": 12031
+  },
+  {
+    "metadata": "ErrCodeNotSameCity",
+    "label": "NotSameCity",
+    "value": 12032
+  },
+  {
+    "metadata": "ErrCodeNoObjConf",
+    "label": "NoObjConf",
+    "value": 12033
+  },
+  {
+    "metadata": "ErrCodeObjNotBattle",
+    "label": "ObjNotBattle",
+    "value": 12034
+  },
+  {
+    "metadata": "ErrCodeNoObj",
+    "label": "NoObj",
+    "value": 12035
+  },
+  {
+    "metadata": "ErrCodeObjComplete",
+    "label": "ObjComplete",
+    "value": 12036
+  },
+  {
+    "metadata": "ErrCodeRandomGroupInvalid",
+    "label": "RandomGroupInvalid",
+    "value": 12037
+  },
+  {
+    "metadata": "ErrCodeNoRandomGroupConf",
+    "label": "NoRandomGroupConf",
+    "value": 12038
+  },
+  {
+    "metadata": "ErrCodeNoEnemyConf",
+    "label": "NoEnemyConf",
+    "value": 12039
+  },
+  {
+    "metadata": "ErrCodeAced",
+    "label": "Aced",
+    "value": 12040
+  },
+  {
+    "metadata": "ErrCodeCannotInteract",
+    "label": "CannotInteract",
+    "value": 12041
+  },
+  {
+    "metadata": "ErrCodeGroupMisMatch",
+    "label": "GroupMisMatch",
+    "value": 12042
+  },
+  {
+    "metadata": "ErrCodeCannotDiscovery",
+    "label": "CannotDiscovery",
+    "value": 12043
+  },
+  {
+    "metadata": "ErrCodeElevatorNotChange",
+    "label": "ElevatorNotChange",
+    "value": 12044
+  },
+  {
+    "metadata": "ErrCodeCommonRepairConfNot",
+    "label": "CommonRepairConfNot",
+    "value": 12045
+  },
+  {
+    "metadata": "ErrCodeCommonRepairNotEqual",
+    "label": "CommonRepairNotEqual",
+    "value": 12046
+  },
+  {
+    "metadata": "ErrCodeCommonRepairAlready",
+    "label": "CommonRepairAlready",
+    "value": 12047
+  },
+  {
+    "metadata": "ErrCodeStaminaBoxTimesInvalid",
+    "label": "StaminaBoxTimesInvalid",
+    "value": 12048
+  },
+  {
+    "metadata": "ErrCodeStaminaBoxNotExist",
+    "label": "StaminaBoxNotExist",
+    "value": 12049
+  },
+  {
+    "metadata": "ErrCodeStaminaBoxExpired",
+    "label": "StaminaBoxExpired",
+    "value": 12050
+  },
+  {
+    "metadata": "ErrCodeStaminaBoxRewardChanceError",
+    "label": "StaminaBoxRewardChanceError",
+    "value": 12051
+  },
+  {
+    "metadata": "ErrCodeStaminaBoxDailyLimit",
+    "label": "StaminaBoxDailyLimit",
+    "value": 12052
+  },
+  {
+    "metadata": "ErrCodeStaminaBoxWeeklyLimit",
+    "label": "StaminaBoxWeeklyLimit",
+    "value": 12053
+  },
+  {
+    "metadata": "ErrCodeStaminaNotEnough",
+    "label": "StaminaNotEnough",
+    "value": 12054
+  },
+  {
+    "metadata": "ErrCodeExplorationMapIdInvilid",
+    "label": "ExplorationMapIdInvilid",
+    "value": 12055
+  },
+  {
+    "metadata": "ErrCodeNoStaminaBoxDropConf",
+    "label": "NoStaminaBoxDropConf",
+    "value": 12056
+  },
+  {
+    "metadata": "ErrCodeStaminaBoxRewardChanceLimit",
+    "label": "StaminaBoxRewardChanceLimit",
+    "value": 12057
+  },
+  {
+    "metadata": "ErrCodeStaminaBoxRewardChanceZero",
+    "label": "StaminaBoxRewardChanceZero",
+    "value": 12058
+  },
+  {
+    "metadata": "ErrCodeNotInMap",
+    "label": "NotInMap",
+    "value": 12059
+  },
+  {
+    "metadata": "ErrCodeInvalidObj",
+    "label": "InvalidObj",
+    "value": 12060
+  },
+  {
+    "metadata": "ErrCodeInvalidSpawner",
+    "label": "InvalidSpawner",
+    "value": 12061
+  },
+  {
+    "metadata": "ErrCodeSpawnerTypeError",
+    "label": "SpawnerTypeError",
+    "value": 12062
+  },
+  {
+    "metadata": "ErrCodeAreaBuffAlreadyIn",
+    "label": "AreaBuffAlreadyIn",
+    "value": 12063
+  },
+  {
+    "metadata": "ErrCodeAreaBuffAlreadyOut",
+    "label": "AreaBuffAlreadyOut",
+    "value": 12064
+  },
+  {
+    "metadata": "ErrCodeParamError",
+    "label": "ParamError",
+    "value": 12065
+  },
+  {
+    "metadata": "ErrCodeInvalidItem",
+    "label": "InvalidItem",
+    "value": 12066
+  },
+  {
+    "metadata": "ErrCodeItemTypeCannotUse",
+    "label": "ItemTypeCannotUse",
+    "value": 12067
+  },
+  {
+    "metadata": "ErrCodeUseItemLimitInMap",
+    "label": "UseItemLimitInMap",
+    "value": 12068
+  },
+  {
+    "metadata": "ErrCodeWorldMapMarkUpdateParamError",
+    "label": "WorldMapMarkUpdateParamError",
+    "value": 12069
+  },
+  {
+    "metadata": "ErrCodeHomeNameTooManyDigits",
+    "label": "HomeNameTooManyDigits",
+    "value": 12070
+  },
+  {
+    "metadata": "ErrCodeWorldBossChestConfInvalid",
+    "label": "WorldBossChestConfInvalid",
+    "value": 12200
+  },
+  {
+    "metadata": "ErrCodeWorldBossChestInvalid",
+    "label": "WorldBossChestInvalid",
+    "value": 12201
+  },
+  {
+    "metadata": "ErrCodeTaskFinished",
+    "label": "TaskFinished",
+    "value": 13000
+  },
+  {
+    "metadata": "ErrCodeTaskStarted",
+    "label": "TaskStarted",
+    "value": 13001
+  },
+  {
+    "metadata": "ErrCodeTaskNotFinish",
+    "label": "TaskNotFinish",
+    "value": 13002
+  },
+  {
+    "metadata": "ErrCodeTaskPreCondition",
+    "label": "TaskPreCondition",
+    "value": 13003
+  },
+  {
+    "metadata": "ErrCodeTaskConfFail",
+    "label": "TaskConfFail",
+    "value": 13004
+  },
+  {
+    "metadata": "ErrCodePlayerTaskNotFound",
+    "label": "PlayerTaskNotFound",
+    "value": 13005
+  },
+  {
+    "metadata": "ErrCodeTaskItemConf",
+    "label": "TaskItemConf",
+    "value": 13006
+  },
+  {
+    "metadata": "ErrCodeTaskItemTypeError",
+    "label": "TaskItemTypeError",
+    "value": 13007
+  },
+  {
+    "metadata": "ErrCodeTaskNoNodeId",
+    "label": "TaskNoNodeId",
+    "value": 13008
+  },
+  {
+    "metadata": "ErrCodeTaskNodeIndexLimit",
+    "label": "TaskNodeIndexLimit",
+    "value": 13009
+  },
+  {
+    "metadata": "ErrCodeTaskSubmitItemChoseError",
+    "label": "TaskSubmitItemChoseError",
+    "value": 13010
+  },
+  {
+    "metadata": "ErrCodeTaskTypeGuide",
+    "label": "TaskTypeGuide",
+    "value": 13011
+  },
+  {
+    "metadata": "ErrCodeaskRandomAreaIdNotExist",
+    "label": "askRandomAreaIdNotExist",
+    "value": 13012
+  },
+  {
+    "metadata": "ErrCodeaskRandomAreaNotExplore",
+    "label": "askRandomAreaNotExplore",
+    "value": 13013
+  },
+  {
+    "metadata": "ErrCodeSubItemParamError",
+    "label": "SubItemParamError",
+    "value": 13014
+  },
+  {
+    "metadata": "ErrCodeSubItemParamNotEnough",
+    "label": "SubItemParamNotEnough",
+    "value": 13015
+  },
+  {
+    "metadata": "ErrCodeSubmitItemTypeParamError",
+    "label": "SubmitItemTypeParamError",
+    "value": 13016
+  },
+  {
+    "metadata": "ErrCodeSubmitItemChooseParamError",
+    "label": "SubmitItemChooseParamError",
+    "value": 13017
+  },
+  {
+    "metadata": "ErrCodeTaskTraceFail",
+    "label": "TaskTraceFail",
+    "value": 13018
+  },
+  {
+    "metadata": "ErrCodeTaskTypeError",
+    "label": "TaskTypeError",
+    "value": 13019
+  },
+  {
+    "metadata": "ErrCodeTaskWayPointNotChange",
+    "label": "TaskWayPointNotChange",
+    "value": 13021
+  },
+  {
+    "metadata": "ErrCodeTaskWayPointInvalid",
+    "label": "TaskWayPointInvalid",
+    "value": 13022
+  },
+  {
+    "metadata": "ErrCodeSimpleBagNotExist",
+    "label": "SimpleBagNotExist",
+    "value": 13020
+  },
+  {
+    "metadata": "ErrCodeCantAddFriend",
+    "label": "CantAddFriend",
+    "value": 13030
+  },
+  {
+    "metadata": "ErrCodeChatNotFound",
+    "label": "ChatNotFound",
+    "value": 13031
+  },
+  {
+    "metadata": "ErrCodeBookNoFish",
+    "label": "BookNoFish",
+    "value": 14000
+  },
+  {
+    "metadata": "ErrCodeNoRodAndBait",
+    "label": "NoRodAndBait",
+    "value": 14001
+  },
+  {
+    "metadata": "ErrCodeInvalidRod",
+    "label": "InvalidRod",
+    "value": 14002
+  },
+  {
+    "metadata": "ErrCodeInvalidRodConf",
+    "label": "InvalidRodConf",
+    "value": 14003
+  },
+  {
+    "metadata": "ErrCodeNoEnoughRod",
+    "label": "NoEnoughRod",
+    "value": 14004
+  },
+  {
+    "metadata": "ErrCodeNoEnoughBait",
+    "label": "NoEnoughBait",
+    "value": 14005
+  },
+  {
+    "metadata": "ErrCodeInvalidPondId",
+    "label": "InvalidPondId",
+    "value": 14006
+  },
+  {
+    "metadata": "ErrCodeNoCurBait",
+    "label": "NoCurBait",
+    "value": 14007
+  },
+  {
+    "metadata": "ErrCodePondNoFish",
+    "label": "PondNoFish",
+    "value": 14008
+  },
+  {
+    "metadata": "ErrCodeFishTime",
+    "label": "FishTime",
+    "value": 14009
+  },
+  {
+    "metadata": "ErrCodeEventBookNoFish",
+    "label": "EventBookNoFish",
+    "value": 14010
+  },
+  {
+    "metadata": "ErrCodeCookMaterialNumNotMatch",
+    "label": "CookMaterialNumNotMatch",
+    "value": 14011
+  },
+  {
+    "metadata": "ErrCodeCookMaterialsNone",
+    "label": "CookMaterialsNone",
+    "value": 14012
+  },
+  {
+    "metadata": "ErrCodeCookItemCollectConfFail",
+    "label": "CookItemCollectConfFail",
+    "value": 14013
+  },
+  {
+    "metadata": "ErrCodeCookItemCollectTypeFail",
+    "label": "CookItemCollectTypeFail",
+    "value": 14014
+  },
+  {
+    "metadata": "ErrCodeCookItemCollectItemNotInBag",
+    "label": "CookItemCollectItemNotInBag",
+    "value": 14015
+  },
+  {
+    "metadata": "ErrCodeCookMaterialQualityFail",
+    "label": "CookMaterialQualityFail",
+    "value": 14016
+  },
+  {
+    "metadata": "ErrCodeCookMaterialGroupFail",
+    "label": "CookMaterialGroupFail",
+    "value": 14017
+  },
+  {
+    "metadata": "ErrCodeCookNumMoreThanMax",
+    "label": "CookNumMoreThanMax",
+    "value": 14018
+  },
+  {
+    "metadata": "ErrCodeCookGroupConfFail",
+    "label": "CookGroupConfFail",
+    "value": 14019
+  },
+  {
+    "metadata": "ErrCodeCookUnlock",
+    "label": "CookUnlock",
+    "value": 14020
+  },
+  {
+    "metadata": "ErrCodeCookProficiency",
+    "label": "CookProficiency",
+    "value": 14021
+  },
+  {
+    "metadata": "ErrCodeCookNumZero",
+    "label": "CookNumZero",
+    "value": 14022
+  },
+  {
+    "metadata": "ErrCodeCookConfFail",
+    "label": "CookConfFail",
+    "value": 14023
+  },
+  {
+    "metadata": "ErrCodeCookProficiencyNotEnough",
+    "label": "CookProficiencyNotEnough",
+    "value": 14024
+  },
+  {
+    "metadata": "ErrCodeCookAlreadyUnlock",
+    "label": "CookAlreadyUnlock",
+    "value": 14025
+  },
+  {
+    "metadata": "ErrCodeCookMaterialNumFail",
+    "label": "CookMaterialNumFail",
+    "value": 14026
+  },
+  {
+    "metadata": "ErrCodeCookMaterialFail",
+    "label": "CookMaterialFail",
+    "value": 14027
+  },
+  {
+    "metadata": "ErrCodeCookMaterialQualityNotEnough",
+    "label": "CookMaterialQualityNotEnough",
+    "value": 14028
+  },
+  {
+    "metadata": "ErrCodeCookMaterialConfFail",
+    "label": "CookMaterialConfFail",
+    "value": 14029
+  },
+  {
+    "metadata": "ErrCodeCrossTower",
+    "label": "CrossTower",
+    "value": 14030
+  },
+  {
+    "metadata": "ErrCodeTowerUnlock",
+    "label": "TowerUnlock",
+    "value": 14031
+  },
+  {
+    "metadata": "ErrCodeTowerNoGroup",
+    "label": "TowerNoGroup",
+    "value": 14032
+  },
+  {
+    "metadata": "ErrCodeTowerScoreTaken",
+    "label": "TowerScoreTaken",
+    "value": 14033
+  },
+  {
+    "metadata": "ErrCodeTowerScoreNotEnough",
+    "label": "TowerScoreNotEnough",
+    "value": 14034
+  },
+  {
+    "metadata": "ErrCodeTowerScoreRewardNotExist",
+    "label": "TowerScoreRewardNotExist",
+    "value": 14035
+  },
+  {
+    "metadata": "ErrCodeTowerBattleConfNotExist",
+    "label": "TowerBattleConfNotExist",
+    "value": 14036
+  },
+  {
+    "metadata": "ErrCodeTowerBattleNotSameWeek",
+    "label": "TowerBattleNotSameWeek",
+    "value": 14037
+  },
+  {
+    "metadata": "ErrCodeInvalidBait",
+    "label": "InvalidBait",
+    "value": 14038
+  },
+  {
+    "metadata": "ErrCodeInvalidBaitConf",
+    "label": "InvalidBaitConf",
+    "value": 14039
+  },
+  {
+    "metadata": "ErrCodeNoWorldCityConf",
+    "label": "NoWorldCityConf",
+    "value": 14040
+  },
+  {
+    "metadata": "ErrCodeWorldCityCantCharge",
+    "label": "WorldCityCantCharge",
+    "value": 14041
+  },
+  {
+    "metadata": "ErrCodeNoGroup",
+    "label": "NoGroup",
+    "value": 14042
+  },
+  {
+    "metadata": "ErrCodeChargeEmpty",
+    "label": "ChargeEmpty",
+    "value": 14043
+  },
+  {
+    "metadata": "ErrCodeWorldDifficultyLevelSame",
+    "label": "WorldDifficultyLevelSame",
+    "value": 14050
+  },
+  {
+    "metadata": "ErrCodeWorldDifficultyLevelNotExist",
+    "label": "WorldDifficultyLevelNotExist",
+    "value": 14051
+  },
+  {
+    "metadata": "ErrCodeWorldDifficultyChangeCD",
+    "label": "WorldDifficultyChangeCD",
+    "value": 14052
+  },
+  {
+    "metadata": "ErrCodeWorldDifficultyNotEnough",
+    "label": "WorldDifficultyNotEnough",
+    "value": 14053
+  },
+  {
+    "metadata": "ErrCodePetLvNotRxist",
+    "label": "PetLvNotRxist",
+    "value": 14054
+  },
+  {
+    "metadata": "ErrCodeSceneCantMount",
+    "label": "SceneCantMount",
+    "value": 14060
+  },
+  {
+    "metadata": "ErrCodeMountCantFly",
+    "label": "MountCantFly",
+    "value": 14061
+  },
+  {
+    "metadata": "ErrCodeFailMountStatus",
+    "label": "FailMountStatus",
+    "value": 14062
+  },
+  {
+    "metadata": "ErrCodePlayerNotInMountType",
+    "label": "PlayerNotInMountType",
+    "value": 14063
+  },
+  {
+    "metadata": "ErrCodeFailPlayerStatus",
+    "label": "FailPlayerStatus",
+    "value": 14064
+  },
+  {
+    "metadata": "ErrCodeDontNeedChangePlayerStatus",
+    "label": "DontNeedChangePlayerStatus",
+    "value": 14065
+  },
+  {
+    "metadata": "ErrCodeMountConfNotExist",
+    "label": "MountConfNotExist",
+    "value": 14066
+  },
+  {
+    "metadata": "ErrCodeMountCantChange",
+    "label": "MountCantChange",
+    "value": 14067
+  },
+  {
+    "metadata": "ErrCodeMountSnackBagIsLock",
+    "label": "MountSnackBagIsLock",
+    "value": 14068
+  },
+  {
+    "metadata": "ErrCodeSnackBagOperateitemnumOver",
+    "label": "SnackBagOperateitemnumOver",
+    "value": 14069
+  },
+  {
+    "metadata": "ErrCodePetTalentConfIsNull",
+    "label": "PetTalentConfIsNull",
+    "value": 14070
+  },
+  {
+    "metadata": "ErrCodeSnackBagInvalidArg",
+    "label": "SnackBagInvalidArg",
+    "value": 14071
+  },
+  {
+    "metadata": "ErrCodeSnackBagNoItem",
+    "label": "SnackBagNoItem",
+    "value": 14072
+  },
+  {
+    "metadata": "ErrCodeMountSaddleOverMaxNum",
+    "label": "MountSaddleOverMaxNum",
+    "value": 14073
+  },
+  {
+    "metadata": "ErrCodeMountSnackTypeMaxLimit",
+    "label": "MountSnackTypeMaxLimit",
+    "value": 14074
+  },
+  {
+    "metadata": "ErrCodeMountSnackTypeError",
+    "label": "MountSnackTypeError",
+    "value": 14075
+  },
+  {
+    "metadata": "ErrCodeMountSnackSlotLimit",
+    "label": "MountSnackSlotLimit",
+    "value": 14076
+  },
+  {
+    "metadata": "ErrCodeMountSnackItemNotEnough",
+    "label": "MountSnackItemNotEnough",
+    "value": 14077
+  },
+  {
+    "metadata": "ErrCodeMountSnackItemAddZero",
+    "label": "MountSnackItemAddZero",
+    "value": 14078
+  },
+  {
+    "metadata": "ErrCodeMountSnackItemSubTypeError",
+    "label": "MountSnackItemSubTypeError",
+    "value": 14079
+  },
+  {
+    "metadata": "ErrCodeMountSnackItemUseypeError",
+    "label": "MountSnackItemUseypeError",
+    "value": 14080
+  },
+  {
+    "metadata": "ErrCodeMountSnackNumMaxLimit",
+    "label": "MountSnackNumMaxLimit",
+    "value": 14081
+  },
+  {
+    "metadata": "ErrCodeNotClientAchievement",
+    "label": "NotClientAchievement",
+    "value": 14090
+  },
+  {
+    "metadata": "ErrCodeAchievementConfFail",
+    "label": "AchievementConfFail",
+    "value": 14091
+  },
+  {
+    "metadata": "ErrCodeAchievementCantReward",
+    "label": "AchievementCantReward",
+    "value": 14092
+  },
+  {
+    "metadata": "ErrCodeAchievementGroupConfFail",
+    "label": "AchievementGroupConfFail",
+    "value": 14093
+  },
+  {
+    "metadata": "ErrCodeAchievementNotFond",
+    "label": "AchievementNotFond",
+    "value": 14094
+  },
+  {
+    "metadata": "ErrCodeAchievementGroupNotFond",
+    "label": "AchievementGroupNotFond",
+    "value": 14095
+  },
+  {
+    "metadata": "ErrCodeAchievementIsRewarded",
+    "label": "AchievementIsRewarded",
+    "value": 14096
+  },
+  {
+    "metadata": "ErrCodeAchievementIsRunning",
+    "label": "AchievementIsRunning",
+    "value": 14097
+  },
+  {
+    "metadata": "ErrCodeGachaPoolIsNotOpen",
+    "label": "GachaPoolIsNotOpen",
+    "value": 14100
+  },
+  {
+    "metadata": "ErrCodeGachaFirstDrawNotUsed",
+    "label": "GachaFirstDrawNotUsed",
+    "value": 14101
+  },
+  {
+    "metadata": "ErrCodeTitleConfNotExist",
+    "label": "TitleConfNotExist",
+    "value": 14120
+  },
+  {
+    "metadata": "ErrCodePlayerHadNotTheTitle",
+    "label": "PlayerHadNotTheTitle",
+    "value": 14121
+  },
+  {
+    "metadata": "ErrCodeTitleTypeFail",
+    "label": "TitleTypeFail",
+    "value": 14122
+  },
+  {
+    "metadata": "ErrCodeTitleHadOwn",
+    "label": "TitleHadOwn",
+    "value": 14123
+  },
+  {
+    "metadata": "ErrCodeDailyAttendanceRewardFail",
+    "label": "DailyAttendanceRewardFail",
+    "value": 14140
+  },
+  {
+    "metadata": "ErrCodeDailyAttendanceMonthFail",
+    "label": "DailyAttendanceMonthFail",
+    "value": 14141
+  },
+  {
+    "metadata": "ErrCodeDailyAttendanceDayFail",
+    "label": "DailyAttendanceDayFail",
+    "value": 14142
+  },
+  {
+    "metadata": "ErrCodePamiLetterReplyConfFail",
+    "label": "PamiLetterReplyConfFail",
+    "value": 14160
+  },
+  {
+    "metadata": "ErrCodePamiLetterTextConfFail",
+    "label": "PamiLetterTextConfFail",
+    "value": 14161
+  },
+  {
+    "metadata": "ErrCodePamiLetterNotFound",
+    "label": "PamiLetterNotFound",
+    "value": 14162
+  },
+  {
+    "metadata": "ErrCodeBasicHeroShowListFail",
+    "label": "BasicHeroShowListFail",
+    "value": 14180
+  },
+  {
+    "metadata": "ErrCodeBasicHeroPetListFail",
+    "label": "BasicHeroPetListFail",
+    "value": 14181
+  },
+  {
+    "metadata": "ErrCodeCardDressConfNone",
+    "label": "CardDressConfNone",
+    "value": 14182
+  },
+  {
+    "metadata": "ErrCodeCardDressConfNoStandPlates",
+    "label": "CardDressConfNoStandPlates",
+    "value": 14183
+  },
+  {
+    "metadata": "ErrCodeCardDressConfNoBackBoard",
+    "label": "CardDressConfNoBackBoard",
+    "value": 14184
+  },
+  {
+    "metadata": "ErrCodeCardDressConfNoBaseBoard",
+    "label": "CardDressConfNoBaseBoard",
+    "value": 14185
+  },
+  {
+    "metadata": "ErrCodeCardDressConfNoPetAccessory",
+    "label": "CardDressConfNoPetAccessory",
+    "value": 14186
+  },
+  {
+    "metadata": "ErrCodeNCardDressConfCustomZero",
+    "label": "NCardDressConfCustomZero",
+    "value": 14187
+  },
+  {
+    "metadata": "ErrCodeBasicHeroPetListExisted",
+    "label": "BasicHeroPetListExisted",
+    "value": 14188
+  },
+  {
+    "metadata": "ErrCodeCardDressConfNoProfile",
+    "label": "CardDressConfNoProfile",
+    "value": 14189
+  },
+  {
+    "metadata": "ErrCodeCardDressConfNoProFrame",
+    "label": "CardDressConfNoProFrame",
+    "value": 14190
+  },
+  {
+    "metadata": "ErrCodeCardDressProfileNone",
+    "label": "CardDressProfileNone",
+    "value": 14191
+  },
+  {
+    "metadata": "ErrCodeCardDressProFrameNone",
+    "label": "CardDressProFrameNone",
+    "value": 14192
+  },
+  {
+    "metadata": "ErrCodeCardDressStandPlatesNone",
+    "label": "CardDressStandPlatesNone",
+    "value": 14193
+  },
+  {
+    "metadata": "ErrCodeCardDressBackBoardNone",
+    "label": "CardDressBackBoardNone",
+    "value": 14194
+  },
+  {
+    "metadata": "ErrCodeCardDressBaseBoardNone",
+    "label": "CardDressBaseBoardNone",
+    "value": 14195
+  },
+  {
+    "metadata": "ErrCodeCardDressPetAccessoryNone",
+    "label": "CardDressPetAccessoryNone",
+    "value": 14196
+  },
+  {
+    "metadata": "ErrCodeGuideGroupConfFail",
+    "label": "GuideGroupConfFail",
+    "value": 14200
+  },
+  {
+    "metadata": "ErrCodeGuideConfFail",
+    "label": "GuideConfFail",
+    "value": 14201
+  },
+  {
+    "metadata": "ErrCodeGuideInvalid",
+    "label": "GuideInvalid",
+    "value": 14202
+  },
+  {
+    "metadata": "ErrCodeGuideGMNotOpen",
+    "label": "GuideGMNotOpen",
+    "value": 14203
+  },
+  {
+    "metadata": "ErrCodeGuideSkipParamError",
+    "label": "GuideSkipParamError",
+    "value": 14204
+  },
+  {
+    "metadata": "ErrCodeSetGroupNotSendHero",
+    "label": "SetGroupNotSendHero",
+    "value": 14220
+  },
+  {
+    "metadata": "ErrCodeSetGroupSendSameHero",
+    "label": "SetGroupSendSameHero",
+    "value": 14221
+  },
+  {
+    "metadata": "ErrCodeSetGroupSendHeroNumFail",
+    "label": "SetGroupSendHeroNumFail",
+    "value": 14222
+  },
+  {
+    "metadata": "ErrCodeGroupSysErr",
+    "label": "GroupSysErr",
+    "value": 14223
+  },
+  {
+    "metadata": "ErrCodeGroupTrailHeroNotFond",
+    "label": "GroupTrailHeroNotFond",
+    "value": 14224
+  },
+  {
+    "metadata": "ErrCodeGroupTrailPetNotFond",
+    "label": "GroupTrailPetNotFond",
+    "value": 14225
+  },
+  {
+    "metadata": "ErrCodeGroupTrailTypeError",
+    "label": "GroupTrailTypeError",
+    "value": 14226
+  },
+  {
+    "metadata": "ErrCodeGroupRemoveTrialReqEmpty",
+    "label": "GroupRemoveTrialReqEmpty",
+    "value": 14227
+  },
+  {
+    "metadata": "ErrCodeGrouprialEmpty",
+    "label": "GrouprialEmpty",
+    "value": 14228
+  },
+  {
+    "metadata": "ErrCodeGrouprialCannotEmpty",
+    "label": "GrouprialCannotEmpty",
+    "value": 14229
+  },
+  {
+    "metadata": "ErrCodeShopOldVersion",
+    "label": "ShopOldVersion",
+    "value": 14300
+  },
+  {
+    "metadata": "ErrCodeShopItemNotInTime",
+    "label": "ShopItemNotInTime",
+    "value": 14301
+  },
+  {
+    "metadata": "ErrCodeShopItemUnlock",
+    "label": "ShopItemUnlock",
+    "value": 14302
+  },
+  {
+    "metadata": "ErrCodeShopNotOpen",
+    "label": "ShopNotOpen",
+    "value": 14303
+  },
+  {
+    "metadata": "ErrCodeShopRemainLimited",
+    "label": "ShopRemainLimited",
+    "value": 14304
+  },
+  {
+    "metadata": "ErrCodeShopConfNotExist",
+    "label": "ShopConfNotExist",
+    "value": 14305
+  },
+  {
+    "metadata": "ErrCodeShopGoodsConfNotExist",
+    "label": "ShopGoodsConfNotExist",
+    "value": 14306
+  },
+  {
+    "metadata": "ErrCodeShopGoodsConfLimit",
+    "label": "ShopGoodsConfLimit",
+    "value": 14307
+  },
+  {
+    "metadata": "ErrCodeShopGoodsTimes",
+    "label": "ShopGoodsTimes",
+    "value": 14308
+  },
+  {
+    "metadata": "ErrCodeShopGoodsChannelInvilid",
+    "label": "ShopGoodsChannelInvilid",
+    "value": 14309
+  },
+  {
+    "metadata": "ErrCodeShopPurchaseConfNotExist",
+    "label": "ShopPurchaseConfNotExist",
+    "value": 14310
+  },
+  {
+    "metadata": "ErrCodeShopWorldConfNotExist",
+    "label": "ShopWorldConfNotExist",
+    "value": 14311
+  },
+  {
+    "metadata": "ErrCodeHomeFieldHasOpen",
+    "label": "HomeFieldHasOpen",
+    "value": 14350
+  },
+  {
+    "metadata": "ErrCodeHomeFieldNotOpen",
+    "label": "HomeFieldNotOpen",
+    "value": 14351
+  },
+  {
+    "metadata": "ErrCodeHomeInvalidSeedId",
+    "label": "HomeInvalidSeedId",
+    "value": 14352
+  },
+  {
+    "metadata": "ErrCodeHomeFieldHasCrop",
+    "label": "HomeFieldHasCrop",
+    "value": 14353
+  },
+  {
+    "metadata": "ErrCodeHomeFieldNoCrop",
+    "label": "HomeFieldNoCrop",
+    "value": 14354
+  },
+  {
+    "metadata": "ErrCodeHomeFieldSysLock",
+    "label": "HomeFieldSysLock",
+    "value": 14355
+  },
+  {
+    "metadata": "ErrCodeHomeSeedIdNotInItemConf",
+    "label": "HomeSeedIdNotInItemConf",
+    "value": 14356
+  },
+  {
+    "metadata": "ErrCodeHomeSeedIdNotInSeedConf",
+    "label": "HomeSeedIdNotInSeedConf",
+    "value": 14357
+  },
+  {
+    "metadata": "ErrCodeHomeSeedTypeError",
+    "label": "HomeSeedTypeError",
+    "value": 14358
+  },
+  {
+    "metadata": "ErrCodeHomeFieldHarvestTimeLimit",
+    "label": "HomeFieldHarvestTimeLimit",
+    "value": 14359
+  },
+  {
+    "metadata": "ErrCodeHomeFieldHarvestPetLimit",
+    "label": "HomeFieldHarvestPetLimit",
+    "value": 14360
+  },
+  {
+    "metadata": "ErrCodeHomeFieldWaterFull",
+    "label": "HomeFieldWaterFull",
+    "value": 14361
+  },
+  {
+    "metadata": "ErrCodeHomeFieldTypeDismatch",
+    "label": "HomeFieldTypeDismatch",
+    "value": 14362
+  },
+  {
+    "metadata": "ErrCodeHomeSeedCanNotPlantByKibo",
+    "label": "HomeSeedCanNotPlantByKibo",
+    "value": 14363
+  },
+  {
+    "metadata": "ErrCodeCollectBuildNextNone",
+    "label": "CollectBuildNextNone",
+    "value": 14400
+  },
+  {
+    "metadata": "ErrCodeCollectWorldConfNotFound",
+    "label": "CollectWorldConfNotFound",
+    "value": 14401
+  },
+  {
+    "metadata": "ErrCodeCollectDomainConfNotFound",
+    "label": "CollectDomainConfNotFound",
+    "value": 14402
+  },
+  {
+    "metadata": "ErrCodeCollectLimit",
+    "label": "CollectLimit",
+    "value": 14403
+  },
+  {
+    "metadata": "ErrCodeCollectBuildNotExist",
+    "label": "CollectBuildNotExist",
+    "value": 14404
+  },
+  {
+    "metadata": "ErrCodeCollectProductnotMatch",
+    "label": "CollectProductnotMatch",
+    "value": 14405
+  },
+  {
+    "metadata": "ErrCodeHomeCollectNotStart",
+    "label": "HomeCollectNotStart",
+    "value": 14406
+  },
+  {
+    "metadata": "ErrCodeCollectBuildConditionLimit",
+    "label": "CollectBuildConditionLimit",
+    "value": 14407
+  },
+  {
+    "metadata": "ErrCodeCollectRewardNull",
+    "label": "CollectRewardNull",
+    "value": 14408
+  },
+  {
+    "metadata": "ErrCodeCollectProductConfNotFound",
+    "label": "CollectProductConfNotFound",
+    "value": 14409
+  },
+  {
+    "metadata": "ErrCodeCollectDropConfNotFound",
+    "label": "CollectDropConfNotFound",
+    "value": 14410
+  },
+  {
+    "metadata": "ErrCodeGroupNumOver",
+    "label": "GroupNumOver",
+    "value": 14450
+  },
+  {
+    "metadata": "ErrCodeGroupTypeNotExist",
+    "label": "GroupTypeNotExist",
+    "value": 14451
+  },
+  {
+    "metadata": "ErrCodeHeroNotInGroup",
+    "label": "HeroNotInGroup",
+    "value": 14452
+  },
+  {
+    "metadata": "ErrCodeGroupAllDead",
+    "label": "GroupAllDead",
+    "value": 14453
+  },
+  {
+    "metadata": "ErrCodeGroupHeroDead",
+    "label": "GroupHeroDead",
+    "value": 14454
+  },
+  {
+    "metadata": "ErrCodeHeroPlayerNotFound",
+    "label": "HeroPlayerNotFound",
+    "value": 14455
+  },
+  {
+    "metadata": "ErrCodeGroupHeroNotFound",
+    "label": "GroupHeroNotFound",
+    "value": 14456
+  },
+  {
+    "metadata": "ErrCodeGroupHeroAlive",
+    "label": "GroupHeroAlive",
+    "value": 14457
+  },
+  {
+    "metadata": "ErrCodeCurGroupAllDead",
+    "label": "CurGroupAllDead",
+    "value": 14458
+  },
+  {
+    "metadata": "ErrCodeCurGroupMgrInvilid",
+    "label": "CurGroupMgrInvilid",
+    "value": 14459
+  },
+  {
+    "metadata": "ErrCodeCurGroupInvilid",
+    "label": "CurGroupInvilid",
+    "value": 14460
+  },
+  {
+    "metadata": "ErrCodeCurGroupIdInvilid",
+    "label": "CurGroupIdInvilid",
+    "value": 14461
+  },
+  {
+    "metadata": "ErrCodeHandbookExisted",
+    "label": "HandbookExisted",
+    "value": 14470
+  },
+  {
+    "metadata": "ErrCodeHandbookTypeLimit",
+    "label": "HandbookTypeLimit",
+    "value": 14471
+  },
+  {
+    "metadata": "ErrCodeHandbookPosLimit",
+    "label": "HandbookPosLimit",
+    "value": 14472
+  },
+  {
+    "metadata": "ErrCodeHandbookNpcLimit",
+    "label": "HandbookNpcLimit",
+    "value": 14473
+  },
+  {
+    "metadata": "ErrCodeHandbookConfNone",
+    "label": "HandbookConfNone",
+    "value": 14474
+  },
+  {
+    "metadata": "ErrCodePetHandbookNotFound",
+    "label": "PetHandbookNotFound",
+    "value": 14475
+  },
+  {
+    "metadata": "ErrCodePetHandbookLvNotReached",
+    "label": "PetHandbookLvNotReached",
+    "value": 14476
+  },
+  {
+    "metadata": "ErrCodePetHandbookRewardClaimed",
+    "label": "PetHandbookRewardClaimed",
+    "value": 14477
+  },
+  {
+    "metadata": "ErrCodePetHandbookHaveNone",
+    "label": "PetHandbookHaveNone",
+    "value": 14478
+  },
+  {
+    "metadata": "ErrCodePetHandbookReaded",
+    "label": "PetHandbookReaded",
+    "value": 14479
+  },
+  {
+    "metadata": "ErrCodeActNotOpen",
+    "label": "ActNotOpen",
+    "value": 15000
+  },
+  {
+    "metadata": "ErrCodeActNotExist",
+    "label": "ActNotExist",
+    "value": 15001
+  },
+  {
+    "metadata": "ErrCodeActParamErr",
+    "label": "ActParamErr",
+    "value": 15002
+  },
+  {
+    "metadata": "ErrCodeActSysErr",
+    "label": "ActSysErr",
+    "value": 15003
+  },
+  {
+    "metadata": "ErrCodePetRoulettePosFail",
+    "label": "PetRoulettePosFail",
+    "value": 15100
+  },
+  {
+    "metadata": "ErrCodeRoulettePosHadPet",
+    "label": "RoulettePosHadPet",
+    "value": 15101
+  },
+  {
+    "metadata": "ErrCodePetIsNotMount",
+    "label": "PetIsNotMount",
+    "value": 15102
+  },
+  {
+    "metadata": "ErrCodeIsInMountStatus",
+    "label": "IsInMountStatus",
+    "value": 15103
+  },
+  {
+    "metadata": "ErrCodeMountNotInRoulette",
+    "label": "MountNotInRoulette",
+    "value": 15104
+  },
+  {
+    "metadata": "ErrCodeReqHasSameId",
+    "label": "ReqHasSameId",
+    "value": 15105
+  },
+  {
+    "metadata": "ErrCodeRouletteTypeNotExist",
+    "label": "RouletteTypeNotExist",
+    "value": 15106
+  },
+  {
+    "metadata": "ErrCodeSelectRoulettePosFail",
+    "label": "SelectRoulettePosFail",
+    "value": 15107
+  },
+  {
+    "metadata": "ErrCodePetRoulettePosLimit",
+    "label": "PetRoulettePosLimit",
+    "value": 15108
+  },
+  {
+    "metadata": "ErrCodeHomeRanchNotExist",
+    "label": "HomeRanchNotExist",
+    "value": 15120
+  },
+  {
+    "metadata": "ErrCodeHomeRanchStoreIsNull",
+    "label": "HomeRanchStoreIsNull",
+    "value": 15121
+  },
+  {
+    "metadata": "ErrCodeHomeRanchDropNotExist",
+    "label": "HomeRanchDropNotExist",
+    "value": 15122
+  },
+  {
+    "metadata": "ErrCodeEggBagNumIsMax",
+    "label": "EggBagNumIsMax",
+    "value": 15123
+  },
+  {
+    "metadata": "ErrCodeHomeRanchNotExistThisPetEgg",
+    "label": "HomeRanchNotExistThisPetEgg",
+    "value": 15124
+  },
+  {
+    "metadata": "ErrCodeHomeRanchLvNotExist",
+    "label": "HomeRanchLvNotExist",
+    "value": 15125
+  },
+  {
+    "metadata": "ErrCodeHomeRanchLvIsMax",
+    "label": "HomeRanchLvIsMax",
+    "value": 15126
+  },
+  {
+    "metadata": "ErrCodeHomeRanchConditionNotComplete",
+    "label": "HomeRanchConditionNotComplete",
+    "value": 15127
+  },
+  {
+    "metadata": "ErrCodeHomeRanchSysLock",
+    "label": "HomeRanchSysLock",
+    "value": 15128
+  },
+  {
+    "metadata": "ErrCodeHomeRanchLvPosLimit",
+    "label": "HomeRanchLvPosLimit",
+    "value": 15129
+  },
+  {
+    "metadata": "ErrCodeCatchBanInCampaing",
+    "label": "CatchBanInCampaing",
+    "value": 15130
+  },
+  {
+    "metadata": "ErrCodeCatchCurHpGreater",
+    "label": "CatchCurHpGreater",
+    "value": 15131
+  },
+  {
+    "metadata": "ErrCodeHomePetInRanch",
+    "label": "HomePetInRanch",
+    "value": 15132
+  },
+  {
+    "metadata": "ErrCodeCatchBanCampaignDuplicate",
+    "label": "CatchBanCampaignDuplicate",
+    "value": 15133
+  },
+  {
+    "metadata": "ErrCodeCatchBanCampaignDailyTimes",
+    "label": "CatchBanCampaignDailyTimes",
+    "value": 15134
+  },
+  {
+    "metadata": "ErrCodeCatchBanCampaignTimes",
+    "label": "CatchBanCampaignTimes",
+    "value": 15135
+  },
+  {
+    "metadata": "ErrCodeNotFoundFight",
+    "label": "NotFoundFight",
+    "value": 15140
+  },
+  {
+    "metadata": "ErrCodeFightExist",
+    "label": "FightExist",
+    "value": 15141
+  },
+  {
+    "metadata": "ErrCodeEnemyCfgNotFound",
+    "label": "EnemyCfgNotFound",
+    "value": 15142
+  },
+  {
+    "metadata": "ErrCodeNotFoundUnit",
+    "label": "NotFoundUnit",
+    "value": 15143
+  },
+  {
+    "metadata": "ErrCodeCatchPetCD",
+    "label": "CatchPetCD",
+    "value": 15144
+  },
+  {
+    "metadata": "ErrCodeCannotCatch",
+    "label": "CannotCatch",
+    "value": 15145
+  },
+  {
+    "metadata": "ErrCodeCatchParamErr",
+    "label": "CatchParamErr",
+    "value": 15146
+  },
+  {
+    "metadata": "ErrCodeWorldEvCondition",
+    "label": "WorldEvCondition",
+    "value": 15147
+  },
+  {
+    "metadata": "ErrCodeWorldEvNotStart",
+    "label": "WorldEvNotStart",
+    "value": 15150
+  },
+  {
+    "metadata": "ErrCodeWorldEventConfNotFound",
+    "label": "WorldEventConfNotFound",
+    "value": 15151
+  },
+  {
+    "metadata": "ErrCodeWorldEvFinished",
+    "label": "WorldEvFinished",
+    "value": 15152
+  },
+  {
+    "metadata": "ErrCodeWorldEvStepZero",
+    "label": "WorldEvStepZero",
+    "value": 15153
+  },
+  {
+    "metadata": "ErrCodeWorldEvSys",
+    "label": "WorldEvSys",
+    "value": 15154
+  },
+  {
+    "metadata": "ErrCodeInFight",
+    "label": "InFight",
+    "value": 15155
+  },
+  {
+    "metadata": "ErrCodeAutoWorkTypeInvaild",
+    "label": "AutoWorkTypeInvaild",
+    "value": 15156
+  },
+  {
+    "metadata": "ErrCodeHomeBuildCannotSetWorker",
+    "label": "HomeBuildCannotSetWorker",
+    "value": 15157
+  },
+  {
+    "metadata": "ErrCodeStarColrCardUnMatched",
+    "label": "StarColrCardUnMatched",
+    "value": 15165
+  },
+  {
+    "metadata": "ErrCodeProductNotInQueue",
+    "label": "ProductNotInQueue",
+    "value": 15158
+  },
+  {
+    "metadata": "ErrCodePetEggStateNotStart",
+    "label": "PetEggStateNotStart",
+    "value": 15159
+  },
+  {
+    "metadata": "ErrCodePetEggStateNotNormal",
+    "label": "PetEggStateNotNormal",
+    "value": 15160
+  },
+  {
+    "metadata": "ErrCodePetEggHatchStateFinish",
+    "label": "PetEggHatchStateFinish",
+    "value": 15161
+  },
+  {
+    "metadata": "ErrCodePetEggHatchStateNotFinish",
+    "label": "PetEggHatchStateNotFinish",
+    "value": 15162
+  },
+  {
+    "metadata": "ErrCodePetEggHatchStateIn",
+    "label": "PetEggHatchStateIn",
+    "value": 15163
+  },
+  {
+    "metadata": "ErrCodePetEggNotInHatchQueue",
+    "label": "PetEggNotInHatchQueue",
+    "value": 15164
+  },
+  {
+    "metadata": "ErrCodeKiboDuelGroupSamePet",
+    "label": "KiboDuelGroupSamePet",
+    "value": 15170
+  },
+  {
+    "metadata": "ErrCodeKiboDuelSameHeroSkill",
+    "label": "KiboDuelSameHeroSkill",
+    "value": 15171
+  },
+  {
+    "metadata": "ErrCodeKiboDuelGroupSamePetId",
+    "label": "KiboDuelGroupSamePetId",
+    "value": 15172
+  },
+  {
+    "metadata": "ErrCodeKiboDuelGroupExceedMaxNum",
+    "label": "KiboDuelGroupExceedMaxNum",
+    "value": 15173
+  },
+  {
+    "metadata": "ErrCodeKiboDuelGroupPetExceedMaxNum",
+    "label": "KiboDuelGroupPetExceedMaxNum",
+    "value": 15174
+  },
+  {
+    "metadata": "ErrCodeKiboDuelAllSkillExceedMaxNum",
+    "label": "KiboDuelAllSkillExceedMaxNum",
+    "value": 15175
+  },
+  {
+    "metadata": "ErrCodeKiboDuelConfNotExist",
+    "label": "KiboDuelConfNotExist",
+    "value": 15176
+  },
+  {
+    "metadata": "ErrCodeKiboDuelCurGroupNotSet",
+    "label": "KiboDuelCurGroupNotSet",
+    "value": 15177
+  },
+  {
+    "metadata": "ErrCodeKiboDuelCurGroupPetNumNotEnough",
+    "label": "KiboDuelCurGroupPetNumNotEnough",
+    "value": 15178
+  },
+  {
+    "metadata": "ErrCodeKiboDuelSkillExceedMaxNum",
+    "label": "KiboDuelSkillExceedMaxNum",
+    "value": 15179
+  },
+  {
+    "metadata": "ErrCodeKiboDuelPassiveSkillExceedMaxNum",
+    "label": "KiboDuelPassiveSkillExceedMaxNum",
+    "value": 15180
+  },
+  {
+    "metadata": "ErrCodeKiboDuelSkillNotExist",
+    "label": "KiboDuelSkillNotExist",
+    "value": 15181
+  },
+  {
+    "metadata": "ErrCodeKiboDuelIsFighting",
+    "label": "KiboDuelIsFighting",
+    "value": 15182
+  },
+  {
+    "metadata": "ErrCodeKiboDuelChapterNotExist",
+    "label": "KiboDuelChapterNotExist",
+    "value": 15183
+  },
+  {
+    "metadata": "ErrCodeKiboDuelLock",
+    "label": "KiboDuelLock",
+    "value": 15184
+  },
+  {
+    "metadata": "ErrCodeKiboPreDuelNotSuccess",
+    "label": "KiboPreDuelNotSuccess",
+    "value": 15185
+  },
+  {
+    "metadata": "ErrCodeTrialPetNotExist",
+    "label": "TrialPetNotExist",
+    "value": 15186
+  },
+  {
+    "metadata": "ErrCodeLKiboDuelOnlyTrialPet",
+    "label": "LKiboDuelOnlyTrialPet",
+    "value": 15187
+  },
+  {
+    "metadata": "ErrCodeLKiboDuelOnlyPlayerPet",
+    "label": "LKiboDuelOnlyPlayerPet",
+    "value": 15188
+  },
+  {
+    "metadata": "ErrCodeKiboDuelNotSatrt",
+    "label": "KiboDuelNotSatrt",
+    "value": 15189
+  },
+  {
+    "metadata": "ErrCodeKiboDuelSummonPosValid",
+    "label": "KiboDuelSummonPosValid",
+    "value": 15190
+  },
+  {
+    "metadata": "ErrCodeKiboDuelPlayerNotInScene",
+    "label": "KiboDuelPlayerNotInScene",
+    "value": 15191
+  },
+  {
+    "metadata": "ErrCodeKiboDuelConfArtMapNone",
+    "label": "KiboDuelConfArtMapNone",
+    "value": 15192
+  },
+  {
+    "metadata": "ErrCodeKiboDuelDynamicCastFail",
+    "label": "KiboDuelDynamicCastFail",
+    "value": 15193
+  },
+  {
+    "metadata": "ErrCodeKiboDuelMapConfNotExist",
+    "label": "KiboDuelMapConfNotExist",
+    "value": 15194
+  },
+  {
+    "metadata": "ErrCodeKiboDuelAreaNotExist",
+    "label": "KiboDuelAreaNotExist",
+    "value": 15195
+  },
+  {
+    "metadata": "ErrCodeKiboDuelAreaRewrdGot",
+    "label": "KiboDuelAreaRewrdGot",
+    "value": 15196
+  },
+  {
+    "metadata": "ErrCodeKiboDuelAreaLvl",
+    "label": "KiboDuelAreaLvl",
+    "value": 15197
+  },
+  {
+    "metadata": "ErrCodeGMSystemCloseChatEmoji",
+    "label": "GMSystemCloseChatEmoji",
+    "value": 15200
+  },
+  {
+    "metadata": "ErrCodeGMSystemCloseChat",
+    "label": "GMSystemCloseChat",
+    "value": 15201
+  },
+  {
+    "metadata": "ErrCodeGMSystemCloseRecharge",
+    "label": "GMSystemCloseRecharge",
+    "value": 15300
+  },
+  {
+    "metadata": "ErrCodeGMSystemCloseChangeHomeName",
+    "label": "GMSystemCloseChangeHomeName",
+    "value": 15301
+  },
+  {
+    "metadata": "ErrCodeGMSystemClosebuy",
+    "label": "GMSystemClosebuy",
+    "value": 15302
+  },
+  {
+    "metadata": "ErrCodeGmSystemCloseGroup",
+    "label": "GmSystemCloseGroup",
+    "value": 15303
+  },
+  {
+    "metadata": "ErrCodeGmSystemCloseShop",
+    "label": "GmSystemCloseShop",
+    "value": 15304
+  },
+  {
+    "metadata": "ErrCodeGmSystemCloseHomeTh",
+    "label": "GmSystemCloseHomeTh",
+    "value": 15305
+  },
+  {
+    "metadata": "ErrCodeGmSystemCloseAchievement",
+    "label": "GmSystemCloseAchievement",
+    "value": 15306
+  },
+  {
+    "metadata": "ErrCodeGmSystemClosePersonCard",
+    "label": "GmSystemClosePersonCard",
+    "value": 15307
+  },
+  {
+    "metadata": "ErrCodeGmSystemClosePhoto",
+    "label": "GmSystemClosePhoto",
+    "value": 15308
+  },
+  {
+    "metadata": "ErrCodeGmSystemCloseHeroData",
+    "label": "GmSystemCloseHeroData",
+    "value": 15309
+  },
+  {
+    "metadata": "ErrCodeGmSystemCloseHomeBag",
+    "label": "GmSystemCloseHomeBag",
+    "value": 15310
+  },
+  {
+    "metadata": "ErrCodeGMSystemCloseHomeSys",
+    "label": "GMSystemCloseHomeSys",
+    "value": 15311
+  },
+  {
+    "metadata": "ErrCodeChangeNameClose",
+    "label": "ChangeNameClose",
+    "value": 15312
+  },
+  {
+    "metadata": "ErrCodeChangeSignClose",
+    "label": "ChangeSignClose",
+    "value": 15313
+  },
+  {
+    "metadata": "ErrCodeBuyStaminaClose",
+    "label": "BuyStaminaClose",
+    "value": 15314
+  },
+  {
+    "metadata": "ErrCodeKiboDuelClose",
+    "label": "KiboDuelClose",
+    "value": 15315
+  },
+  {
+    "metadata": "ErrCodeGMSystemCloseChangePetName",
+    "label": "GMSystemCloseChangePetName",
+    "value": 15316
+  },
+  {
+    "metadata": "ErrCodeGMSystemCloseChangeGroupName",
+    "label": "GMSystemCloseChangeGroupName",
+    "value": 15317
+  },
+  {
+    "metadata": "ErrCodeGmSystemClosePersonsign",
+    "label": "GmSystemClosePersonsign",
+    "value": 15318
+  },
+  {
+    "metadata": "ErrCodeGmSystemClosePhotoTemplateName",
+    "label": "GmSystemClosePhotoTemplateName",
+    "value": 15319
+  },
+  {
+    "metadata": "ErrCodeRechargeStatusError",
+    "label": "RechargeStatusError",
+    "value": 15350
+  },
+  {
+    "metadata": "ErrCodeRechargeGetOrderInfnoFail",
+    "label": "RechargeGetOrderInfnoFail",
+    "value": 15351
+  },
+  {
+    "metadata": "ErrCodeRechargeGoodsConfFail",
+    "label": "RechargeGoodsConfFail",
+    "value": 15352
+  },
+  {
+    "metadata": "ErrCodePayTimesInvilid",
+    "label": "PayTimesInvilid",
+    "value": 15360
+  },
+  {
+    "metadata": "ErrCodePaySecretFail",
+    "label": "PaySecretFail",
+    "value": 15361
+  },
+  {
+    "metadata": "ErrCodePhotoTempletNumIsMax",
+    "label": "PhotoTempletNumIsMax",
+    "value": 15400
+  },
+  {
+    "metadata": "ErrCodePhotoTempletIdFail",
+    "label": "PhotoTempletIdFail",
+    "value": 15401
+  },
+  {
+    "metadata": "ErrCodePhotoTempletNotExist",
+    "label": "PhotoTempletNotExist",
+    "value": 15402
+  },
+  {
+    "metadata": "ErrCodeChatBubbleNotOpen",
+    "label": "ChatBubbleNotOpen",
+    "value": 15403
+  },
+  {
+    "metadata": "ErrCodeChatBackgroundNotOpen",
+    "label": "ChatBackgroundNotOpen",
+    "value": 15404
+  },
+  {
+    "metadata": "ErrCodeCollectChatEmojiNumIsMax",
+    "label": "CollectChatEmojiNumIsMax",
+    "value": 15410
+  },
+  {
+    "metadata": "ErrCodeReqHasSameChatEmoji",
+    "label": "ReqHasSameChatEmoji",
+    "value": 15412
+  },
+  {
+    "metadata": "ErrCodeChatEmojiConfigNotExist",
+    "label": "ChatEmojiConfigNotExist",
+    "value": 15413
+  },
+  {
+    "metadata": "ErrCodeChatEmojiHadNot",
+    "label": "ChatEmojiHadNot",
+    "value": 15414
+  },
+  {
+    "metadata": "ErrCodeNoStationPet",
+    "label": "NoStationPet",
+    "value": 15420
+  },
+  {
+    "metadata": "ErrCodeBuildPetSatietyIsNotEnough",
+    "label": "BuildPetSatietyIsNotEnough",
+    "value": 15421
+  },
+  {
+    "metadata": "ErrCodeBuildRemoteError",
+    "label": "BuildRemoteError",
+    "value": 15422
+  },
+  {
+    "metadata": "ErrCodeBuildNotNeedPet",
+    "label": "BuildNotNeedPet",
+    "value": 15423
+  },
+  {
+    "metadata": "ErrCodePetNotReachSuppressLv",
+    "label": "PetNotReachSuppressLv",
+    "value": 15424
+  },
+  {
+    "metadata": "ErrCodeIsInMatchTeam",
+    "label": "IsInMatchTeam",
+    "value": 15440
+  },
+  {
+    "metadata": "ErrCodeNotInMatchTeam",
+    "label": "NotInMatchTeam",
+    "value": 15441
+  },
+  {
+    "metadata": "ErrCodeIsNotMatchTeamLeader",
+    "label": "IsNotMatchTeamLeader",
+    "value": 15442
+  },
+  {
+    "metadata": "ErrCodeHaveInviteMatchTeam",
+    "label": "HaveInviteMatchTeam",
+    "value": 15443
+  },
+  {
+    "metadata": "ErrCodeExceedMatchTeamPlayerNum",
+    "label": "ExceedMatchTeamPlayerNum",
+    "value": 15444
+  },
+  {
+    "metadata": "ErrCodeCannotOptYourSelf",
+    "label": "CannotOptYourSelf",
+    "value": 15445
+  },
+  {
+    "metadata": "ErrCodeInvitedMemberInMatchTeam",
+    "label": "InvitedMemberInMatchTeam",
+    "value": 15446
+  },
+  {
+    "metadata": "ErrCodeNotInviteMatchTeam",
+    "label": "NotInviteMatchTeam",
+    "value": 15447
+  },
+  {
+    "metadata": "ErrCodeInviteMatchTeamExpired",
+    "label": "InviteMatchTeamExpired",
+    "value": 15448
+  },
+  {
+    "metadata": "ErrCodeIsMatching",
+    "label": "IsMatching",
+    "value": 15449
+  },
+  {
+    "metadata": "ErrCodeMatchingNoMatchedTeam",
+    "label": "MatchingNoMatchedTeam",
+    "value": 15450
+  },
+  {
+    "metadata": "ErrCodeWorldMapCreateFailed",
+    "label": "WorldMapCreateFailed",
+    "value": 15451
+  },
+  {
+    "metadata": "ErrCodeCannotMatch",
+    "label": "CannotMatch",
+    "value": 15452
+  },
+  {
+    "metadata": "ErrCodeReadyMatchedTeamExpired",
+    "label": "ReadyMatchedTeamExpired",
+    "value": 15453
+  },
+  {
+    "metadata": "ErrCodeRejectInviteMatchTeam",
+    "label": "RejectInviteMatchTeam",
+    "value": 15454
+  },
+  {
+    "metadata": "ErrCodeHaveInvitedAccepted",
+    "label": "HaveInvitedAccepted",
+    "value": 15455
+  },
+  {
+    "metadata": "ErrCodeTeamMembersEmpty",
+    "label": "TeamMembersEmpty",
+    "value": 15456
+  },
+  {
+    "metadata": "ErrCodeInviteMatchTeamNumLimit",
+    "label": "InviteMatchTeamNumLimit",
+    "value": 15457
+  },
+  {
+    "metadata": "ErrCodeBeInvitedMemberError",
+    "label": "BeInvitedMemberError",
+    "value": 15458
+  },
+  {
+    "metadata": "ErrCodeNotBeInvitedMatchTeam",
+    "label": "NotBeInvitedMatchTeam",
+    "value": 15459
+  },
+  {
+    "metadata": "ErrCodeMatchingTeamNotStart",
+    "label": "MatchingTeamNotStart",
+    "value": 15460
+  },
+  {
+    "metadata": "ErrCodeMatchingNoTeamId",
+    "label": "MatchingNoTeamId",
+    "value": 15461
+  },
+  {
+    "metadata": "ErrCodeMatchingNoReadyTeamId",
+    "label": "MatchingNoReadyTeamId",
+    "value": 15462
+  },
+  {
+    "metadata": "ErrCodeTeamTargetLevelNotMet",
+    "label": "TeamTargetLevelNotMet",
+    "value": 15463
+  },
+  {
+    "metadata": "ErrCodeTeamMemberLevelNotMet",
+    "label": "TeamMemberLevelNotMet",
+    "value": 15464
+  },
+  {
+    "metadata": "ErrCodeTeamNotExists",
+    "label": "TeamNotExists",
+    "value": 15465
+  },
+  {
+    "metadata": "ErrCodeTeamFull",
+    "label": "TeamFull",
+    "value": 15466
+  },
+  {
+    "metadata": "ErrCodeTargetAlreadyInTeam",
+    "label": "TargetAlreadyInTeam",
+    "value": 15467
+  },
+  {
+    "metadata": "ErrCodeTargetBusy",
+    "label": "TargetBusy",
+    "value": 15468
+  },
+  {
+    "metadata": "ErrCodeInHomeCannotReady",
+    "label": "InHomeCannotReady",
+    "value": 15469
+  },
+  {
+    "metadata": "ErrCodeSupriseCannotChangeCap",
+    "label": "SupriseCannotChangeCap",
+    "value": 15470
+  },
+  {
+    "metadata": "ErrCodeTeamMemberNotReady",
+    "label": "TeamMemberNotReady",
+    "value": 15471
+  },
+  {
+    "metadata": "ErrCodeTeamNestCoopLimit",
+    "label": "TeamNestCoopLimit",
+    "value": 15472
+  },
+  {
+    "metadata": "ErrCodePlayerNotOnline",
+    "label": "PlayerNotOnline",
+    "value": 15473
+  },
+  {
+    "metadata": "ErrCodeReqParamsError",
+    "label": "ReqParamsError",
+    "value": 15474
+  },
+  {
+    "metadata": "ErrCodeTeamInBattle",
+    "label": "TeamInBattle",
+    "value": 15475
+  },
+  {
+    "metadata": "ErrCodeTargetUnlockSystem",
+    "label": "TargetUnlockSystem",
+    "value": 15476
+  },
+  {
+    "metadata": "ErrCodeTeamTargetChanged",
+    "label": "TeamTargetChanged",
+    "value": 15477
+  },
+  {
+    "metadata": "ErrCodeInviteSystemClosed",
+    "label": "InviteSystemClosed",
+    "value": 15478
+  },
+  {
+    "metadata": "ErrCodeTargetPlayerDeactivated",
+    "label": "TargetPlayerDeactivated",
+    "value": 15479
+  },
+  {
+    "metadata": "ErrCodeInHomeCannotMatch",
+    "label": "InHomeCannotMatch",
+    "value": 15480
+  },
+  {
+    "metadata": "ErrCodeTeamNotRecruit",
+    "label": "TeamNotRecruit",
+    "value": 15481
+  },
+  {
+    "metadata": "ErrCodeTeamWaitStateSync",
+    "label": "TeamWaitStateSync",
+    "value": 15482
+  },
+  {
+    "metadata": "ErrCodeTargetBeingInvited",
+    "label": "TargetBeingInvited",
+    "value": 15483
+  },
+  {
+    "metadata": "ErrCodePlatformBlacklistBlocked",
+    "label": "PlatformBlacklistBlocked",
+    "value": 15486
+  },
+  {
+    "metadata": "ErrCodeProductingNeedPet",
+    "label": "ProductingNeedPet",
+    "value": 15515
+  },
+  {
+    "metadata": "ErrCodeMatchTeamEnterSrcLimit",
+    "label": "MatchTeamEnterSrcLimit",
+    "value": 15516
+  },
+  {
+    "metadata": "ErrCodeMatchTeamEnterLvLimit",
+    "label": "MatchTeamEnterLvLimit",
+    "value": 15517
+  },
+  {
+    "metadata": "ErrCodeMatchTeamEnterDiffLimit",
+    "label": "MatchTeamEnterDiffLimit",
+    "value": 15518
+  },
+  {
+    "metadata": "ErrCodeRedisOptionError",
+    "label": "RedisOptionError",
+    "value": 15600
+  },
+  {
+    "metadata": "ErrCodeHomeNotFoundScienceInfo",
+    "label": "HomeNotFoundScienceInfo",
+    "value": 16001
+  },
+  {
+    "metadata": "ErrCodeHomeNotFoundTechnology",
+    "label": "HomeNotFoundTechnology",
+    "value": 16002
+  },
+  {
+    "metadata": "ErrCodeHomeTechnologyLevelUnlock",
+    "label": "HomeTechnologyLevelUnlock",
+    "value": 16003
+  },
+  {
+    "metadata": "ErrCodeHomeTechnologyPointLimit",
+    "label": "HomeTechnologyPointLimit",
+    "value": 16004
+  },
+  {
+    "metadata": "ErrCodeHomeTechnologyLevelMax",
+    "label": "HomeTechnologyLevelMax",
+    "value": 16005
+  },
+  {
+    "metadata": "ErrCodeHomeTechnologyConfNone",
+    "label": "HomeTechnologyConfNone",
+    "value": 16006
+  },
+  {
+    "metadata": "ErrCodeHomeTechnologyConfIdNone",
+    "label": "HomeTechnologyConfIdNone",
+    "value": 16007
+  },
+  {
+    "metadata": "ErrCodeHomeTechnologyCondLimit",
+    "label": "HomeTechnologyCondLimit",
+    "value": 16008
+  },
+  {
+    "metadata": "ErrCodeHomeTechnologyAlreadlyOpen",
+    "label": "HomeTechnologyAlreadlyOpen",
+    "value": 16009
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskNotExists",
+    "label": "NoviceTaskNotExists",
+    "value": 16100
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskAlreadyAccepted",
+    "label": "NoviceTaskAlreadyAccepted",
+    "value": 16101
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskAlreadyFinished",
+    "label": "NoviceTaskAlreadyFinished",
+    "value": 16102
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskLock",
+    "label": "NoviceTaskLock",
+    "value": 16103
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskNotFinished",
+    "label": "NoviceTaskNotFinished",
+    "value": 16104
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskNotAccepted",
+    "label": "NoviceTaskNotAccepted",
+    "value": 16105
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskGroupConfNone",
+    "label": "NoviceTaskGroupConfNone",
+    "value": 16106
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskGroupNotFinished",
+    "label": "NoviceTaskGroupNotFinished",
+    "value": 16107
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskGroupAlreadyFinished",
+    "label": "NoviceTaskGroupAlreadyFinished",
+    "value": 16108
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskUnknown",
+    "label": "NoviceTaskUnknown",
+    "value": 16109
+  },
+  {
+    "metadata": "ErrCodeNoviceTaskSystemLocked",
+    "label": "NoviceTaskSystemLocked",
+    "value": 16110
+  },
+  {
+    "metadata": "ErrCodeCollectToolConfFail",
+    "label": "CollectToolConfFail",
+    "value": 16130
+  },
+  {
+    "metadata": "ErrCodeCollectToolNotExist",
+    "label": "CollectToolNotExist",
+    "value": 16131
+  },
+  {
+    "metadata": "ErrCodeCollectToolHadSelect",
+    "label": "CollectToolHadSelect",
+    "value": 16132
+  },
+  {
+    "metadata": "ErrCodeCollectToolHadNotSelect",
+    "label": "CollectToolHadNotSelect",
+    "value": 16133
+  },
+  {
+    "metadata": "ErrCodePlayerInFight",
+    "label": "PlayerInFight",
+    "value": 16134
+  },
+  {
+    "metadata": "ErrCodePlayerPauseErr",
+    "label": "PlayerPauseErr",
+    "value": 16135
+  },
+  {
+    "metadata": "ErrCodePlayerInPause",
+    "label": "PlayerInPause",
+    "value": 16136
+  },
+  {
+    "metadata": "ErrCodePlayerPauseErrBySwitchWorld",
+    "label": "PlayerPauseErrBySwitchWorld",
+    "value": 16137
+  },
+  {
+    "metadata": "ErrCodePetFeedItemParamError",
+    "label": "PetFeedItemParamError",
+    "value": 16138
+  },
+  {
+    "metadata": "ErrCodePetFeedItemCannotReuse",
+    "label": "PetFeedItemCannotReuse",
+    "value": 16139
+  },
+  {
+    "metadata": "ErrCodePetTalentUpgradeConfNotExist",
+    "label": "PetTalentUpgradeConfNotExist",
+    "value": 16140
+  },
+  {
+    "metadata": "ErrCodePetTalentUpgradeConfNexLvNone",
+    "label": "PetTalentUpgradeConfNexLvNone",
+    "value": 16141
+  },
+  {
+    "metadata": "ErrCodePetTalentUpgradeExpOverflow",
+    "label": "PetTalentUpgradeExpOverflow",
+    "value": 16142
+  },
+  {
+    "metadata": "ErrCodePetFeedItemNotExist",
+    "label": "PetFeedItemNotExist",
+    "value": 16143
+  },
+  {
+    "metadata": "ErrCodeWorldObjExist",
+    "label": "WorldObjExist",
+    "value": 16144
+  },
+  {
+    "metadata": "ErrCodeGMArgsIsLessThree",
+    "label": "GMArgsIsLessThree",
+    "value": 20000
+  },
+  {
+    "metadata": "ErrCodeGMArgsIsLessTwo",
+    "label": "GMArgsIsLessTwo",
+    "value": 20001
+  },
+  {
+    "metadata": "ErrCodeGMArgsIsZero",
+    "label": "GMArgsIsZero",
+    "value": 20002
+  },
+  {
+    "metadata": "ErrCodeBuffBuildWorldConfnotFind",
+    "label": "BuffBuildWorldConfnotFind",
+    "value": 16145
+  },
+  {
+    "metadata": "ErrCodeBuffBuildConfnotFind",
+    "label": "BuffBuildConfnotFind",
+    "value": 16146
+  },
+  {
+    "metadata": "ErrCodeBuffBuildNotExist",
+    "label": "BuffBuildNotExist",
+    "value": 16147
+  },
+  {
+    "metadata": "ErrCodeBuffBuildMaxLv",
+    "label": "BuffBuildMaxLv",
+    "value": 16148
+  },
+  {
+    "metadata": "ErrCodeBuffBuildExist",
+    "label": "BuffBuildExist",
+    "value": 16149
+  },
+  {
+    "metadata": "ErrCodeBuffBuildNoMaterial",
+    "label": "BuffBuildNoMaterial",
+    "value": 16150
+  },
+  {
+    "metadata": "ErrCodeWorldInvalidEcologyConfig",
+    "label": "WorldInvalidEcologyConfig",
+    "value": 16200
+  },
+  {
+    "metadata": "ErrCodeWorldInvalidEcologyTemplate",
+    "label": "WorldInvalidEcologyTemplate",
+    "value": 16201
+  },
+  {
+    "metadata": "ErrCodeWorldInvalidEcology",
+    "label": "WorldInvalidEcology",
+    "value": 16202
+  },
+  {
+    "metadata": "ErrCodeWorldEcologyAlreadyGet",
+    "label": "WorldEcologyAlreadyGet",
+    "value": 16203
+  },
+  {
+    "metadata": "ErrCodeWorldEcologyCannotReward",
+    "label": "WorldEcologyCannotReward",
+    "value": 16204
+  },
+  {
+    "metadata": "ErrCodeHomeGlobalBonusIsUpgrading",
+    "label": "HomeGlobalBonusIsUpgrading",
+    "value": 17000
+  },
+  {
+    "metadata": "ErrCodeHomeGlobalBonusNoMaterial",
+    "label": "HomeGlobalBonusNoMaterial",
+    "value": 17001
+  },
+  {
+    "metadata": "ErrCodeHomeTreeLevelIsMax",
+    "label": "HomeTreeLevelIsMax",
+    "value": 17500
+  },
+  {
+    "metadata": "ErrCodeHomeTreeProcessNotEnough",
+    "label": "HomeTreeProcessNotEnough",
+    "value": 17501
+  },
+  {
+    "metadata": "ErrCodeVehicleNotOwned",
+    "label": "VehicleNotOwned",
+    "value": 17511
+  },
+  {
+    "metadata": "ErrCodeVehicleNotInRoulette",
+    "label": "VehicleNotInRoulette",
+    "value": 17512
+  },
+  {
+    "metadata": "ErrCodeVehicleRoulettePosLimit",
+    "label": "VehicleRoulettePosLimit",
+    "value": 17513
+  },
+  {
+    "metadata": "ErrCodeVehicleRoulettePosOccupied",
+    "label": "VehicleRoulettePosOccupied",
+    "value": 17514
+  },
+  {
+    "metadata": "ErrCodeMedicineRequireTarget",
+    "label": "MedicineRequireTarget",
+    "value": 18000
+  },
+  {
+    "metadata": "ErrCodeMedicineRequireCoolDown",
+    "label": "MedicineRequireCoolDown",
+    "value": 18001
+  },
+  {
+    "metadata": "ErrCodeMedicineRequireSpecMode",
+    "label": "MedicineRequireSpecMode",
+    "value": 18002
+  },
+  {
+    "metadata": "ErrCodeMedicineRequireTargetAlive",
+    "label": "MedicineRequireTargetAlive",
+    "value": 18003
+  },
+  {
+    "metadata": "ErrCodeMedicineRequireTargetDead",
+    "label": "MedicineRequireTargetDead",
+    "value": 18004
+  },
+  {
+    "metadata": "ErrCodeNoActivityConf",
+    "label": "NoActivityConf",
+    "value": 21000
+  },
+  {
+    "metadata": "ErrCodeActivityNotOpen",
+    "label": "ActivityNotOpen",
+    "value": 21001
+  },
+  {
+    "metadata": "ErrCodeActivityNotFond",
+    "label": "ActivityNotFond",
+    "value": 21002
+  },
+  {
+    "metadata": "ErrCodeActivityCannotTake",
+    "label": "ActivityCannotTake",
+    "value": 21003
+  },
+  {
+    "metadata": "ErrCodeActivityDataNone",
+    "label": "ActivityDataNone",
+    "value": 21004
+  },
+  {
+    "metadata": "ErrCodeActivityConditionNone",
+    "label": "ActivityConditionNone",
+    "value": 21005
+  },
+  {
+    "metadata": "ErrCodeActivityGuildNone",
+    "label": "ActivityGuildNone",
+    "value": 21006
+  },
+  {
+    "metadata": "ErrCodeActivityTimeLimit",
+    "label": "ActivityTimeLimit",
+    "value": 21007
+  },
+  {
+    "metadata": "ErrCodeActivityEntryTimeLimit",
+    "label": "ActivityEntryTimeLimit",
+    "value": 21008
+  },
+  {
+    "metadata": "ErrCodeActivityExConfNone",
+    "label": "ActivityExConfNone",
+    "value": 21009
+  },
+  {
+    "metadata": "ErrCodeActivityExDuelLimit",
+    "label": "ActivityExDuelLimit",
+    "value": 21010
+  },
+  {
+    "metadata": "ErrCodeActivityRewardConfNone",
+    "label": "ActivityRewardConfNone",
+    "value": 21011
+  },
+  {
+    "metadata": "ErrCodeActivityRewarded",
+    "label": "ActivityRewarded",
+    "value": 21012
+  },
+  {
+    "metadata": "ErrCodeActivityRewardParamError",
+    "label": "ActivityRewardParamError",
+    "value": 21013
+  },
+  {
+    "metadata": "ErrCodeActivityRewardIdInvalid",
+    "label": "ActivityRewardIdInvalid",
+    "value": 21014
+  },
+  {
+    "metadata": "ErrCodeActivityRewardStateError",
+    "label": "ActivityRewardStateError",
+    "value": 21015
+  },
+  {
+    "metadata": "ErrCodeActivityTypeNotEqual",
+    "label": "ActivityTypeNotEqual",
+    "value": 21016
+  },
+  {
+    "metadata": "ErrCodeActivitySubmitItemDataError",
+    "label": "ActivitySubmitItemDataError",
+    "value": 21017
+  },
+  {
+    "metadata": "ErrCodeActivitySubmitItemStateError",
+    "label": "ActivitySubmitItemStateError",
+    "value": 21018
+  },
+  {
+    "metadata": "ErrCodeActivityInvalidHandler",
+    "label": "ActivityInvalidHandler",
+    "value": 21019
+  },
+  {
+    "metadata": "ErrCodeActivityInvalidTourConf",
+    "label": "ActivityInvalidTourConf",
+    "value": 21020
+  },
+  {
+    "metadata": "ErrCodeActivityTourNonePets",
+    "label": "ActivityTourNonePets",
+    "value": 21021
+  },
+  {
+    "metadata": "ErrCodeActivityTourPetsDataError",
+    "label": "ActivityTourPetsDataError",
+    "value": 21022
+  },
+  {
+    "metadata": "ErrCodeActivityHavePetAlreadyTour",
+    "label": "ActivityHavePetAlreadyTour",
+    "value": 21023
+  },
+  {
+    "metadata": "ErrCodeActivityTourLimit",
+    "label": "ActivityTourLimit",
+    "value": 21024
+  },
+  {
+    "metadata": "ErrCodeActivityTotalTourLimit",
+    "label": "ActivityTotalTourLimit",
+    "value": 21025
+  },
+  {
+    "metadata": "ErrCodeActivityTourExist",
+    "label": "ActivityTourExist",
+    "value": 21026
+  },
+  {
+    "metadata": "ErrCodeActivityTourNotExist",
+    "label": "ActivityTourNotExist",
+    "value": 21027
+  },
+  {
+    "metadata": "ErrCodeActivityTourStateCannotReward",
+    "label": "ActivityTourStateCannotReward",
+    "value": 21028
+  },
+  {
+    "metadata": "ErrCodeActivityPetTourCannotDel",
+    "label": "ActivityPetTourCannotDel",
+    "value": 21029
+  },
+  {
+    "metadata": "ErrCodeActivityInvalidGrowUpConf",
+    "label": "ActivityInvalidGrowUpConf",
+    "value": 21030
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpCondLimit",
+    "label": "ActivityGrowUpCondLimit",
+    "value": 21031
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpInvalidEvent",
+    "label": "ActivityGrowUpInvalidEvent",
+    "value": 21032
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpInvalidStage",
+    "label": "ActivityGrowUpInvalidStage",
+    "value": 21033
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpExpedMax",
+    "label": "ActivityGrowUpExpedMax",
+    "value": 21034
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpActionMax",
+    "label": "ActivityGrowUpActionMax",
+    "value": 21035
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpStaminaLimit",
+    "label": "ActivityGrowUpStaminaLimit",
+    "value": 21036
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpExpLimit",
+    "label": "ActivityGrowUpExpLimit",
+    "value": 21037
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpNotAssist",
+    "label": "ActivityGrowUpNotAssist",
+    "value": 21038
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpNotEffect",
+    "label": "ActivityGrowUpNotEffect",
+    "value": 21039
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpOutSideScoreLimit",
+    "label": "ActivityGrowUpOutSideScoreLimit",
+    "value": 21040
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpExcultivationCondLimit",
+    "label": "ActivityGrowUpExcultivationCondLimit",
+    "value": 21041
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpExcultivationCostLimit",
+    "label": "ActivityGrowUpExcultivationCostLimit",
+    "value": 21042
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpInvalidParam",
+    "label": "ActivityGrowUpInvalidParam",
+    "value": 21043
+  },
+  {
+    "metadata": "ErrCodeActivityQuickUnlockNotAllow",
+    "label": "ActivityQuickUnlockNotAllow",
+    "value": 21044
+  },
+  {
+    "metadata": "ErrCodeActivityQuickUnlockWaitCondition",
+    "label": "ActivityQuickUnlockWaitCondition",
+    "value": 21045
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpShopCostError",
+    "label": "ActivityGrowUpShopCostError",
+    "value": 21046
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpShopBuyTimesMax",
+    "label": "ActivityGrowUpShopBuyTimesMax",
+    "value": 21047
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpTrainCostError",
+    "label": "ActivityGrowUpTrainCostError",
+    "value": 21048
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpShopBuyTotalTimesMax",
+    "label": "ActivityGrowUpShopBuyTotalTimesMax",
+    "value": 21049
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpTimeInfoError",
+    "label": "ActivityGrowUpTimeInfoError",
+    "value": 21050
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpUnlockTimeLimit",
+    "label": "ActivityGrowUpUnlockTimeLimit",
+    "value": 21051
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpInvalidAssist",
+    "label": "ActivityGrowUpInvalidAssist",
+    "value": 21052
+  },
+  {
+    "metadata": "ErrCodeActivityGrowUpInvalidOption",
+    "label": "ActivityGrowUpInvalidOption",
+    "value": 21053
+  },
+  {
+    "metadata": "ErrCodeActivityStartingNotEqual",
+    "label": "ActivityStartingNotEqual",
+    "value": 21060
+  },
+  {
+    "metadata": "ErrCodeActivityTotalScoreLess",
+    "label": "ActivityTotalScoreLess",
+    "value": 21061
+  },
+  {
+    "metadata": "ErrCodeActivityArchiveParamError",
+    "label": "ActivityArchiveParamError",
+    "value": 21062
+  },
+  {
+    "metadata": "ErrCodeActivityDifficultNotEqual",
+    "label": "ActivityDifficultNotEqual",
+    "value": 21063
+  },
+  {
+    "metadata": "ErrCodeActivityFollowInvalidId",
+    "label": "ActivityFollowInvalidId",
+    "value": 21070
+  },
+  {
+    "metadata": "ErrCodeActivityFollowAlreadyClaimed",
+    "label": "ActivityFollowAlreadyClaimed",
+    "value": 21071
+  },
+  {
+    "metadata": "ErrCodePlayableCannotRestart",
+    "label": "PlayableCannotRestart",
+    "value": 21100
+  },
+  {
+    "metadata": "ErrCodePlayableCannotReset",
+    "label": "PlayableCannotReset",
+    "value": 21101
+  },
+  {
+    "metadata": "ErrCodePlayableAlreadyFinishStep",
+    "label": "PlayableAlreadyFinishStep",
+    "value": 21102
+  },
+  {
+    "metadata": "ErrCodePlayableNoConf",
+    "label": "PlayableNoConf",
+    "value": 21103
+  },
+  {
+    "metadata": "ErrCodePlayableNotStart",
+    "label": "PlayableNotStart",
+    "value": 21104
+  },
+  {
+    "metadata": "ErrCodePlayableNotComplete",
+    "label": "PlayableNotComplete",
+    "value": 21105
+  },
+  {
+    "metadata": "ErrCodePlayableComplete",
+    "label": "PlayableComplete",
+    "value": 21106
+  },
+  {
+    "metadata": "ErrCodePlayableTime",
+    "label": "PlayableTime",
+    "value": 21107
+  },
+  {
+    "metadata": "ErrCodeAddTransformPetFailed",
+    "label": "AddTransformPetFailed",
+    "value": 21108
+  },
+  {
+    "metadata": "ErrCodeTransformPetNotExists",
+    "label": "TransformPetNotExists",
+    "value": 21109
+  },
+  {
+    "metadata": "ErrCodeObjParamErr",
+    "label": "ObjParamErr",
+    "value": 21110
+  },
+  {
+    "metadata": "ErrCodeHomeBuildsCheckForbid",
+    "label": "HomeBuildsCheckForbid",
+    "value": 21111
+  },
+  {
+    "metadata": "ErrCodePlayableBasePosition",
+    "label": "PlayableBasePosition",
+    "value": 21112
+  },
+  {
+    "metadata": "ErrCodePlayableSubPosition",
+    "label": "PlayableSubPosition",
+    "value": 21113
+  },
+  {
+    "metadata": "ErrCodePlayableSpeedRangeConfErr",
+    "label": "PlayableSpeedRangeConfErr",
+    "value": 21114
+  },
+  {
+    "metadata": "ErrCodeTrainTaskConfNone",
+    "label": "TrainTaskConfNone",
+    "value": 21150
+  },
+  {
+    "metadata": "ErrCodeTeachUnlock",
+    "label": "TeachUnlock",
+    "value": 21151
+  },
+  {
+    "metadata": "ErrCodeIsTeaching",
+    "label": "IsTeaching",
+    "value": 21152
+  },
+  {
+    "metadata": "ErrCodeTeachTypeNotExit",
+    "label": "TeachTypeNotExit",
+    "value": 21153
+  },
+  {
+    "metadata": "ErrCodeSpawnerConfIsNull",
+    "label": "SpawnerConfIsNull",
+    "value": 21155
+  },
+  {
+    "metadata": "ErrCodeInteractLimit",
+    "label": "InteractLimit",
+    "value": 21156
+  },
+  {
+    "metadata": "ErrCodeTransStartFailed",
+    "label": "TransStartFailed",
+    "value": 21157
+  },
+  {
+    "metadata": "ErrCodeParentPlayableNotStart",
+    "label": "ParentPlayableNotStart",
+    "value": 21158
+  },
+  {
+    "metadata": "ErrCodePlayableChildNotFinish",
+    "label": "PlayableChildNotFinish",
+    "value": 21159
+  },
+  {
+    "metadata": "ErrCodeInteractDistanceTooFar",
+    "label": "InteractDistanceTooFar",
+    "value": 21160
+  },
+  {
+    "metadata": "ErrCodePetSkinWearRepeated",
+    "label": "PetSkinWearRepeated",
+    "value": 21161
+  },
+  {
+    "metadata": "ErrCodePetSkinNotActive",
+    "label": "PetSkinNotActive",
+    "value": 21162
+  },
+  {
+    "metadata": "ErrCodePetSkinNotMatchPet",
+    "label": "PetSkinNotMatchPet",
+    "value": 21163
+  },
+  {
+    "metadata": "ErrCodePetSkinConfNotExist",
+    "label": "PetSkinConfNotExist",
+    "value": 21164
+  },
+  {
+    "metadata": "ErrCodeSwitchAllocGsFailed",
+    "label": "SwitchAllocGsFailed",
+    "value": 21170
+  },
+  {
+    "metadata": "ErrCodeSwitchParamErr",
+    "label": "SwitchParamErr",
+    "value": 21171
+  },
+  {
+    "metadata": "ErrCodeSwitchPreEnterFailed",
+    "label": "SwitchPreEnterFailed",
+    "value": 21172
+  },
+  {
+    "metadata": "ErrCodeSwitchPreFull",
+    "label": "SwitchPreFull",
+    "value": 21173
+  },
+  {
+    "metadata": "ErrCodeSwitchNoLine",
+    "label": "SwitchNoLine",
+    "value": 21174
+  },
+  {
+    "metadata": "ErrCodeCreatePubMap",
+    "label": "CreatePubMap",
+    "value": 21175
+  },
+  {
+    "metadata": "ErrCodeEnterGamePubMapFailed",
+    "label": "EnterGamePubMapFailed",
+    "value": 21176
+  },
+  {
+    "metadata": "ErrCodeGetMultiMapFailed",
+    "label": "GetMultiMapFailed",
+    "value": 21177
+  },
+  {
+    "metadata": "ErrCodeFriendApplyTooFast",
+    "label": "FriendApplyTooFast",
+    "value": 21189
+  },
+  {
+    "metadata": "ErrCodeFriendCfgErr",
+    "label": "FriendCfgErr",
+    "value": 21190
+  },
+  {
+    "metadata": "ErrCodeQueryPlayerInfoFail",
+    "label": "QueryPlayerInfoFail",
+    "value": 21191
+  },
+  {
+    "metadata": "ErrCodeReportOnPlayerName",
+    "label": "ReportOnPlayerName",
+    "value": 21192
+  },
+  {
+    "metadata": "ErrCodeReportOnPlayerText",
+    "label": "ReportOnPlayerText",
+    "value": 21193
+  },
+  {
+    "metadata": "ErrCodeRecommendFriendFailed",
+    "label": "RecommendFriendFailed",
+    "value": 21194
+  },
+  {
+    "metadata": "ErrCodeRecommendFriendTooFast",
+    "label": "RecommendFriendTooFast",
+    "value": 21195
+  },
+  {
+    "metadata": "ErrCodeChatTooLong",
+    "label": "ChatTooLong",
+    "value": 21196
+  },
+  {
+    "metadata": "ErrCodeQueryPlayerTooMuch",
+    "label": "QueryPlayerTooMuch",
+    "value": 21197
+  },
+  {
+    "metadata": "ErrCodeChatSyncTooMany",
+    "label": "ChatSyncTooMany",
+    "value": 21198
+  },
+  {
+    "metadata": "ErrCodeChatSyncFail",
+    "label": "ChatSyncFail",
+    "value": 21199
+  },
+  {
+    "metadata": "ErrCodeBattleInfoSyncTooMany",
+    "label": "BattleInfoSyncTooMany",
+    "value": 21200
+  },
+  {
+    "metadata": "ErrCodeComplainNoEntry",
+    "label": "ComplainNoEntry",
+    "value": 21201
+  },
+  {
+    "metadata": "ErrCodeComplainCooldown",
+    "label": "ComplainCooldown",
+    "value": 21202
+  },
+  {
+    "metadata": "ErrCodeComplainBlockedWord",
+    "label": "ComplainBlockedWord",
+    "value": 21203
+  },
+  {
+    "metadata": "ErrCodeComplainEmptyDesc",
+    "label": "ComplainEmptyDesc",
+    "value": 21204
+  },
+  {
+    "metadata": "ErrCodeComplainInvalidType",
+    "label": "ComplainInvalidType",
+    "value": 21205
+  },
+  {
+    "metadata": "ErrCodeComplainInvalidEntry",
+    "label": "ComplainInvalidEntry",
+    "value": 21206
+  },
+  {
+    "metadata": "ErrCodeComplainBan",
+    "label": "ComplainBan",
+    "value": 21207
+  },
+  {
+    "metadata": "ErrCodeChatFrequencyLimit",
+    "label": "ChatFrequencyLimit",
+    "value": 21298
+  },
+  {
+    "metadata": "ErrCodeChatSpamBlock",
+    "label": "ChatSpamBlock",
+    "value": 21299
+  },
+  {
+    "metadata": "ErrCodeChatHistoryTooFast",
+    "label": "ChatHistoryTooFast",
+    "value": 21300
+  },
+  {
+    "metadata": "ErrCodeChatTooQuickly",
+    "label": "ChatTooQuickly",
+    "value": 21301
+  },
+  {
+    "metadata": "ErrCodeChatLen",
+    "label": "ChatLen",
+    "value": 21302
+  },
+  {
+    "metadata": "ErrCodeReadChatFail",
+    "label": "ReadChatFail",
+    "value": 21303
+  },
+  {
+    "metadata": "ErrCodeReadMicroChatFail",
+    "label": "ReadMicroChatFail",
+    "value": 21304
+  },
+  {
+    "metadata": "ErrCodeChatTypeErr",
+    "label": "ChatTypeErr",
+    "value": 21305
+  },
+  {
+    "metadata": "ErrCodeChatRoomNotExist",
+    "label": "ChatRoomNotExist",
+    "value": 21306
+  },
+  {
+    "metadata": "ErrCodeChatRoomFull",
+    "label": "ChatRoomFull",
+    "value": 21307
+  },
+  {
+    "metadata": "ErrCodeNotInRoom",
+    "label": "NotInRoom",
+    "value": 21308
+  },
+  {
+    "metadata": "ErrCodeNotInMultiCampaign",
+    "label": "NotInMultiCampaign",
+    "value": 21309
+  },
+  {
+    "metadata": "ErrCodeInDungeon",
+    "label": "InDungeon",
+    "value": 21310
+  },
+  {
+    "metadata": "ErrCodeApparelInfoChangeIds",
+    "label": "ApparelInfo_ChangeIds",
+    "value": 21400
+  },
+  {
+    "metadata": "ErrCodeSocialEmotionsAddIsZero",
+    "label": "SocialEmotionsAddIsZero",
+    "value": 21500
+  },
+  {
+    "metadata": "ErrCodeSocialEmotionsConfError",
+    "label": "SocialEmotionsConfError",
+    "value": 21501
+  },
+  {
+    "metadata": "ErrCodeInvalidSocialWheelIndex",
+    "label": "InvalidSocialWheelIndex",
+    "value": 21503
+  },
+  {
+    "metadata": "ErrCodeInvalidSocialWheelData",
+    "label": "InvalidSocialWheelData",
+    "value": 21504
+  },
+  {
+    "metadata": "ErrCodeWheelDataCountError",
+    "label": "WheelDataCountError",
+    "value": 21505
+  },
+  {
+    "metadata": "ErrCodeWheelDataError",
+    "label": "WheelDataError",
+    "value": 21506
+  },
+  {
+    "metadata": "ErrCodeWheelIndexError",
+    "label": "WheelIndexError",
+    "value": 21507
+  },
+  {
+    "metadata": "ErrCodeWheelDataNone",
+    "label": "WheelDataNone",
+    "value": 21508
+  },
+  {
+    "metadata": "ErrCodeWheelDataIndexDuplicate",
+    "label": "WheelDataIndexDuplicate",
+    "value": 21509
+  },
+  {
+    "metadata": "ErrCodeClientTooFast",
+    "label": "ClientTooFast",
+    "value": 21600
+  },
+  {
+    "metadata": "ErrCodeClientMoveFast",
+    "label": "ClientMoveFast",
+    "value": 21601
+  },
+  {
+    "metadata": "ErrCodeInteractCheckHp",
+    "label": "InteractCheckHp",
+    "value": 21602
+  },
+  {
+    "metadata": "ErrCodeInteractTimeErr",
+    "label": "InteractTimeErr",
+    "value": 21603
+  },
+  {
+    "metadata": "ErrCodeInteractAttackTime",
+    "label": "InteractAttackTime",
+    "value": 21604
+  },
+  {
+    "metadata": "ErrCodeInteractAttackBoss",
+    "label": "InteractAttackBoss",
+    "value": 21605
+  },
+  {
+    "metadata": "ErrCodeInteractAttackTool",
+    "label": "InteractAttackTool",
+    "value": 21606
+  },
+  {
+    "metadata": "ErrCodeCatchPetDistance",
+    "label": "CatchPetDistance",
+    "value": 21607
+  },
+  {
+    "metadata": "ErrCodeNestCoopSysLock",
+    "label": "NestCoopSysLock",
+    "value": 21608
+  },
+  {
+    "metadata": "ErrCodeNestCoopTeamHeroLock",
+    "label": "NestCoopTeamHeroLock",
+    "value": 21609
+  },
+  {
+    "metadata": "ErrCodeTeamPlatformInCD",
+    "label": "TeamPlatformInCD",
+    "value": 21610
+  },
+  {
+    "metadata": "ErrCodeAbyssSysLock",
+    "label": "AbyssSysLock",
+    "value": 21611
+  },
+  {
+    "metadata": "ErrCodeAbyssLocatedMapLimit",
+    "label": "AbyssLocatedMapLimit",
+    "value": 21612
+  },
+  {
+    "metadata": "ErrCodeAbyssInvalidMode",
+    "label": "AbyssInvalidMode",
+    "value": 21613
+  },
+  {
+    "metadata": "ErrCodeAbyssInvalidLevel",
+    "label": "AbyssInvalidLevel",
+    "value": 21614
+  },
+  {
+    "metadata": "ErrCodeAbyssPreModeNotFinished",
+    "label": "AbyssPreModeNotFinished",
+    "value": 21615
+  },
+  {
+    "metadata": "ErrCodeAbyssInvalidChallengeLevel",
+    "label": "AbyssInvalidChallengeLevel",
+    "value": 21616
+  },
+  {
+    "metadata": "ErrCodeAbyssPassedRewardAlready",
+    "label": "AbyssPassedRewardAlready",
+    "value": 21617
+  },
+  {
+    "metadata": "ErrCodeAbyssStarRewardAlready",
+    "label": "AbyssStarRewardAlready",
+    "value": 21618
+  },
+  {
+    "metadata": "ErrCodeAbyssStarRewardInvalidGroup",
+    "label": "AbyssStarRewardInvalidGroup",
+    "value": 21619
+  },
+  {
+    "metadata": "ErrCodeAbyssInvalidTroop",
+    "label": "AbyssInvalidTroop",
+    "value": 21620
+  },
+  {
+    "metadata": "ErrCodeAbyssInvalidDungeonID",
+    "label": "AbyssInvalidDungeonID",
+    "value": 21621
+  },
+  {
+    "metadata": "ErrCodeAbyssHeroNumLimit",
+    "label": "AbyssHeroNumLimit",
+    "value": 21622
+  },
+  {
+    "metadata": "ErrCodeAbyssHeroEmpty",
+    "label": "AbyssHeroEmpty",
+    "value": 21623
+  },
+  {
+    "metadata": "ErrCodeAbyssHeroRepeated",
+    "label": "AbyssHeroRepeated",
+    "value": 21624
+  },
+  {
+    "metadata": "ErrCodeAbyssPetRepeated",
+    "label": "AbyssPetRepeated",
+    "value": 21625
+  },
+  {
+    "metadata": "ErrCodeAbyssNoChallengeList",
+    "label": "AbyssNoChallengeList",
+    "value": 21626
+  },
+  {
+    "metadata": "ErrCodeAbyssLevelNotOpen",
+    "label": "AbyssLevelNotOpen",
+    "value": 21627
+  },
+  {
+    "metadata": "ErrCodeAbyssRotationChange",
+    "label": "AbyssRotationChange",
+    "value": 21628
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaKiboInFight",
+    "label": "KiboDuelArenaKiboInFight",
+    "value": 21700
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaGlobalCd",
+    "label": "KiboDuelArenaGlobalCd",
+    "value": 21701
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaConfirmed",
+    "label": "KiboDuelArenaConfirmed",
+    "value": 21702
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaStatusMismatch",
+    "label": "KiboDuelArenaStatusMismatch",
+    "value": 21703
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaNot",
+    "label": "KiboDuelArenaNot",
+    "value": 21704
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaPointNotEnough",
+    "label": "KiboDuelArenaPointNotEnough",
+    "value": 21705
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaSummonBlocked",
+    "label": "KiboDuelArenaSummonBlocked",
+    "value": 21706
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaCardNotExist",
+    "label": "KiboDuelArenaCardNotExist",
+    "value": 21707
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaReplacedKiboNotExist",
+    "label": "KiboDuelArenaReplacedKiboNotExist",
+    "value": 21708
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaGroupDuplicate",
+    "label": "KiboDuelArenaGroupDuplicate",
+    "value": 21709
+  },
+  {
+    "metadata": "ErrCodeKiboDuelArenaLoadingFailed",
+    "label": "KiboDuelArenaLoadingFailed",
+    "value": 21711
+  },
+  {
+    "metadata": "ErrCodeGrowUpConfNoExist",
+    "label": "GrowUpConfNoExist",
+    "value": 21710
+  },
+  {
+    "metadata": "ErrCodeHeroBackGroundNotExist",
+    "label": "HeroBackGroundNotExist",
+    "value": 21800
+  },
+  {
+    "metadata": "ErrCodeHeroBackGroundIsSame",
+    "label": "HeroBackGroundIsSame",
+    "value": 21801
+  },
+  {
+    "metadata": "ErrCodeHeroBackGroundItemIdNotConf",
+    "label": "HeroBackGroundItemIdNotConf",
+    "value": 21802
+  },
+  {
+    "metadata": "ErrCodeHeroBackChangeNotInDorm",
+    "label": "HeroBackChangeNotInDorm",
+    "value": 21803
+  },
+  {
+    "metadata": "ErrCodeCultEndNotComplete",
+    "label": "CultEndNotComplete",
+    "value": 21804
+  },
+  {
+    "metadata": "ErrCodeCultEndRewarded",
+    "label": "CultEndRewarded",
+    "value": 21805
+  },
+  {
+    "metadata": "ErrCodeCultInvalidEndId",
+    "label": "CultInvalidEndId",
+    "value": 21806
+  },
+  {
+    "metadata": "ErrCodeBattlePassNotFond",
+    "label": "BattlePassNotFond",
+    "value": 29000
+  },
+  {
+    "metadata": "ErrCodeBattlePassAlreadyPaid",
+    "label": "BattlePassAlreadyPaid",
+    "value": 29001
+  },
+  {
+    "metadata": "ErrCodeBattlePassLevelExceeded",
+    "label": "BattlePassLevelExceeded",
+    "value": 29002
+  },
+  {
+    "metadata": "ErrCodeBattlePassConfInvalid",
+    "label": "BattlePassConfInvalid",
+    "value": 29003
+  },
+  {
+    "metadata": "ErrCodeBattlePassTaskNotFound",
+    "label": "BattlePassTaskNotFound",
+    "value": 29004
+  },
+  {
+    "metadata": "ErrCodeBattlePassTaskNotFinished",
+    "label": "BattlePassTaskNotFinished",
+    "value": 29005
+  },
+  {
+    "metadata": "ErrCodeBattlePassNotPaid",
+    "label": "BattlePassNotPaid",
+    "value": 29006
+  },
+  {
+    "metadata": "ErrCodeBattlePassLevelAlreadyReceived",
+    "label": "BattlePassLevelAlreadyReceived",
+    "value": 29007
+  },
+  {
+    "metadata": "ErrCodeBattlePassRefund",
+    "label": "BattlePassRefund",
+    "value": 29008
+  },
+  {
+    "metadata": "ErrCodeBattlePassTaskExpired",
+    "label": "BattlePassTaskExpired",
+    "value": 29009
+  },
+  {
+    "metadata": "ErrCodeBattlePassTaskAlreadyReceived",
+    "label": "BattlePassTaskAlreadyReceived",
+    "value": 29010
+  },
+  {
+    "metadata": "ErrCodeMonthlyCardSysLock",
+    "label": "MonthlyCardSysLock",
+    "value": 29100
+  },
+  {
+    "metadata": "ErrCodeExchangeItemNoExist",
+    "label": "ExchangeItemNoExist",
+    "value": 29101
+  },
+  {
+    "metadata": "ErrCodeExchangeNoItem",
+    "label": "ExchangeNoItem",
+    "value": 29102
+  },
+  {
+    "metadata": "ErrCodeExchangeCancelNotFind",
+    "label": "ExchangeCancelNotFind",
+    "value": 29103
+  },
+  {
+    "metadata": "ErrCodeExchangeError",
+    "label": "ExchangeError",
+    "value": 29104
+  },
+  {
+    "metadata": "ErrCodeExchangeOrderNotRefershTime",
+    "label": "ExchangeOrderNotRefershTime",
+    "value": 29105
+  },
+  {
+    "metadata": "ErrCodeExchangeSettleLimit",
+    "label": "ExchangeSettleLimit",
+    "value": 29106
+  },
+  {
+    "metadata": "ErrCodeMonthlyCardMaxLimit",
+    "label": "MonthlyCardMaxLimit",
+    "value": 29110
+  },
+  {
+    "metadata": "ErrCodeMonthlyCardNotPurchase",
+    "label": "MonthlyCardNotPurchase",
+    "value": 29111
+  },
+  {
+    "metadata": "ErrCodeMallShopNotExist",
+    "label": "MallShopNotExist",
+    "value": 29200
+  },
+  {
+    "metadata": "ErrCodeMallGoodsNotExist",
+    "label": "MallGoodsNotExist",
+    "value": 29201
+  },
+  {
+    "metadata": "ErrCodeMallGoodsNumLimit",
+    "label": "MallGoodsNumLimit",
+    "value": 29202
+  },
+  {
+    "metadata": "ErrCodeMallBuyTimeInvalid",
+    "label": "MallBuyTimeInvalid",
+    "value": 29203
+  },
+  {
+    "metadata": "ErrCodeMallShopCondInvalid",
+    "label": "MallShopCondInvalid",
+    "value": 29204
+  },
+  {
+    "metadata": "ErrCodeMallGoodsStaticCondInvalid",
+    "label": "MallGoodsStaticCondInvalid",
+    "value": 29205
+  },
+  {
+    "metadata": "ErrCodeMallGoodsDynamicCondInvalid",
+    "label": "MallGoodsDynamicCondInvalid",
+    "value": 29206
+  },
+  {
+    "metadata": "ErrCodeMallBuyTypeInvalid",
+    "label": "MallBuyTypeInvalid",
+    "value": 29207
+  },
+  {
+    "metadata": "ErrCodeMallPayOrderCreateFailed",
+    "label": "MallPayOrderCreateFailed",
+    "value": 29208
+  },
+  {
+    "metadata": "ErrCodeMallPayOrderCreateTooFast",
+    "label": "MallPayOrderCreateTooFast",
+    "value": 29209
+  },
+  {
+    "metadata": "ErrCodeMallPayDeliverPlayerOffline",
+    "label": "MallPayDeliverPlayerOffline",
+    "value": 29210
+  },
+  {
+    "metadata": "ErrCodeMallPayCreateOrderCheckFailed",
+    "label": "MallPayCreateOrderCheckFailed",
+    "value": 29211
+  },
+  {
+    "metadata": "ErrCodeMallPayRechargeOversold",
+    "label": "MallPayRechargeOversold",
+    "value": 29212
+  },
+  {
+    "metadata": "ErrCodeMallNoMallSendItemsFuncRegistered",
+    "label": "MallNoMallSendItemsFuncRegistered",
+    "value": 29213
+  },
+  {
+    "metadata": "ErrCodeMallNoMallCheckFuncRegistered",
+    "label": "MallNoMallCheckFuncRegistered",
+    "value": 29214
+  },
+  {
+    "metadata": "ErrCodeMallConfigError",
+    "label": "MallConfigError",
+    "value": 29215
+  },
+  {
+    "metadata": "ErrCodeMallBuyCountError",
+    "label": "MallBuyCountError",
+    "value": 29216
+  },
+  {
+    "metadata": "ErrCodeTodoNoSense1",
+    "label": "TodoNoSense1",
+    "value": 29217
+  },
+  {
+    "metadata": "ErrCodeMallOfflineCacheNotFound",
+    "label": "MallOfflineCacheNotFound",
+    "value": 29218
+  },
+  {
+    "metadata": "ErrCodeCollectToolInsufficientLevel",
+    "label": "CollectToolInsufficientLevel",
+    "value": 30001
+  },
+  {
+    "metadata": "ErrCodeCollectToolSystemLock",
+    "label": "CollectToolSystemLock",
+    "value": 30002
+  },
+  {
+    "metadata": "ErrCodeRoomFull",
+    "label": "RoomFull",
+    "value": 30051
+  },
+  {
+    "metadata": "ErrCodeRoomChangeDungeonCD",
+    "label": "RoomChangeDungeonCD",
+    "value": 30052
+  },
+  {
+    "metadata": "ErrCodeJourneyGroupLock",
+    "label": "JourneyGroupLock",
+    "value": 30111
+  },
+  {
+    "metadata": "ErrCodeJourneyTypeLock",
+    "label": "JourneyTypeLock",
+    "value": 30112
+  },
+  {
+    "metadata": "ErrCodeJourneyNoReward",
+    "label": "JourneyNoReward",
+    "value": 30113
+  },
+  {
+    "metadata": "ErrCodeJourneyTraceIsSame",
+    "label": "JourneyTraceIsSame",
+    "value": 30114
+  },
+  {
+    "metadata": "ErrCodeJourneyTraceTargetLock",
+    "label": "JourneyTraceTargetLock",
+    "value": 30115
+  },
+  {
+    "metadata": "ErrCodeJourneyTraceTargetFinish",
+    "label": "JourneyTraceTargetFinish",
+    "value": 30116
+  },
+  {
+    "metadata": "ErrCodeJourneyConfError",
+    "label": "JourneyConfError",
+    "value": 30117
+  },
+  {
+    "metadata": "ErrCodeJourneyTypeDateError",
+    "label": "JourneyTypeDateError",
+    "value": 30118
+  },
+  {
+    "metadata": "ErrCodeJourneyGroupDateError",
+    "label": "JourneyGroupDateError",
+    "value": 30119
+  },
+  {
+    "metadata": "ErrCodeJourneyContReward",
+    "label": "JourneyContReward",
+    "value": 30120
+  },
+  {
+    "metadata": "ErrCodeJourneyTargetDateError",
+    "label": "JourneyTargetDateError",
+    "value": 30121
+  },
+  {
+    "metadata": "ErrCodeHeroSkinNotActivate",
+    "label": "HeroSkinNotActivate",
+    "value": 30131
+  },
+  {
+    "metadata": "ErrCodeHeroSkinHasEqument",
+    "label": "HeroSkinHasEqument",
+    "value": 30132
+  },
+  {
+    "metadata": "ErrCodePetSoulLinkConfig",
+    "label": "PetSoulLinkConfig",
+    "value": 30151
+  },
+  {
+    "metadata": "ErrCodePetSoulLinkReward",
+    "label": "PetSoulLinkReward",
+    "value": 30152
+  },
+  {
+    "metadata": "ErrCodePetSoulLevelCondition",
+    "label": "PetSoulLevelCondition",
+    "value": 30153
+  },
+  {
+    "metadata": "ErrCodePetSoulMaxLevel",
+    "label": "PetSoulMaxLevel",
+    "value": 30154
+  },
+  {
+    "metadata": "ErrCodePetNoMutationTimes",
+    "label": "PetNoMutationTimes",
+    "value": 30201
+  },
+  {
+    "metadata": "ErrCodeOculusNotEnough",
+    "label": "OculusNotEnough",
+    "value": 30171
+  },
+  {
+    "metadata": "ErrCodeOculusInvalidStage",
+    "label": "OculusInvalidStage",
+    "value": 30172
+  },
+  {
+    "metadata": "ErrCodeOculusStageLocked",
+    "label": "OculusStageLocked",
+    "value": 30173
+  },
+  {
+    "metadata": "ErrCodeOculusThresholdNotMet",
+    "label": "OculusThresholdNotMet",
+    "value": 30174
+  },
+  {
+    "metadata": "ErrCodeOculusAlreadyClaimed",
+    "label": "OculusAlreadyClaimed",
+    "value": 30175
+  },
+  {
+    "metadata": "ErrCodePetTrainCantDel",
+    "label": "PetTrainCantDel",
+    "value": 30181
+  },
+  {
+    "metadata": "ErrCodePetTrainTypeErr",
+    "label": "PetTrainTypeErr",
+    "value": 30182
+  },
+  {
+    "metadata": "ErrCodePetTrainClientParam",
+    "label": "PetTrainClientParam",
+    "value": 30183
+  },
+  {
+    "metadata": "ErrCodePetTrainConfig",
+    "label": "PetTrainConfig",
+    "value": 30184
+  },
+  {
+    "metadata": "ErrCodePetPetTrainCantTrainId",
+    "label": "PetPetTrainCantTrainId",
+    "value": 30185
+  },
+  {
+    "metadata": "ErrCodePetCongenitalSkillNotChange",
+    "label": "PetCongenitalSkillNotChange",
+    "value": 30186
+  },
+  {
+    "metadata": "ErrCodePetFeedItemParamIDError",
+    "label": "PetFeedItemParamIDError",
+    "value": 30187
+  },
+  {
+    "metadata": "ErrCodePetFlashGeneNotChange",
+    "label": "PetFlashGeneNotChange",
+    "value": 30188
+  },
+  {
+    "metadata": "ErrCodeSmeFavorEatLvLimit",
+    "label": "SmeFavorEatLvLimit",
+    "value": 30189
+  },
+  {
+    "metadata": "ErrCodePetGeneMutationPending",
+    "label": "PetGeneMutationPending",
+    "value": 30190
+  },
+  {
+    "metadata": "ErrCodeCollectMapHpme",
+    "label": "CollectMapHpme",
+    "value": 30211
+  },
+  {
+    "metadata": "ErrCodeCollectNotExist",
+    "label": "CollectNotExist",
+    "value": 30212
+  },
+  {
+    "metadata": "ErrCodeCollectNotBuild",
+    "label": "CollectNotBuild",
+    "value": 30213
+  },
+  {
+    "metadata": "ErrCodeCollectBuildIdNot",
+    "label": "CollectBuildIdNot",
+    "value": 30214
+  },
+  {
+    "metadata": "ErrCodeCollectCdNot",
+    "label": "CollectCdNot",
+    "value": 30215
+  },
+  {
+    "metadata": "ErrCodeMassKiboConfNoArea",
+    "label": "MassKiboConfNoArea",
+    "value": 30301
+  },
+  {
+    "metadata": "ErrCodeMassKiboConfNoAreaProb",
+    "label": "MassKiboConfNoAreaProb",
+    "value": 30302
+  },
+  {
+    "metadata": "ErrCodeMassKiboConfNoAreaRule",
+    "label": "MassKiboConfNoAreaRule",
+    "value": 30303
+  },
+  {
+    "metadata": "ErrCodeMassKiboConfNoAreaGenerator",
+    "label": "MassKiboConfNoAreaGenerator",
+    "value": 30304
+  },
+  {
+    "metadata": "ErrCodeMassKiboConfNoAreaRebornPos",
+    "label": "MassKiboConfNoAreaRebornPos",
+    "value": 30305
+  },
+  {
+    "metadata": "ErrCodeMassKiboConfItemUseType",
+    "label": "MassKiboConfItemUseType",
+    "value": 30306
+  },
+  {
+    "metadata": "ErrCodeMassKiboConfItemUseFunction",
+    "label": "MassKiboConfItemUseFunction",
+    "value": 30307
+  },
+  {
+    "metadata": "ErrCodeMassKiboConfItemUseMap",
+    "label": "MassKiboConfItemUseMap",
+    "value": 30308
+  },
+  {
+    "metadata": "ErrCodeMassKiboUnlock",
+    "label": "MassKiboUnlock",
+    "value": 30309
+  },
+  {
+    "metadata": "ErrCodeMassKiboNoPosition",
+    "label": "MassKiboNoPosition",
+    "value": 30310
+  },
+  {
+    "metadata": "ErrCodeMircoRpcFailed",
+    "label": "MircoRpcFailed",
+    "value": 55001
+  },
+  {
+    "metadata": "ErrCodeMircoRpcRspFailed",
+    "label": "MircoRpcRspFailed",
+    "value": 55002
+  },
+  {
+    "metadata": "ErrCodeMatchNORecord",
+    "label": "MatchNORecord",
+    "value": 55003
+  },
+  {
+    "metadata": "ErrCodeDupEntry",
+    "label": "DupEntry",
+    "value": 60001
+  },
+  {
+    "metadata": "ErrCodeEntryNotFound",
+    "label": "EntryNotFound",
+    "value": 60002
+  },
+  {
+    "metadata": "ErrCodeMultiEntries",
+    "label": "MultiEntries",
+    "value": 60003
+  },
+  {
+    "metadata": "ErrCodeTest",
+    "label": "Test",
+    "value": 60004
+  },
+  {
+    "metadata": "ErrCodeGateSessionLost",
+    "label": "GateSessionLost",
+    "value": 60005
+  }
+]

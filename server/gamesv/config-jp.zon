@@ -1,0 +1,8 @@
+.{
+    .recv_buffer_size = 16384,
+    .send_buffer_size = 16384,
+
+    .listen_address = "127.0.0.1:20002",
+
+    .default_characters = .{ .METSA, .ANAIS, .TUSHANXIAOYU },
+}

@@ -1,0 +1,111 @@
+{
+  "profile": "official-jp-35166676",
+  "source_sha256": "a98e5076c9864efa135551e6ffd6120c40c4456e2d359d937abe99b2838b2cda",
+  "vstring_sha256": "ec9f62d008e519a3595d4afb6c413e5c7d3e76e85f72261e01c87d7d6f1fb372",
+  "tables": {
+    "explore_level": {
+      "rows": 15,
+      "sha256": "0813715ec929c9552b7fbb1099576bdbebabb4048c899fb9f8f0f5c11b1ffc4f"
+    },
+    "hero": {
+      "rows": 33,
+      "sha256": "d22569b783373e4af39c30cb56792d5bb132fe14e992994facd6799801e3f984"
+    },
+    "hero_level": {
+      "rows": 100,
+      "sha256": "d9cbe772aa5553850108e72f3217fa287acd1f6a9a55e58f540f67e025a469eb"
+    },
+    "mount": {
+      "rows": 57,
+      "sha256": "c0b294c2f216377c296a073709a7b066946beb56eea00c72492211d4064ad743"
+    },
+    "mount_saddle": {
+      "rows": 53,
+      "sha256": "12150854c074e65aabab31dfa00ff590edcfacb63f123d94b75c1b2bea28fcab"
+    },
+    "pet": {
+      "rows": 300,
+      "sha256": "4825f6972ff6cf73b6047697fed8a326dcd40fbeea43b45555036f4bfd1ebb85"
+    },
+    "pet_grade": {
+      "rows": 9,
+      "sha256": "1a80e80b35f5cf21c8b1ffe77a28161fe5db34793bdd61995598e15003fc54d4"
+    },
+    "pet_learningenum": {
+      "rows": 6,
+      "sha256": "5227e2346630382dc16cae3f1fea7d853e8a5ee447fcb84101f708ea45a11cb0"
+    },
+    "pet_learningtalent": {
+      "rows": 54,
+      "sha256": "2897933606ec924e0a16aff9b9ea365c6ed9e61f20e59d7188f32d82bcc8303e"
+    },
+    "pet_level": {
+      "rows": 100,
+      "sha256": "fc8a1995d3283600e0a41c2b743e04cd6ce95fd2d4f7a6f5bef6f31b6f6cdf26"
+    },
+    "pet_rank": {
+      "rows": 250,
+      "sha256": "5001f8ab253984852891ae4ff9ec233f05fe43aabbbe1a2413170a4b4e9f6284"
+    },
+    "player_level": {
+      "rows": 80,
+      "sha256": "1bf51a844dd57c301d1460eae0d6324570c5f21286cd4993918ff1054f91ed31"
+    },
+    "skill_level": {
+      "rows": 12737,
+      "sha256": "dcb22a7f70a96ff1c26b31684dfe06a78fef2f3b138558d5d305933f0edf8ed6"
+    },
+    "soulessence": {
+      "rows": 89,
+      "sha256": "ea36c24f34da2f75f160e29a25cd900daaa7a3f75b9a119ff254ed3d08ec95c2"
+    },
+    "soulessence_rank": {
+      "rows": 623,
+      "sha256": "4d5cf839ee72c0f2492c883b98a1dc484057308eaa4ba10aad1974dbcd721fba"
+    },
+    "soulessence_value": {
+      "rows": 10800,
+      "sha256": "6f580c4bd7027f9f46e316bb79eeb1240c8f59253d453ddd4fbf120e3f6eaba8"
+    },
+    "template_hero": {
+      "rows": 100,
+      "sha256": "7b8377da295b17ab2dac4051ee90a4962a231ec1784f57980ba329f7cc5eb7b3"
+    },
+    "template_value": {
+      "rows": 6104,
+      "sha256": "92cc9f61ba88a02d34ed3b12d001b17cfec4c19dcb99de37407f637bcc48da7c"
+    },
+    "unit_property": {
+      "rows": 824,
+      "sha256": "788902789e7b2463ae211fa07ac41938ae75fec71fcf388d5f8a709ebceb864a"
+    },
+    "world_area": {
+      "rows": 136,
+      "sha256": "d6ef3a28aa54c666bef59aed6c53b5691fccd278c1c91d0cb7c2fb47bf2906ed"
+    },
+    "world_borthpos": {
+      "rows": 1484,
+      "sha256": "2efa69f3b7fba41ebd93d4315ab2b3e4b0fabf54502abc41c4e15d2b023ee537"
+    },
+    "world_city": {
+      "rows": 801,
+      "sha256": "c3beee6cbca39dce6fecdcab35c0a98d19330474de3c9c09725c0d3b8a0cdeb1"
+    },
+    "world_difficulty_obj_level": {
+      "rows": 7754,
+      "sha256": "25031b4528f13fc4bc43b7dfa38c6b5214e16ff5be14320d4fc238a0990260de"
+    },
+    "game": {
+      "rows": 1310,
+      "sha256": "29a333d55f53c43c73e5e9d1a466dfc8a681f27bcfa61dc56d3db5ef2020d75f"
+    },
+    "hero_rank": {
+      "rows": 206,
+      "sha256": "1a319df64483ccef464a43bb140b65b8f711c07d70f1eaa1c5220ab27d644edd"
+    },
+    "pet_grade_partitions": {
+      "rows": 324,
+      "sha256": "a3c794033c9ddfcc31656ae0a0bd17e4c53033d52f2422cb0a0d3c47892c1d6b"
+    }
+  }
+}

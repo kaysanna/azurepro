@@ -1,0 +1,22 @@
+{
+  "accessory": {
+    "sha256": "b14ca483253c8e0ac08122a3fb66a52708384f37ccba4a765230494e1073b19f",
+    "rows": 180
+  },
+  "accessory_level": {
+    "sha256": "8c9ca573c1d56a19cfc62fc4e8562667d747a66bde21f5c86d08165d27d5aeb9",
+    "rows": 1069
+  },
+  "accessory_main": {
+    "sha256": "936d4a4b762da0197669124b11f3fd99079dd5966451579ebe7d1e33e5e7b209",
+    "rows": 1894
+  },
+  "accessory_sub_parameter": {
+    "sha256": "910372ea783f7a58ddcace202c49fd3fa03f527c4e84d80ae0eee6efc52b097a",
+    "rows": 410
+  },
+  "accessory_set": {
+    "sha256": "203b1bfb7a2b9d0c9441ade64937118f90b14432c21705e27435b3817ca43bd5",
+    "rows": 6
+  }
+}

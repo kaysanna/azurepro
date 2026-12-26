@@ -1,0 +1,12 @@
+{
+  "build": "1.0.100.26 / 35166676",
+  "input": {
+    "chinese_tables": "4cd3dc13d7105118afb3523245ec53c92d90acd803f24641e9a0b2b6f3045e14",
+    "japanese_tables": "c5531c9bb76f8316beefbc853daf6e54516dc8c32e1fc381d871fdd51d446616",
+    "jp_base": "a27c2706281c657fb610d91bf8a4a9f9a43195ab2843491abcf80865bb2d5f26",
+    "jp_native": "251c9eccf3bf4f33f0fdf4ebe7f570b43374cb11ecf06de3b6c60d102cd0c2a1",
+    "chs_catalog": "354d84104e685b8b679840402598ec674d9764ced103047d49bb395b7e129bfc",
+    "local_review": "124329e6533fdceb6a7f785fc19c674e0093b2f994392117e8316800478ca4ee",
+    "beta_translations": "ddbdf9891a41212c3ff2224e46f2afa6ab0402817d4181f93ff13ca46a0ab185"
+  }
+}

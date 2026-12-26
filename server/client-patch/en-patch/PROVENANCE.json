@@ -1,0 +1,26 @@
+{
+    "about":  "A copy of the English patch package, replaced as a whole by update-en-patch.cmd. Do not edit it here: change the patch in its own repository.",
+    "repository":  "https://gitlab.com/kowa-lski/azur-en-patch.git",
+    "branch":  "weewoo",
+    "integration":  "1.1 beta entry points and UI compatibility from Azurepro. Bundled CHS catalog with optional local edits.",
+    "commit":  "5bbfa2168ba9e28e39a87efa0ebaef9712dd0c1c",
+    "committed":  "2026-12-25T17:17:58-06:00",
+    "subject":  "Ship the verified 1.1 Simplified Chinese catalog with the patch",
+    "uncommitted":  false,
+    "catalogs":  "recompiled from the translations; identical to the committed ones",
+    "paths":  [
+                  "build.zig",
+                  "build.zig.zon",
+                  "config.zon",
+                  "LICENSE",
+                  "assets",
+                  "src",
+                  "vendor"
+              ],
+    "excludedPaths":  [
+                          "assets/launcher",
+                          "src/english.bin",
+                          "src/english-native.bin",
+                          "vendor/3dmloader"
+                      ]
+}

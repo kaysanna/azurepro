@@ -1,0 +1,24 @@
+{
+  "game_version": "1.0.100.26",
+  "resource_tuple": "35166676.35166676.35166676.35166676.35166676",
+  "table_revision": 35166676,
+  "packages": {
+    "static_package": "35166676",
+    "raw_streaming_package": "35166676",
+    "raw_nostreaming_package": "35166676",
+    "raw_base_package": "35166676",
+    "default_package": "35166676"
+  },
+  "core": {
+    "filename": "qokea7r2gyo01bqmciwaqa.r",
+    "sha256": "236e0fbbd66e05c51ad73365ca37c79440f8079e5e84bbaed1af8ba282f0957b"
+  },
+  "strings": {
+    "filename": "lktwgvxjuykwxkvck9dwva.r",
+    "sha256": "edc4107f1ccc206d47e36908ea6d5c318a97e90410dfbac4002460fde7f669e4"
+  },
+  "table_data_sha256": "a98e5076c9864efa135551e6ffd6120c40c4456e2d359d937abe99b2838b2cda",
+  "global_vstrings_sha256": "ec9f62d008e519a3595d4afb6c413e5c7d3e76e85f72261e01c87d7d6f1fb372",
+  "chiyo_source": "official",
+  "chiyo_reconstructed_overrides": false
+}

@@ -1,0 +1,6 @@
+.{
+    .{ .map_id = 100, .point_id = 1800010, .spawner_id = 19002, .buff_id = 4001 },
+    .{ .map_id = 100, .point_id = 1800017, .spawner_id = 19002, .buff_id = 4001 },
+    .{ .map_id = 933, .point_id = 1200016, .spawner_id = 19002, .buff_id = 4001 },
+    .{ .map_id = 6219, .point_id = 1500021, .spawner_id = 19002, .buff_id = 4002 },
+}

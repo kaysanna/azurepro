@@ -1,0 +1,5 @@
+zig-out/
+.zig-cache/
+.direnv/
+
+english-untranslated-ui.utf16le

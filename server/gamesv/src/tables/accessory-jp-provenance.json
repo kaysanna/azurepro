@@ -1,0 +1,49 @@
+{
+  "core_sha256": "4b0755b7eae676ff6646eb14a59c00a0bed151eaabbf43d97ae90924397de827",
+  "vstrings_sha256": "90f60ede58b9f4c2fcb8289f786a68a3781bb4fb47dccfe9a9a18a85cb213ade",
+  "source": "official JP revision35166676 core MMap tables, no CB2 input",
+  "tables": {
+    "accessory": {
+      "rows": 147,
+      "fingerprint": "191aa87eaabc67c5538806def6b7ede8"
+    },
+    "accessory_level": {
+      "rows": 2998,
+      "fingerprint": "79cfdc070388e514591c61df9058cdf4"
+    },
+    "accessory_main": {
+      "rows": 5382,
+      "fingerprint": "9aeef0934c6733ef35aeab930a90f2a4"
+    },
+    "accessory_sub_parameter": {
+      "rows": 410,
+      "fingerprint": "e46327a939765e09ca2514cd858997d3"
+    },
+    "accessory_set": {
+      "rows": 10,
+      "fingerprint": "811c849a522b113e92a3dbbef927b29b"
+    },
+    "accessory_quality": {
+      "rows": 5,
+      "fingerprint": "f45830cfff45cbcb31e6fcdf1d0ed8da"
+    },
+    "accessory_upgrade": {
+      "rows": 13,
+      "fingerprint": "7cf0e8d867a4023c5ff945612760dd62"
+    },
+    "accessory_skillEntry": {
+      "rows": 785,
+      "fingerprint": "6a7f8623c884f697ffe10bc6d76ac000"
+    },
+    "skill_entry": {
+      "rows": 654,
+      "fingerprint": "3113409525306f1f0fe3f678047bbda4"
+    },
+    "skillsub_attrup": {
+      "rows": 181,
+      "fingerprint": "499741bcd6a171a12f764ee0a8cee987"
+    }
+  },
+  "config_count": 147,
+  "star_entries_all_resolved": true
+}
