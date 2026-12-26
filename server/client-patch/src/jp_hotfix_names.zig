@@ -78,6 +78,7 @@ pub const rows = [_]Row{
     .{ .rva = 0x6b29560, .image = "Assembly-CSharp.dll", .namespace = "Lens.Gameplay.Modules.Azur", .class = "AzurWorld", .method = "get_IsMulitPlayerOnlineMode", .parameters = 0 },
     .{ .rva = 0x6b29b90, .image = "Assembly-CSharp.dll", .namespace = "Lens.Gameplay.Modules.Azur", .class = "AzurWorld", .method = "get_JumpMgr", .parameters = 0 },
     .{ .rva = 0x6b2b6b0, .image = "Assembly-CSharp.dll", .namespace = "Lens.Gameplay.Modules.Azur", .class = "AzurWorld", .method = "get_areaManager", .parameters = 0 },
+    .{ .rva = 0x6ba9f50, .image = "Assembly-CSharp.dll", .namespace = "Lens.Gameplay.Modules.Azur", .class = "AOIItemCreateCondMgr", .method = "CanCreate", .parameters = 3 },
     .{ .rva = 0x6bd10d0, .image = "Assembly-CSharp.dll", .namespace = "Lens.Gameplay.Modules.Azur", .class = "AreaManager", .method = "GetMapSceneId", .parameters = 0 },
     .{ .rva = 0x6ddb950, .image = "AzurCore.dll", .namespace = "Azur.Core.MMap", .class = "MemoryMapHelper", .method = "CreateViewStream", .parameters = 1 },
     .{ .rva = 0x6f399c0, .image = "AzurFramework.dll", .namespace = "Lens.Framework.Utility", .class = "CombatNumericalCalculationUtility", .method = "LogLocalBreakCalculation", .parameters = 14 },

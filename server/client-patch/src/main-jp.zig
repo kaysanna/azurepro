@@ -171,6 +171,7 @@ fn initialize(base: usize) !void {
     try @import("jp_shield_expiry.zig").install(base);
     try @import("jp_freeplay_material.zig").install(base);
     try @import("jp_endgame.zig").install(base);
+    try @import("jp_missing_floor.zig").install(base);
     try @import("jp_combat_clock.zig").install(base);
 }
 
