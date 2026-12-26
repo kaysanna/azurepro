@@ -5,6 +5,7 @@ const encoding = @import("../encoding.zig");
 const logic = @import("../logic.zig");
 const tables = @import("../tables.zig");
 const pet_combat = @import("../logic/jp_pet_combat.zig");
+const genes = @import("../logic/jp_pet_genes.zig");
 const starsoul = @import("../logic/jp_pet_starsoul.zig");
 const AnyTransaction = @import("../messaging.zig").AnyTransaction;
 const PlayerStore = logic.PlayerStore;
@@ -96,7 +97,7 @@ fn packPet(arena: std.mem.Allocator, player: *const PlayerStore, id: PlayerStore
         .module_type = @intFromEnum(pb.HeroAttrModuleType.HAMT_PET_INHERENT),
         .sub_modules = parts,
     });
-    if (innate) |skill_id| modules.appendAssumeCapacity(try packInnateModule(arena, skill_id));
+    if (try packGeneModule(arena, innate, &player.world_progress.petGenes(@bitCast(id)))) |module| modules.appendAssumeCapacity(module);
     return .{
         .hero_guid = @bitCast(id),
         .hero_conf_id = id.config_id,
@@ -105,9 +106,15 @@ fn packPet(arena: std.mem.Allocator, player: *const PlayerStore, id: PlayerStore
     };
 }
 
-fn packInnateModule(arena: std.mem.Allocator, skill_id: u32) !pb.HeroAttrModuleInfo {
-    var skills: std.ArrayList(pb.UnitSkillInfo) = try .initCapacity(arena, 1);
-    skills.appendAssumeCapacity(.{ .skill_id = skill_id, .skill_lv = 1, .skill_slot = 0, .type = 0 });
+fn packGeneModule(arena: std.mem.Allocator, innate: ?u32, loadout: []const u32) !?pb.HeroAttrModuleInfo {
+    var skills: std.ArrayList(pb.UnitSkillInfo) = try .initCapacity(arena, loadout.len + 1);
+    if (innate) |skill_id| skills.appendAssumeCapacity(.{ .skill_id = skill_id, .skill_lv = 1, .skill_slot = 0, .type = 0 });
+    for (loadout) |gene_id| {
+        const gene = genes.gene(gene_id) orelse continue;
+        if (gene.attributes.len != 0) continue;
+        skills.appendAssumeCapacity(.{ .skill_id = gene_id, .skill_lv = 1, .skill_slot = 0, .type = 0 });
+    }
+    if (skills.items.len == 0) return null;
     var parts: std.ArrayList(pb.HeroAttrSubModuleInfo) = try .initCapacity(arena, 1);
     parts.appendAssumeCapacity(.{ .sub_module_id = 0, .attrs = .{ .attrs = .empty }, .skills = .{ .skills = skills } });
     return .{ .module_type = @intFromEnum(pb.HeroAttrModuleType.HAMT_PET_GEN), .sub_modules = parts };

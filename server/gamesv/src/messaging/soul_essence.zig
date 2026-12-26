@@ -23,11 +23,11 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
         if (!player_store.soul_essence.item_map.contains(new_se_guid)) return txn.respondError(.SoulEssenceNotExist);
     }
 
-    const old_se_guid = target_hero.soul_essence_id;
+    const target_max_hp = big_world.getHeroMaxHp(player_store, @enumFromInt(target_hero_guid.config_id));
 
     const ChangedHero = struct {
         hero_guid: u64,
-        old_se_guid: u32,
+        old_max_hp: u32,
     };
 
     var changed_heroes_buf: [2]ChangedHero = undefined;
@@ -40,7 +40,7 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
         fn add(
             list: *std.ArrayList(ChangedHero),
             hero_guid: u64,
-            se_guid: u32,
+            old_max_hp: u32,
         ) void {
             for (list.items) |item| {
                 if (item.hero_guid == hero_guid) {
@@ -50,7 +50,7 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
 
             list.appendAssumeCapacity(.{
                 .hero_guid = hero_guid,
-                .old_se_guid = se_guid,
+                .old_max_hp = old_max_hp,
             });
         }
     }.add;
@@ -59,7 +59,7 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
         addChangedHero(
             &changed_heroes,
             target_hero_guid.toInt(),
-            target_hero.soul_essence_id,
+            target_max_hp,
         );
 
         const old_soul_essence = player_store.soul_essence.item_map.getPtr(target_hero.soul_essence_id).?;
@@ -94,7 +94,7 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
                 addChangedHero(
                     &changed_heroes,
                     old_hero_guid,
-                    old_hero.soul_essence_id,
+                    big_world.getHeroMaxHp(player_store, @enumFromInt(@as(logic.Uuid, @bitCast(old_hero_guid)).config_id)),
                 );
 
                 old_hero.soul_essence_id = 0;
@@ -107,7 +107,7 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
         addChangedHero(
             &changed_heroes,
             new_soul_essence.hero_id,
-            old_se_guid,
+            target_max_hp,
         );
 
         changed_soul_essences.appendAssumeCapacity(.{
@@ -162,41 +162,6 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
             std.enums.fromInt(PlayerStore.Hero.ID, hero_uuid.config_id) orelse continue,
         ) orelse continue;
 
-        const current_hp = hero.hp.toInt();
-
-        const base_max_hp = logic.big_world.getHeroBaseAttrValue(
-            .maxhp,
-            hero_uuid.config_id,
-            hero.lv.toInt(),
-            hero.rank.toInt(),
-        );
-
-        var old_max_hp = base_max_hp;
-        var new_max_hp = base_max_hp;
-
-        if (changed_hero.old_se_guid != 0) {
-            if (player_store.soul_essence.item_map.get(changed_hero.old_se_guid)) |old_se| {
-                old_max_hp += @intCast(logic.big_world.getSoulEssenceBaseAttrValue(
-                    .maxhp,
-                    tables.soulessence.configId(changed_hero.old_se_guid),
-                    old_se.lv,
-                    @intFromEnum(old_se.rank),
-                ));
-
-                old_max_hp += @trunc(
-                    @as(f64, @floatFromInt(old_max_hp)) * @as(
-                        f64,
-                        @floatFromInt(logic.big_world.getSoulEssenceBaseAttrValue(
-                            .per_maxhp,
-                            tables.soulessence.configId(changed_hero.old_se_guid),
-                            old_se.lv,
-                            @intFromEnum(old_se.rank),
-                        )),
-                    ) / 10000,
-                );
-            }
-        }
-
         var hero_modules = std.ArrayList(pb.HeroAttrModuleInfo)
             .initBuffer(modules_buf[i .. i + 1]);
 
@@ -229,25 +194,6 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
 
                 encoding.packFightAttrs(&se_attr_map, &se_attrs_list);
 
-                new_max_hp += @intCast(logic.big_world.getSoulEssenceBaseAttrValue(
-                    .maxhp,
-                    se_cfg.id,
-                    se.lv,
-                    @intFromEnum(se.rank),
-                ));
-
-                new_max_hp += @trunc(
-                    @as(f64, @floatFromInt(new_max_hp)) * @as(
-                        f64,
-                        @floatFromInt(logic.big_world.getSoulEssenceBaseAttrValue(
-                            .per_maxhp,
-                            se_cfg.id,
-                            se.lv,
-                            @intFromEnum(se.rank),
-                        )),
-                    ) / 10000,
-                );
-
                 se_mod_sub_mods.appendAssumeCapacity(.{
                     .sub_module_id = 0,
                     .attrs = .{ .attrs = se_attrs_list },
@@ -268,15 +214,12 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
             });
         }
 
-        if (old_max_hp > 0) {
-            hero.hp = @enumFromInt(@as(u32, @intCast(
-                (@as(u64, @intCast(current_hp)) *
-                    @as(u64, @intCast(new_max_hp))) /
-                    @as(u64, @intCast(old_max_hp)),
-            )));
-        } else {
-            hero.hp = @enumFromInt(new_max_hp);
-        }
+        const old_max_hp = changed_hero.old_max_hp;
+        const new_max_hp = big_world.getHeroMaxHp(player_store, @enumFromInt(hero_uuid.config_id));
+        if (old_max_hp != new_max_hp) hero.hp = @enumFromInt(if (old_max_hp == 0)
+            new_max_hp
+        else
+            @as(u32, @intCast(@min(new_max_hp, @as(u64, hero.hp.toInt()) * new_max_hp / old_max_hp))));
 
         hero_modules.appendAssumeCapacity(.{
             .module_type = @intFromEnum(pb.HeroAttrModuleType.HAMT_SOULESSENCE),
@@ -298,6 +241,7 @@ pub fn moveSoulEssence(txn: Transaction(.CSProtoMoveSoulEssence)) !void {
     }
 
     try txn.any.services.battle.reset(txn.any.gpa, player_store);
+    try @import("jp_pet_stats.zig").sync(txn.any);
     try txn.any.send(
         .CSProtoObjBattleInfoSync,
         try encoding.packObjBattleInfoSync(txn.any.arena, &txn.any.services.battle, 0),
